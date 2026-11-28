@@ -77,13 +77,13 @@ def run_pipeline():
     except Exception as e:
         print(f"[Runner] RRB error: {e}")
 
-    # 4. Banking & Financial Sector (IBPS) - Central / Banking
+    # 4. Banking & Financial Sector (PSU & Private Banks)
     try:
-        banks = get_bank_notices(limit=5)
-        print(f"[Runner] Fetched {len(banks)} notices from IBPS.")
+        banks = get_bank_notices(limit=20)
+        print(f"[Runner] Fetched {len(banks)} notices from Banking Portals.")
         all_notices.extend(banks)
     except Exception as e:
-        print(f"[Runner] IBPS error: {e}")
+        print(f"[Runner] Banking error: {e}")
 
     # 5. Employment News India - Central
     try:
