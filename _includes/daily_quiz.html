@@ -138,6 +138,15 @@
         <div id="resSubjectBreakdown" class="grid grid-cols-2 sm:grid-cols-5 gap-2.5"></div>
       </div>
 
+      <!-- Shareable Post Preview -->
+      <div class="mb-5 bg-slate-50 border border-slate-200 rounded-2xl p-4">
+        <div class="flex items-center justify-between gap-2 mb-2">
+          <span class="text-xs font-bold text-slate-600 uppercase tracking-wider"><i class="fas fa-bullhorn text-emerald-600 mr-1"></i> Your Shareable Scorecard Post</span>
+          <span class="text-[11px] text-slate-400">Auto-copied when sharing on Facebook</span>
+        </div>
+        <pre id="quizSharePreviewText" class="text-xs text-slate-700 whitespace-pre-wrap font-sans leading-relaxed bg-white p-3 rounded-xl border border-slate-200"></pre>
+      </div>
+
       <!-- Share & Action Buttons -->
       <div class="flex flex-wrap items-center justify-center gap-3 py-4 border-t border-b border-slate-200 mb-6">
         <button onclick="shareQuizOnFacebook()" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-bold shadow-md transition flex items-center gap-2 cursor-pointer">

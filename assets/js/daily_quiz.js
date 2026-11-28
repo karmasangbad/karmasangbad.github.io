@@ -202,7 +202,8 @@ function submitDailyQuiz() {
     wrong,
     skipped,
     timeStr,
-    date: quizData.display_date
+    date: quizData.display_date,
+    subjectStats
   };
 
   document.getElementById("quizWorkspace").classList.add("hidden");
@@ -228,6 +229,10 @@ function submitDailyQuiz() {
   });
 
   buildAnswerReview();
+  const previewEl = document.getElementById("quizSharePreviewText");
+  if (previewEl) {
+    previewEl.textContent = _getShareText() + "\n👉 Join Today's Quiz: https://karmasangbad.github.io/#daily-quiz";
+  }
 }
 
 function buildAnswerReview() {
@@ -270,12 +275,43 @@ function toggleAnswerReview() {
 }
 
 function _getShareText() {
-  if (!lastResultSummary) return "Try today's 50-MCQ Govt Exam Mock Test on KarmaSangbad!";
+  if (!lastResultSummary) return "Try today's Daily 50-MCQ Govt Exam Mock Test on KarmaSangbad!";
   const r = lastResultSummary;
-  return `I scored ${r.correct}/${r.total} (${r.percent}%) in ${r.date}'s Daily 50-MCQ Govt Exam Mock Test (PSC / Railway / Police) on KarmaSangbad! Time taken: ${r.timeStr}. Test your preparation now:`;
+  const icons = {
+    "Mathematics": "📐",
+    "History": "🏛️",
+    "Geography": "🌍",
+    "GK & Polity": "⚖️",
+    "General Science": "🔬"
+  };
+
+  let rankBadge = "💪 Keep Practicing!";
+  if (r.percent >= 80) rankBadge = "🏆 Top Scorer! Exam Ready!";
+  else if (r.percent >= 60) rankBadge = "🔥 Great Performance!";
+  else if (r.percent >= 40) rankBadge = "👍 Good Effort!";
+
+  const subjLines = Object.entries(r.subjectStats || {})
+    .map(([subj, st]) => `${icons[subj] || "📌"} ${subj}: ${st.correct}/${st.total}`)
+    .join("\n");
+
+  return `🎯 My Daily 50-MCQ Govt Exam Quiz Result (${r.date})
+${rankBadge}
+
+✅ Total Score: ${r.correct}/${r.total} (${r.percent}%)
+❌ Wrong: ${r.wrong} | ⏭️ Skipped: ${r.skipped}
+⏱️ Time Taken: ${r.timeStr}
+
+📊 Subject-Wise Marks:
+${subjLines}
+
+🚀 Preparing for PSC, Railway, Police or SSC? Join today's free 50-MCQ Mock Test & see if you can beat my score!`;
 }
 
 function shareQuizOnFacebook() {
+  const fullPost = `${_getShareText()}\n\n👉 Take Today's Quiz: https://karmasangbad.github.io/#daily-quiz`;
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(fullPost).catch(() => {});
+  }
   const url = encodeURIComponent("https://karmasangbad.github.io/#daily-quiz");
   const quote = encodeURIComponent(_getShareText());
   window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}&quote=${quote}`, "_blank", "noopener,noreferrer");
