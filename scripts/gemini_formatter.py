@@ -237,6 +237,22 @@ summary: "{title} - Check detailed eligibility criteria, important dates, offici
 * **Direct Application Portal:** [{default_apply_link}]({default_apply_link})
 * **Official Website:** [{official_link}]({official_link})
 """
+    extra = notice.get("extra_details")
+    if isinstance(extra, dict) and extra:
+        extra_section = "\n---\n\n## Live Official Portal Status & Help Desk\n\n"
+        if extra.get("announcement"):
+            extra_section += f"- **Official Announcement:** {extra['announcement']}\n"
+        if extra.get("closing_detail"):
+            extra_section += f"- **Form Submission Window:** {extra['closing_detail']}\n"
+        if extra.get("application_submission_url"):
+            extra_section += f"- **Form Submission / Notice URL:** [{extra['application_submission_url']}]({extra['application_submission_url']})\n"
+        if extra.get("application_status_url"):
+            extra_section += f"- **Check Application Status URL:** [{extra['application_status_url']}]({extra['application_status_url']})\n"
+        if extra.get("helpdesk_phone") or extra.get("helpdesk_email"):
+            extra_section += f"- **Official Help Desk:** Phone `{extra.get('helpdesk_phone', 'N/A')}` | Email `{extra.get('helpdesk_email', 'N/A')}`\n"
+        if extra.get("checked_at"):
+            extra_section += f"- **Last Verified At:** {extra['checked_at']}\n"
+        markdown += extra_section
     return slug, markdown
 
 # Backwards compatibility alias

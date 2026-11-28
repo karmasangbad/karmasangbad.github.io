@@ -22,6 +22,7 @@ from scrapers.employment_news_scraper import get_employment_news_notices
 from scrapers.wbpsc_scraper import get_wbpsc_notices
 from scrapers.wbprb_scraper import get_wbprb_notices
 from scrapers.karmasangsthan_scraper import get_all_karmasangsthan_notices
+from scrapers.yuvashakti_scraper import get_yuvashakti_notices
 from gemini_formatter import format_job_to_markdown
 from fb_publisher import auto_publish_job_to_fb
 
@@ -115,6 +116,14 @@ def run_pipeline():
         all_notices.extend(ks_papers)
     except Exception as e:
         print(f"[Runner] Weekly papers error: {e}")
+
+    # 9. Banglar Yuba Shakti / Yuba Sathi Portal (Daily Live Status & Form Links)
+    try:
+        yuva = get_yuvashakti_notices(limit=5)
+        print(f"[Runner] Fetched {len(yuva)} notices from Banglar Yuba Shakti.")
+        all_notices.extend(yuva)
+    except Exception as e:
+        print(f"[Runner] Yuva Shakti error: {e}")
 
     new_posts_count = 0
     today_str = datetime.now().strftime("%Y-%m-%d")
