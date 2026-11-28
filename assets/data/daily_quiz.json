@@ -1,0 +1,666 @@
+{
+  "date": "2026-11-28",
+  "display_date": "28 Nov 2026",
+  "title": "Daily 50-MCQ Govt Exam Mock Test (28 Nov 2026)",
+  "exam_level": "PSC / Railway / Police / SSC",
+  "total_questions": 50,
+  "subjects": [
+    "Mathematics",
+    "History",
+    "Geography",
+    "GK & Polity",
+    "General Science"
+  ],
+  "questions": [
+    {
+      "subject": "Mathematics",
+      "question": "What is 20% of 200?",
+      "options": [
+        "48",
+        "32",
+        "39",
+        "40"
+      ],
+      "answer": 3,
+      "explanation": "(20 / 100) × 200 = 40.",
+      "id": 1
+    },
+    {
+      "subject": "Mathematics",
+      "question": "An article is bought for Rs 400 and sold at a profit of 15%. Find the selling price.",
+      "options": [
+        "465 Rs",
+        "460 Rs",
+        "470 Rs",
+        "456 Rs"
+      ],
+      "answer": 1,
+      "explanation": "SP = 400 × (100 + 15) / 100 = Rs 460.",
+      "id": 2
+    },
+    {
+      "subject": "Mathematics",
+      "question": "Find the Simple Interest on Rs 2000 at 10% per annum for 4 years.",
+      "options": [
+        "805 Rs",
+        "812 Rs",
+        "800 Rs",
+        "798 Rs"
+      ],
+      "answer": 2,
+      "explanation": "SI = (P × R × T) / 100 = (2000 × 10 × 4) / 100 = Rs 800.",
+      "id": 3
+    },
+    {
+      "subject": "Mathematics",
+      "question": "A train travels at a speed of 54 km/hr. How much distance will it cover in 5 hours?",
+      "options": [
+        "270 km",
+        "268 km",
+        "273 km",
+        "276 km"
+      ],
+      "answer": 0,
+      "explanation": "Distance = Speed × Time = 54 × 5 = 270 km.",
+      "id": 4
+    },
+    {
+      "subject": "Mathematics",
+      "question": "Convert a speed of 108 km/hr into m/s.",
+      "options": [
+        "35 m/s",
+        "26 m/s",
+        "42 m/s",
+        "30 m/s"
+      ],
+      "answer": 3,
+      "explanation": "108 × (5/18) = 30 m/s.",
+      "id": 5
+    },
+    {
+      "subject": "Mathematics",
+      "question": "A can complete a work in 6 days and B can complete it in 12 days. In how many days can they complete it together?",
+      "options": [
+        "4 days",
+        "2 days",
+        "7 days",
+        "9 days"
+      ],
+      "answer": 0,
+      "explanation": "Together = (6 × 12) / (6 + 12) = 4 days.",
+      "id": 6
+    },
+    {
+      "subject": "Mathematics",
+      "question": "Find the average of 26, 28, 30, 32, 34.",
+      "options": [
+        "30",
+        "42",
+        "40",
+        "25"
+      ],
+      "answer": 0,
+      "explanation": "Sum = 150, Count = 5. Average = 150 / 5 = 30.",
+      "id": 7
+    },
+    {
+      "subject": "Mathematics",
+      "question": "Rs 105 is divided between A and B in the ratio 3:4. What is A's share?",
+      "options": [
+        "47 Rs",
+        "46 Rs",
+        "50 Rs",
+        "45 Rs"
+      ],
+      "answer": 3,
+      "explanation": "A's share = (3 / 7) × 105 = Rs 45.",
+      "id": 8
+    },
+    {
+      "subject": "Mathematics",
+      "question": "Find the next number in the series: 9, 17, 25, 33, ?",
+      "options": [
+        "43",
+        "41",
+        "44",
+        "33"
+      ],
+      "answer": 1,
+      "explanation": "Each term increases by +8. Next term = 33 + 8 = 41.",
+      "id": 9
+    },
+    {
+      "subject": "Mathematics",
+      "question": "Find the perimeter of a rectangle with length 14 cm and breadth 8 cm.",
+      "options": [
+        "44 cm",
+        "47 cm",
+        "42 cm",
+        "43 cm"
+      ],
+      "answer": 0,
+      "explanation": "Perimeter = 2 × (L + B) = 2 × (14 + 8) = 44 cm.",
+      "id": 10
+    },
+    {
+      "subject": "History",
+      "question": "Who founded the 'Forward Bloc' in 1939?",
+      "options": [
+        "Subhas Chandra Bose",
+        "Chittaranjan Das",
+        "Bhagat Singh",
+        "Jawaharlal Nehru"
+      ],
+      "answer": 0,
+      "explanation": "Subhas Chandra Bose founded the All India Forward Bloc in 1939 after resigning from Congress.",
+      "id": 11
+    },
+    {
+      "subject": "History",
+      "question": "In which session of Congress was 'Purna Swaraj' (Complete Independence) declared?",
+      "options": [
+        "Lahore Session 1929",
+        "Surat Session 1907",
+        "Calcutta Session 1928",
+        "Karachi Session 1931"
+      ],
+      "answer": 0,
+      "explanation": "The Lahore Session of 1929 under Jawaharlal Nehru passed the Purna Swaraj resolution.",
+      "id": 12
+    },
+    {
+      "subject": "History",
+      "question": "Who wrote the famous book 'Anandamath'?",
+      "options": [
+        "Sarat Chandra Chattopadhyay",
+        "Bankim Chandra Chattopadhyay",
+        "Dinabandhu Mitra",
+        "Rabindranath Tagore"
+      ],
+      "answer": 1,
+      "explanation": "Bankim Chandra Chattopadhyay wrote Anandamath (1882), which contains 'Vande Mataram'.",
+      "id": 13
+    },
+    {
+      "subject": "History",
+      "question": "Who founded the 'Atmiya Sabha' in 1815?",
+      "options": [
+        "Raja Ram Mohan Roy",
+        "Debendranath Tagore",
+        "Henry Derozio",
+        "Keshab Chandra Sen"
+      ],
+      "answer": 0,
+      "explanation": "Raja Ram Mohan Roy founded Atmiya Sabha in Calcutta in 1815.",
+      "id": 14
+    },
+    {
+      "subject": "History",
+      "question": "The 'Dandi March' (Salt Satyagraha) started in:",
+      "options": [
+        "April 1929",
+        "January 1922",
+        "March 1930",
+        "August 1942"
+      ],
+      "answer": 2,
+      "explanation": "Gandhiji started the Dandi March from Sabarmati Ashram on 12 March 1930.",
+      "id": 15
+    },
+    {
+      "subject": "History",
+      "question": "Who built the 'Adina Mosque' in Pandua, Bengal?",
+      "options": [
+        "Iliyas Shah",
+        "Ghiyasuddin Azam Shah",
+        "Alauddin Hussain Shah",
+        "Sikandar Shah"
+      ],
+      "answer": 3,
+      "explanation": "Sultan Sikandar Shah of the Ilyas Shahi dynasty built the Adina Mosque in 1373.",
+      "id": 16
+    },
+    {
+      "subject": "History",
+      "question": "The Permanent Settlement of Bengal (1793) was introduced by:",
+      "options": [
+        "Robert Clive",
+        "Lord Wellesley",
+        "Lord Dalhousie",
+        "Lord Cornwallis"
+      ],
+      "answer": 3,
+      "explanation": "Lord Cornwallis introduced the Permanent Settlement (Zamindari system) in 1793.",
+      "id": 17
+    },
+    {
+      "subject": "History",
+      "question": "Which Gupta ruler is known as the 'Napoleon of India'?",
+      "options": [
+        "Chandragupta I",
+        "Samudragupta",
+        "Skandagupta",
+        "Chandragupta II"
+      ],
+      "answer": 1,
+      "explanation": "Historian V.A. Smith called Samudragupta the 'Napoleon of India' for his extensive military conquests.",
+      "id": 18
+    },
+    {
+      "subject": "History",
+      "question": "Who gave the slogan 'Inquilab Zindabad' popularised during the freedom struggle?",
+      "options": [
+        "Bhagat Singh",
+        "Ram Prasad Bismil",
+        "Hasrat Mohani",
+        "Chandrashekhar Azad"
+      ],
+      "answer": 2,
+      "explanation": "Coined by Maulana Hasrat Mohani in 1921 and popularised by Bhagat Singh.",
+      "id": 19
+    },
+    {
+      "subject": "History",
+      "question": "The Indus Valley site 'Lothal' is located in which modern state?",
+      "options": [
+        "Haryana",
+        "Gujarat",
+        "Punjab",
+        "Rajasthan"
+      ],
+      "answer": 1,
+      "explanation": "Lothal, famous for its ancient dockyard, is located in Gujarat.",
+      "id": 20
+    },
+    {
+      "subject": "Geography",
+      "question": "Chilika Lake, India's largest brackish water lagoon, is in:",
+      "options": [
+        "West Bengal",
+        "Kerala",
+        "Andhra Pradesh",
+        "Odisha"
+      ],
+      "answer": 3,
+      "explanation": "Chilika Lake is located in Odisha.",
+      "id": 21
+    },
+    {
+      "subject": "Geography",
+      "question": "Which planet is known as the 'Morning Star' and 'Evening Star'?",
+      "options": [
+        "Jupiter",
+        "Mercury",
+        "Mars",
+        "Venus"
+      ],
+      "answer": 3,
+      "explanation": "Venus is the brightest planet and is commonly called the Morning Star and Evening Star.",
+      "id": 22
+    },
+    {
+      "subject": "Geography",
+      "question": "Where is the 'Sundarbans National Park' located?",
+      "options": [
+        "Assam",
+        "Odisha",
+        "Bihar",
+        "West Bengal"
+      ],
+      "answer": 3,
+      "explanation": "Sundarbans National Park is located in South 24 Parganas, West Bengal.",
+      "id": 23
+    },
+    {
+      "subject": "Geography",
+      "question": "Which pass connects Sikkim with Tibet (China)?",
+      "options": [
+        "Nathu La",
+        "Shipki La",
+        "Rohtang Pass",
+        "Zoji La"
+      ],
+      "answer": 0,
+      "explanation": "Nathu La is a mountain pass in the Himalayas connecting Sikkim with Tibet.",
+      "id": 24
+    },
+    {
+      "subject": "Geography",
+      "question": "Which state has the longest coastline in India?",
+      "options": [
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Gujarat",
+        "Maharashtra"
+      ],
+      "answer": 2,
+      "explanation": "Gujarat has the longest coastline in India (~1,600 km).",
+      "id": 25
+    },
+    {
+      "subject": "Geography",
+      "question": "Which river is known as the 'Sorrow of Bengal'?",
+      "options": [
+        "Kosi",
+        "Teesta",
+        "Hooghly",
+        "Damodar"
+      ],
+      "answer": 3,
+      "explanation": "The Damodar River was historically called the 'Sorrow of Bengal' due to frequent floods.",
+      "id": 26
+    },
+    {
+      "subject": "Geography",
+      "question": "Which layer of the atmosphere contains the Ozone Layer?",
+      "options": [
+        "Stratosphere",
+        "Thermosphere",
+        "Mesosphere",
+        "Troposphere"
+      ],
+      "answer": 0,
+      "explanation": "The ozone layer is concentrated in the lower portion of the Stratosphere.",
+      "id": 27
+    },
+    {
+      "subject": "Geography",
+      "question": "Kaziranga National Park in Assam is famous for:",
+      "options": [
+        "One-horned Rhinoceros",
+        "Asiatic Lion",
+        "Snow Leopard",
+        "Bengal Tiger"
+      ],
+      "answer": 0,
+      "explanation": "Kaziranga is a UNESCO World Heritage site famous for the Indian one-horned rhinoceros.",
+      "id": 28
+    },
+    {
+      "subject": "Geography",
+      "question": "Which is the smallest state of India by area?",
+      "options": [
+        "Mizoram",
+        "Goa",
+        "Sikkim",
+        "Tripura"
+      ],
+      "answer": 1,
+      "explanation": "Goa is the smallest state in India by area (3,702 sq km).",
+      "id": 29
+    },
+    {
+      "subject": "Geography",
+      "question": "Which is the longest river in India?",
+      "options": [
+        "Yamuna",
+        "Brahmaputra",
+        "Godavari",
+        "Ganga"
+      ],
+      "answer": 3,
+      "explanation": "The Ganga (2,525 km) is the longest river flowing through India.",
+      "id": 30
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Who wrote the Indian National Anthem 'Jana Gana Mana'?",
+      "options": [
+        "Kazi Nazrul Islam",
+        "Bankim Chandra Chattopadhyay",
+        "Sarojini Naidu",
+        "Rabindranath Tagore"
+      ],
+      "answer": 3,
+      "explanation": "Jana Gana Mana was composed by Rabindranath Tagore in Bengali.",
+      "id": 31
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Which Article of the Indian Constitution deals with 'Abolition of Untouchability'?",
+      "options": [
+        "Article 21",
+        "Article 19",
+        "Article 14",
+        "Article 17"
+      ],
+      "answer": 3,
+      "explanation": "Article 17 abolishes untouchability and forbids its practice in any form.",
+      "id": 32
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Which is the national aquatic animal of India?",
+      "options": [
+        "Ganges River Dolphin",
+        "Olive Ridley Turtle",
+        "Golden Mahseer",
+        "Gharial"
+      ],
+      "answer": 0,
+      "explanation": "The Ganges River Dolphin was declared the National Aquatic Animal of India in 2009.",
+      "id": 33
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Which day is observed as 'World Environment Day'?",
+      "options": [
+        "16 September",
+        "11 July",
+        "22 April",
+        "5 June"
+      ],
+      "answer": 3,
+      "explanation": "World Environment Day is celebrated annually on 5 June.",
+      "id": 34
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "What is the minimum age required to become a member of the Lok Sabha?",
+      "options": [
+        "21 years",
+        "30 years",
+        "25 years",
+        "35 years"
+      ],
+      "answer": 2,
+      "explanation": "A citizen must be at least 25 years old to contest Lok Sabha elections.",
+      "id": 35
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Which city is home to the Eden Gardens cricket stadium?",
+      "options": [
+        "Mumbai",
+        "Delhi",
+        "Chennai",
+        "Kolkata"
+      ],
+      "answer": 3,
+      "explanation": "Eden Gardens is located in Kolkata, West Bengal.",
+      "id": 36
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Which Constitutional Amendment lowered the voting age from 21 to 18 years?",
+      "options": [
+        "73rd Amendment",
+        "44th Amendment",
+        "42nd Amendment",
+        "61st Amendment"
+      ],
+      "answer": 3,
+      "explanation": "The 61st Constitutional Amendment Act, 1988 lowered the voting age from 21 to 18.",
+      "id": 37
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Where is the headquarters of the Reserve Bank of India (RBI) located?",
+      "options": [
+        "Mumbai",
+        "Chennai",
+        "Kolkata",
+        "New Delhi"
+      ],
+      "answer": 0,
+      "explanation": "RBI's central office was moved from Calcutta to Mumbai in 1937.",
+      "id": 38
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Which body conducts the UPSC Civil Services Examination?",
+      "options": [
+        "NITI Aayog",
+        "Staff Selection Commission",
+        "Union Public Service Commission",
+        "Ministry of Home Affairs"
+      ],
+      "answer": 2,
+      "explanation": "UPSC is a constitutional body under Article 315 that conducts Civil Services Exams.",
+      "id": 39
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "In India, 'Money Bill' can only be introduced in:",
+      "options": [
+        "Either House",
+        "Rajya Sabha",
+        "Joint Sitting",
+        "Lok Sabha"
+      ],
+      "answer": 3,
+      "explanation": "Under Article 110 & 109, a Money Bill can only be introduced in the Lok Sabha.",
+      "id": 40
+    },
+    {
+      "subject": "General Science",
+      "question": "Which gland is known as the 'Master Gland' of the human body?",
+      "options": [
+        "Thyroid Gland",
+        "Adrenal Gland",
+        "Pancreas",
+        "Pituitary Gland"
+      ],
+      "answer": 3,
+      "explanation": "The pituitary gland regulates several other endocrine glands.",
+      "id": 41
+    },
+    {
+      "subject": "General Science",
+      "question": "What is the normal human body temperature in Celsius?",
+      "options": [
+        "37°C",
+        "39°C",
+        "35°C",
+        "98.6°C"
+      ],
+      "answer": 0,
+      "explanation": "Normal human body temperature is approximately 37°C (98.6°F).",
+      "id": 42
+    },
+    {
+      "subject": "General Science",
+      "question": "What is the SI unit of Electric Current?",
+      "options": [
+        "Volt",
+        "Ampere",
+        "Watt",
+        "Ohm"
+      ],
+      "answer": 1,
+      "explanation": "Ampere (A) is the SI base unit of electric current.",
+      "id": 43
+    },
+    {
+      "subject": "General Science",
+      "question": "What is the chemical symbol of Gold?",
+      "options": [
+        "Ag",
+        "Fe",
+        "Au",
+        "Gd"
+      ],
+      "answer": 2,
+      "explanation": "Au comes from the Latin word 'Aurum', meaning gold.",
+      "id": 44
+    },
+    {
+      "subject": "General Science",
+      "question": "Dry ice is the solid form of:",
+      "options": [
+        "Water",
+        "Carbon Dioxide",
+        "Nitrogen",
+        "Oxygen"
+      ],
+      "answer": 1,
+      "explanation": "Dry ice is solid Carbon Dioxide (CO2), which sublimates directly to gas.",
+      "id": 45
+    },
+    {
+      "subject": "General Science",
+      "question": "What is the chemical formula of common table salt?",
+      "options": [
+        "NaHCO3",
+        "CaCO3",
+        "NaCl",
+        "KCl"
+      ],
+      "answer": 2,
+      "explanation": "Table salt is Sodium Chloride (NaCl).",
+      "id": 46
+    },
+    {
+      "subject": "General Science",
+      "question": "Which blood group is known as the 'Universal Donor'?",
+      "options": [
+        "AB Positive",
+        "B Negative",
+        "A Positive",
+        "O Negative"
+      ],
+      "answer": 3,
+      "explanation": "O Negative red blood cells lack A, B, and Rh antigens, making them universal donors.",
+      "id": 47
+    },
+    {
+      "subject": "General Science",
+      "question": "Which instrument is used to measure atmospheric pressure?",
+      "options": [
+        "Barometer",
+        "Hygrometer",
+        "Thermometer",
+        "Anemometer"
+      ],
+      "answer": 0,
+      "explanation": "A barometer measures atmospheric pressure.",
+      "id": 48
+    },
+    {
+      "subject": "General Science",
+      "question": "Which metal is liquid at room temperature?",
+      "options": [
+        "Lead",
+        "Sodium",
+        "Mercury",
+        "Zinc"
+      ],
+      "answer": 2,
+      "explanation": "Mercury (Hg) is the only metal that is liquid at standard room temperature.",
+      "id": 49
+    },
+    {
+      "subject": "General Science",
+      "question": "Which lens is used to correct Myopia (short-sightedness)?",
+      "options": [
+        "Cylindrical Lens",
+        "Convex Lens",
+        "Concave Lens",
+        "Bifocal Lens"
+      ],
+      "answer": 2,
+      "explanation": "A diverging (concave) lens corrects myopia by focusing light further back onto the retina.",
+      "id": 50
+    }
+  ]
+}

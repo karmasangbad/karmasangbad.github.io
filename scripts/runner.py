@@ -25,6 +25,7 @@ from scrapers.karmasangsthan_scraper import get_all_karmasangsthan_notices
 from scrapers.yuvashakti_scraper import get_yuvashakti_notices
 from gemini_formatter import format_job_to_markdown
 from fb_publisher import auto_publish_job_to_fb
+from quiz_generator import generate_daily_quiz
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 POSTS_DIR = os.path.join(BASE_DIR, "_posts")
@@ -160,6 +161,13 @@ def run_pipeline():
 
     history["seen_ids"] = list(seen_ids)
     save_history(history)
+
+    # Refresh daily 50-MCQ quiz JSON for homepage
+    try:
+        generate_daily_quiz()
+    except Exception as q_err:
+        print(f"[Runner] Daily Quiz generation error: {q_err}")
+
     print(f"[Runner] Completed successfully. {new_posts_count} new job articles published.")
 
 if __name__ == "__main__":

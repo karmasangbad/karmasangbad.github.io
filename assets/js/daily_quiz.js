@@ -1,0 +1,306 @@
+// Daily 50-MCQ Govt Exam Quiz Controller
+let quizData = null;
+let currentIdx = 0;
+let userAnswers = [];
+let timerSeconds = 0;
+let timerInterval = null;
+let lastResultSummary = null;
+
+document.addEventListener("DOMContentLoaded", async () => {
+  try {
+    const resp = await fetch("/assets/data/daily_quiz.json?v=" + new Date().toISOString().slice(0, 10));
+    if (!resp.ok) throw new Error("Failed to load daily quiz JSON");
+    quizData = await resp.json();
+    const badge = document.getElementById("quizDateBadge");
+    if (badge && quizData) {
+      badge.textContent = `Daily Mock Test • ${quizData.display_date} • ${quizData.total_questions} MCQs`;
+    }
+  } catch (err) {
+    console.error("[DailyQuiz] Error loading quiz:", err);
+    const badge = document.getElementById("quizDateBadge");
+    if (badge) badge.textContent = "Daily 50-MCQ Mock Test";
+  }
+});
+
+function startDailyQuiz() {
+  if (!quizData || !quizData.questions || !quizData.questions.length) {
+    alert("Quiz questions are still loading. Please try again in a second.");
+    return;
+  }
+
+  currentIdx = 0;
+  userAnswers = new Array(quizData.questions.length).fill(null);
+  timerSeconds = 0;
+  lastResultSummary = null;
+
+  document.getElementById("quizIntroBar").classList.add("hidden");
+  document.getElementById("quizHeaderActions").classList.add("hidden");
+  document.getElementById("quizResultScreen").classList.add("hidden");
+  document.getElementById("quizReviewContainer").classList.add("hidden");
+  document.getElementById("quizWorkspace").classList.remove("hidden");
+
+  if (timerInterval) clearInterval(timerInterval);
+  updateTimerDisplay();
+  timerInterval = setInterval(() => {
+    timerSeconds++;
+    updateTimerDisplay();
+  }, 1000);
+
+  renderPalette();
+  renderQuestion();
+}
+
+function updateTimerDisplay() {
+  const mins = String(Math.floor(timerSeconds / 60)).padStart(2, "0");
+  const secs = String(timerSeconds % 60).padStart(2, "0");
+  const el = document.getElementById("quizTimerDisplay");
+  if (el) el.textContent = `${mins}:${secs}`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("quizPaletteGrid");
+  if (!grid || !quizData) return;
+  grid.innerHTML = "";
+
+  quizData.questions.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.textContent = idx + 1;
+    btn.onclick = () => {
+      currentIdx = idx;
+      renderQuestion();
+    };
+    const isAnswered = userAnswers[idx] !== null;
+    const isCurrent = idx === currentIdx;
+    btn.className = `h-7 rounded text-[11px] font-bold transition cursor-pointer ${
+      isCurrent
+        ? "ring-2 ring-blue-600 " + (isAnswered ? "bg-emerald-600 text-white" : "bg-blue-50 text-blue-800 border border-blue-400")
+        : isAnswered
+        ? "bg-emerald-500 text-white hover:bg-emerald-600"
+        : "bg-white text-slate-700 border border-slate-300 hover:bg-slate-100"
+    }`;
+    grid.appendChild(btn);
+  });
+}
+
+function renderQuestion() {
+  const total = quizData.questions.length;
+  const q = quizData.questions[currentIdx];
+
+  document.getElementById("quizQuestionCounter").textContent = `Question ${currentIdx + 1} of ${total}`;
+  document.getElementById("quizSubjectBadge").textContent = q.subject;
+  document.getElementById("quizQuestionText").textContent = `${currentIdx + 1}. ${q.question}`;
+
+  const attempted = userAnswers.filter((a) => a !== null).length;
+  document.getElementById("quizAttemptedCount").textContent = `Attempted: ${attempted} / ${total}`;
+  document.getElementById("quizProgressBar").style.width = `${Math.round(((currentIdx + 1) / total) * 100)}%`;
+
+  const optsContainer = document.getElementById("quizOptionsContainer");
+  optsContainer.innerHTML = "";
+  const letters = ["A", "B", "C", "D"];
+
+  q.options.forEach((optText, oIdx) => {
+    const selected = userAnswers[currentIdx] === oIdx;
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.onclick = () => selectQuizOption(oIdx);
+    btn.className = `w-full text-left p-3.5 rounded-xl border-2 transition flex items-center gap-3 cursor-pointer ${
+      selected
+        ? "border-emerald-600 bg-emerald-50 text-emerald-950 font-bold shadow-sm"
+        : "border-slate-200 bg-white hover:border-emerald-300 hover:bg-slate-50 text-slate-800 font-medium"
+    }`;
+    btn.innerHTML = `
+      <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-extrabold shrink-0 ${
+        selected ? "bg-emerald-600 text-white" : "bg-slate-100 text-slate-700"
+      }">${letters[oIdx]}</span>
+      <span class="text-sm">${escapeHtml(optText)}</span>
+    `;
+    optsContainer.appendChild(btn);
+  });
+
+  document.getElementById("prevQBtn").disabled = currentIdx === 0;
+  document.getElementById("prevQBtn").classList.toggle("opacity-40", currentIdx === 0);
+  const nextBtn = document.getElementById("nextQBtn");
+  if (currentIdx === total - 1) {
+    nextBtn.innerHTML = `Finish &amp; Submit <i class="fas fa-check-circle ml-1"></i>`;
+    nextBtn.onclick = submitDailyQuiz;
+  } else {
+    nextBtn.innerHTML = `Next <i class="fas fa-arrow-right ml-1"></i>`;
+    nextBtn.onclick = nextQuizQuestion;
+  }
+
+  renderPalette();
+}
+
+function selectQuizOption(optIdx) {
+  userAnswers[currentIdx] = optIdx;
+  renderQuestion();
+}
+
+function clearCurrentAnswer() {
+  userAnswers[currentIdx] = null;
+  renderQuestion();
+}
+
+function prevQuizQuestion() {
+  if (currentIdx > 0) {
+    currentIdx--;
+    renderQuestion();
+  }
+}
+
+function nextQuizQuestion() {
+  if (currentIdx < quizData.questions.length - 1) {
+    currentIdx++;
+    renderQuestion();
+  }
+}
+
+function submitDailyQuiz() {
+  if (timerInterval) {
+    clearInterval(timerInterval);
+    timerInterval = null;
+  }
+
+  const total = quizData.questions.length;
+  let correct = 0;
+  let wrong = 0;
+  let skipped = 0;
+  const subjectStats = {};
+
+  quizData.questions.forEach((q, idx) => {
+    if (!subjectStats[q.subject]) {
+      subjectStats[q.subject] = { correct: 0, total: 0 };
+    }
+    subjectStats[q.subject].total++;
+
+    const ans = userAnswers[idx];
+    if (ans === null) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+      subjectStats[q.subject].correct++;
+    } else {
+      wrong++;
+    }
+  });
+
+  const percent = Math.round((correct / total) * 100);
+  const mins = String(Math.floor(timerSeconds / 60)).padStart(2, "0");
+  const secs = String(timerSeconds % 60).padStart(2, "0");
+  const timeStr = `${mins}:${secs}`;
+
+  let gradeMsg = "Keep practicing daily to boost your score!";
+  if (percent >= 80) gradeMsg = "Outstanding! Exam-ready performance!";
+  else if (percent >= 60) gradeMsg = "Very Good! Keep up the consistent preparation.";
+  else if (percent >= 40) gradeMsg = "Good start! Review the explanations below to improve.";
+
+  lastResultSummary = {
+    correct,
+    total,
+    percent,
+    wrong,
+    skipped,
+    timeStr,
+    date: quizData.display_date
+  };
+
+  document.getElementById("quizWorkspace").classList.add("hidden");
+  document.getElementById("quizResultScreen").classList.remove("hidden");
+  document.getElementById("quizHeaderActions").classList.remove("hidden");
+
+  document.getElementById("resScore").textContent = `${correct} / ${total}`;
+  document.getElementById("resPercent").textContent = `${percent}%`;
+  document.getElementById("resWrongSkipped").textContent = `${wrong} / ${skipped}`;
+  document.getElementById("resTimeTaken").textContent = timeStr;
+  document.getElementById("resultPerformanceMsg").textContent = gradeMsg;
+
+  const breakdownEl = document.getElementById("resSubjectBreakdown");
+  breakdownEl.innerHTML = "";
+  Object.entries(subjectStats).forEach(([subj, st]) => {
+    const card = document.createElement("div");
+    card.className = "bg-slate-50 border border-slate-200 rounded-xl p-3 text-center";
+    card.innerHTML = `
+      <span class="block text-[11px] font-bold text-slate-500 truncate">${escapeHtml(subj)}</span>
+      <span class="text-base font-extrabold text-slate-900">${st.correct} / ${st.total}</span>
+    `;
+    breakdownEl.appendChild(card);
+  });
+
+  buildAnswerReview();
+}
+
+function buildAnswerReview() {
+  const container = document.getElementById("quizReviewContainer");
+  container.innerHTML = "";
+  const letters = ["A", "B", "C", "D"];
+
+  quizData.questions.forEach((q, idx) => {
+    const uAns = userAnswers[idx];
+    const isCorrect = uAns === q.answer;
+    const isSkipped = uAns === null;
+
+    const statusBadge = isSkipped
+      ? `<span class="px-2 py-0.5 rounded bg-slate-200 text-slate-700 text-[11px] font-bold">Skipped</span>`
+      : isCorrect
+      ? `<span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-[11px] font-bold">Correct</span>`
+      : `<span class="px-2 py-0.5 rounded bg-red-100 text-red-800 text-[11px] font-bold">Wrong</span>`;
+
+    const card = document.createElement("div");
+    card.className = `p-4 rounded-xl border ${isCorrect ? "border-emerald-200 bg-emerald-50/40" : isSkipped ? "border-slate-200 bg-slate-50" : "border-red-200 bg-red-50/30"}`;
+    card.innerHTML = `
+      <div class="flex items-center justify-between gap-2 mb-1.5">
+        <span class="text-xs font-bold text-slate-500">Q${idx + 1} • ${escapeHtml(q.subject)}</span>
+        ${statusBadge}
+      </div>
+      <p class="text-sm font-bold text-slate-900 mb-2">${escapeHtml(q.question)}</p>
+      <div class="text-xs space-y-1">
+        ${!isSkipped && !isCorrect ? `<p class="text-red-700">Your Answer: <b>${letters[uAns]}. ${escapeHtml(q.options[uAns])}</b></p>` : ""}
+        <p class="text-emerald-800">Correct Answer: <b>${letters[q.answer]}. ${escapeHtml(q.options[q.answer])}</b></p>
+        <p class="text-slate-600 mt-1"><i>Explanation:</i> ${escapeHtml(q.explanation || "")}</p>
+      </div>
+    `;
+    container.appendChild(card);
+  });
+}
+
+function toggleAnswerReview() {
+  const el = document.getElementById("quizReviewContainer");
+  el.classList.toggle("hidden");
+}
+
+function _getShareText() {
+  if (!lastResultSummary) return "Try today's 50-MCQ Govt Exam Mock Test on KarmaSangbad!";
+  const r = lastResultSummary;
+  return `I scored ${r.correct}/${r.total} (${r.percent}%) in ${r.date}'s Daily 50-MCQ Govt Exam Mock Test (PSC / Railway / Police) on KarmaSangbad! Time taken: ${r.timeStr}. Test your preparation now:`;
+}
+
+function shareQuizOnFacebook() {
+  const url = encodeURIComponent("https://karmasangbad.github.io/#daily-quiz");
+  const quote = encodeURIComponent(_getShareText());
+  window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}&quote=${quote}`, "_blank", "noopener,noreferrer");
+}
+
+function shareQuizOnWhatsApp() {
+  const msg = encodeURIComponent(`${_getShareText()} https://karmasangbad.github.io/#daily-quiz`);
+  window.open(`https://api.whatsapp.com/send?text=${msg}`, "_blank", "noopener,noreferrer");
+}
+
+function copyQuizResult() {
+  const text = `${_getShareText()} https://karmasangbad.github.io/#daily-quiz`;
+  navigator.clipboard.writeText(text).then(() => {
+    const lbl = document.getElementById("copyBtnText");
+    if (lbl) {
+      lbl.textContent = "Copied!";
+      setTimeout(() => (lbl.textContent = "Copy Result"), 2000);
+    }
+  });
+}
+
+function escapeHtml(str) {
+  return String(str)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
