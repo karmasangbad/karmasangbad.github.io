@@ -14,652 +14,652 @@
   "questions": [
     {
       "subject": "Mathematics",
-      "question": "What is 20% of 600?",
+      "question": "A can complete a work in 6 days and B can complete it in 12 days. In how many days can they complete it together?",
       "options": [
-        "122",
-        "130",
-        "120",
-        "121"
+        "4 days",
+        "7 days",
+        "16 days",
+        "5 days"
       ],
-      "answer": 2,
-      "explanation": "(20 / 100) × 600 = 120.",
+      "answer": 0,
+      "explanation": "Together = (6 × 12) / (6 + 12) = 4 days.",
       "id": 1
     },
     {
       "subject": "Mathematics",
-      "question": "An article is bought for Rs 400 and sold at a profit of 20%. Find the selling price.",
+      "question": "Find the Simple Interest on Rs 4000 at 12% per annum for 3 years.",
       "options": [
-        "472 Rs",
-        "482 Rs",
-        "480 Rs",
-        "488 Rs"
+        "1441 Rs",
+        "1436 Rs",
+        "1435 Rs",
+        "1440 Rs"
       ],
-      "answer": 2,
-      "explanation": "SP = 400 × (100 + 20) / 100 = Rs 480.",
+      "answer": 3,
+      "explanation": "SI = (4000 × 12 × 3) / 100 = Rs 1440.",
       "id": 2
     },
     {
       "subject": "Mathematics",
-      "question": "Find the Simple Interest on Rs 5000 at 5% per annum for 3 years.",
+      "question": "The marked price of an item is Rs 2000. If a discount of 20% is given, what is the selling price?",
       "options": [
-        "745 Rs",
-        "756 Rs",
-        "760 Rs",
-        "750 Rs"
+        "1604 Rs",
+        "1601 Rs",
+        "1600 Rs",
+        "1599 Rs"
       ],
-      "answer": 3,
-      "explanation": "SI = (P × R × T) / 100 = (5000 × 5 × 3) / 100 = Rs 750.",
+      "answer": 2,
+      "explanation": "SP = 2000 - (20% of 2000) = Rs 1600.",
       "id": 3
     },
     {
       "subject": "Mathematics",
-      "question": "A train travels at a speed of 45 km/hr. How much distance will it cover in 2 hours?",
+      "question": "Find the average of 41, 44, 47, 50, 53.",
       "options": [
-        "88 km",
-        "96 km",
-        "90 km",
-        "93 km"
+        "39",
+        "43",
+        "46",
+        "47"
       ],
-      "answer": 2,
-      "explanation": "Distance = Speed × Time = 45 × 2 = 90 km.",
+      "answer": 3,
+      "explanation": "Sum = 235, Count = 5. Average = 235 / 5 = 47.",
       "id": 4
     },
     {
       "subject": "Mathematics",
-      "question": "Convert a speed of 36 km/hr into m/s.",
+      "question": "Rs 300 is divided between A and B in the ratio 3:7. What is A's share?",
       "options": [
-        "9 m/s",
-        "2 m/s",
-        "22 m/s",
-        "10 m/s"
+        "90 Rs",
+        "89 Rs",
+        "84 Rs",
+        "82 Rs"
       ],
-      "answer": 3,
-      "explanation": "36 × (5/18) = 10 m/s.",
+      "answer": 0,
+      "explanation": "A's share = (3 / 10) × 300 = Rs 90.",
       "id": 5
     },
     {
       "subject": "Mathematics",
-      "question": "A can complete a work in 15 days and B can complete it in 30 days. In how many days can they complete it together?",
+      "question": "Find the area of a rectangle whose length is 12 cm and breadth is 8 cm.",
       "options": [
-        "15 days",
-        "2 days",
-        "16 days",
-        "10 days"
+        "98 sq cm",
+        "96 sq cm",
+        "95 sq cm",
+        "97 sq cm"
       ],
-      "answer": 3,
-      "explanation": "Together = (15 × 30) / (15 + 30) = 10 days.",
+      "answer": 1,
+      "explanation": "Area = Length × Breadth = 12 × 8 = 96 sq cm.",
       "id": 6
     },
     {
       "subject": "Mathematics",
-      "question": "Find the average of 24, 26, 28, 30, 32.",
+      "question": "A train travels at a speed of 72 km/hr. How much distance will it cover in 4 hours?",
       "options": [
-        "31",
-        "28",
-        "29",
-        "30"
+        "283 km",
+        "300 km",
+        "288 km",
+        "298 km"
       ],
-      "answer": 1,
-      "explanation": "Sum = 140, Count = 5. Average = 140 / 5 = 28.",
+      "answer": 2,
+      "explanation": "Distance = Speed × Time = 72 × 4 = 288 km.",
       "id": 7
     },
     {
       "subject": "Mathematics",
-      "question": "Rs 140 is divided between A and B in the ratio 2:5. What is A's share?",
+      "question": "An article is bought for Rs 800 and sold at a profit of 20%. Find the selling price.",
       "options": [
-        "40 Rs",
-        "35 Rs",
-        "38 Rs",
-        "48 Rs"
+        "964 Rs",
+        "958 Rs",
+        "955 Rs",
+        "960 Rs"
       ],
-      "answer": 0,
-      "explanation": "A's share = (2 / 7) × 140 = Rs 40.",
+      "answer": 3,
+      "explanation": "SP = 800 × (100 + 20) / 100 = Rs 960.",
       "id": 8
     },
     {
       "subject": "Mathematics",
-      "question": "Find the next number in the series: 6, 10, 14, 18, ?",
+      "question": "What is 35% of 120?",
       "options": [
-        "18",
-        "22",
-        "24",
-        "23"
+        "47",
+        "42",
+        "44",
+        "41"
       ],
       "answer": 1,
-      "explanation": "Each term increases by +4. Next term = 18 + 4 = 22.",
+      "explanation": "(35 / 100) × 120 = 42.",
       "id": 9
     },
     {
       "subject": "Mathematics",
-      "question": "Find the perimeter of a rectangle with length 20 cm and breadth 7 cm.",
+      "question": "Find the next number in the series: 4, 11, 18, 25, ?",
       "options": [
-        "64 cm",
-        "54 cm",
-        "49 cm",
-        "55 cm"
+        "24",
+        "32",
+        "31",
+        "40"
       ],
       "answer": 1,
-      "explanation": "Perimeter = 2 × (L + B) = 2 × (20 + 7) = 54 cm.",
+      "explanation": "Each term increases by +7. Next term = 25 + 7 = 32.",
       "id": 10
     },
     {
       "subject": "History",
-      "question": "Where did Gautama Buddha deliver his first sermon?",
+      "question": "Who was the first woman President of the Indian National Congress?",
       "options": [
-        "Lumbini",
-        "Sarnath",
-        "Bodh Gaya",
-        "Kushinagar"
+        "Sucheta Kripalani",
+        "Vijaya Lakshmi Pandit",
+        "Sarojini Naidu",
+        "Annie Besant"
       ],
-      "answer": 1,
-      "explanation": "Buddha delivered his first sermon (Dharmachakrapravartana) at Sarnath near Varanasi.",
+      "answer": 3,
+      "explanation": "Annie Besant became the first woman President of INC at the 1917 Calcutta Session.",
       "id": 11
     },
     {
       "subject": "History",
-      "question": "The 'Doctrine of Lapse' was introduced by:",
+      "question": "Who was the founder of the 'Satyashodhak Samaj'?",
       "options": [
-        "Lord Canning",
-        "Lord Curzon",
-        "Lord Dalhousie",
-        "Lord Ripon"
+        "Periyar",
+        "Narayana Guru",
+        "Jyotiba Phule",
+        "B.R. Ambedkar"
       ],
       "answer": 2,
-      "explanation": "Lord Dalhousie used the Doctrine of Lapse to annex states like Satara, Jhansi, and Nagpur.",
+      "explanation": "Jyotiba Phule founded Satyashodhak Samaj in Maharashtra in 1873.",
       "id": 12
     },
     {
       "subject": "History",
-      "question": "Who was the court poet of Harshavardhana?",
+      "question": "Who founded the 'Servants of India Society' in 1905?",
       "options": [
-        "Banabhatta",
-        "Harisena",
-        "Ravikirti",
-        "Kalidasa"
+        "Gopal Krishna Gokhale",
+        "Lala Lajpat Rai",
+        "M.G. Ranade",
+        "Bal Gangadhar Tilak"
       ],
       "answer": 0,
-      "explanation": "Banabhatta was the court poet of King Harshavardhana and wrote Harshacharita.",
+      "explanation": "Gopal Krishna Gokhale founded the Servants of India Society in Pune in 1905.",
       "id": 13
     },
     {
       "subject": "History",
-      "question": "Who built the 'Adina Mosque' in Pandua, Bengal?",
+      "question": "Who was the first Governor-General of independent India?",
       "options": [
-        "Ghiyasuddin Azam Shah",
-        "Alauddin Hussain Shah",
-        "Sikandar Shah",
-        "Iliyas Shah"
+        "Dr. Rajendra Prasad",
+        "Warren Hastings",
+        "C. Rajagopalachari",
+        "Lord Mountbatten"
       ],
-      "answer": 2,
-      "explanation": "Sultan Sikandar Shah of the Ilyas Shahi dynasty built the Adina Mosque in 1373.",
+      "answer": 3,
+      "explanation": "Lord Mountbatten served as the first Governor-General of independent India (1947-1948).",
       "id": 14
     },
     {
       "subject": "History",
-      "question": "The 'Dandi March' (Salt Satyagraha) started in:",
+      "question": "Who gave the title 'Mahatma' to Rabindranath Tagore's contemporary Mohandas Karamchand Gandhi?",
       "options": [
-        "August 1942",
-        "March 1930",
-        "April 1929",
-        "January 1922"
+        "Subhas Chandra Bose",
+        "Jawaharlal Nehru",
+        "Gopal Krishna Gokhale",
+        "Rabindranath Tagore"
       ],
-      "answer": 1,
-      "explanation": "Gandhiji started the Dandi March from Sabarmati Ashram on 12 March 1930.",
+      "answer": 3,
+      "explanation": "Rabindranath Tagore is widely credited with popularising the title 'Mahatma' for Gandhiji.",
       "id": 15
+    },
+    {
+      "subject": "History",
+      "question": "The 'Ilbert Bill' controversy occurred during the viceroyalty of:",
+      "options": [
+        "Lord Curzon",
+        "Lord Lytton",
+        "Lord Dufferin",
+        "Lord Ripon"
+      ],
+      "answer": 3,
+      "explanation": "The Ilbert Bill (1883) was introduced during Lord Ripon's tenure.",
+      "id": 16
     },
     {
       "subject": "History",
       "question": "The 'Quit India Movement' was launched in which year?",
       "options": [
         "1930",
-        "1945",
+        "1920",
         "1942",
-        "1920"
+        "1945"
       ],
       "answer": 2,
       "explanation": "Mahatma Gandhi launched the Quit India Movement on 8 August 1942 in Bombay.",
-      "id": 16
-    },
-    {
-      "subject": "History",
-      "question": "The Permanent Settlement of Bengal (1793) was introduced by:",
-      "options": [
-        "Lord Cornwallis",
-        "Lord Wellesley",
-        "Lord Dalhousie",
-        "Robert Clive"
-      ],
-      "answer": 0,
-      "explanation": "Lord Cornwallis introduced the Permanent Settlement (Zamindari system) in 1793.",
       "id": 17
     },
     {
       "subject": "History",
-      "question": "The Jallianwala Bagh massacre occurred on:",
+      "question": "The 'Chauri Chaura' incident (1922) led to the suspension of which movement?",
       "options": [
-        "15 August 1919",
-        "13 April 1920",
-        "23 March 1931",
-        "13 April 1919"
+        "Swadeshi Movement",
+        "Quit India Movement",
+        "Non-Cooperation Movement",
+        "Civil Disobedience Movement"
       ],
-      "answer": 3,
-      "explanation": "The Jallianwala Bagh massacre took place in Amritsar on 13 April 1919.",
+      "answer": 2,
+      "explanation": "Gandhiji suspended the Non-Cooperation Movement after the Chauri Chaura incident in Feb 1922.",
       "id": 18
     },
     {
       "subject": "History",
-      "question": "Who founded the 'Atmiya Sabha' in 1815?",
+      "question": "The 'Partition of Bengal' in 1905 was ordered by:",
       "options": [
-        "Henry Derozio",
-        "Raja Ram Mohan Roy",
-        "Keshab Chandra Sen",
-        "Debendranath Tagore"
+        "Lord Chelmsford",
+        "Lord Curzon",
+        "Lord Minto",
+        "Lord Hardinge"
       ],
       "answer": 1,
-      "explanation": "Raja Ram Mohan Roy founded Atmiya Sabha in Calcutta in 1815.",
+      "explanation": "Lord Curzon ordered the Partition of Bengal in 1905, sparking the Swadeshi Movement.",
       "id": 19
     },
     {
       "subject": "History",
-      "question": "Which Gupta ruler is known as the 'Napoleon of India'?",
+      "question": "In which year did the Battle of Plassey take place?",
       "options": [
-        "Samudragupta",
-        "Chandragupta II",
-        "Chandragupta I",
-        "Skandagupta"
+        "1757",
+        "1764",
+        "1773",
+        "1857"
       ],
       "answer": 0,
-      "explanation": "Historian V.A. Smith called Samudragupta the 'Napoleon of India' for his extensive military conquests.",
+      "explanation": "The Battle of Plassey was fought on 23 June 1757 between the British East India Company and Siraj-ud-Daulah.",
       "id": 20
-    },
-    {
-      "subject": "Geography",
-      "question": "Which state has the longest coastline in India?",
-      "options": [
-        "Gujarat",
-        "Tamil Nadu",
-        "Maharashtra",
-        "Andhra Pradesh"
-      ],
-      "answer": 0,
-      "explanation": "Gujarat has the longest coastline in India (~1,600 km).",
-      "id": 21
-    },
-    {
-      "subject": "Geography",
-      "question": "Chilika Lake, India's largest brackish water lagoon, is in:",
-      "options": [
-        "West Bengal",
-        "Kerala",
-        "Andhra Pradesh",
-        "Odisha"
-      ],
-      "answer": 3,
-      "explanation": "Chilika Lake is located in Odisha.",
-      "id": 22
-    },
-    {
-      "subject": "Geography",
-      "question": "Loktak Lake, famous for floating Phumdis, is in which state?",
-      "options": [
-        "Mizoram",
-        "Assam",
-        "Meghalaya",
-        "Manipur"
-      ],
-      "answer": 3,
-      "explanation": "Loktak Lake is the largest freshwater lake in Northeast India, located in Manipur.",
-      "id": 23
-    },
-    {
-      "subject": "Geography",
-      "question": "Which is the smallest state of India by area?",
-      "options": [
-        "Mizoram",
-        "Sikkim",
-        "Tripura",
-        "Goa"
-      ],
-      "answer": 3,
-      "explanation": "Goa is the smallest state in India by area (3,702 sq km).",
-      "id": 24
     },
     {
       "subject": "Geography",
       "question": "Which ocean is the deepest ocean in the world?",
       "options": [
-        "Atlantic Ocean",
-        "Indian Ocean",
         "Pacific Ocean",
-        "Arctic Ocean"
-      ],
-      "answer": 2,
-      "explanation": "The Pacific Ocean contains the Mariana Trench, the deepest point on Earth.",
-      "id": 25
-    },
-    {
-      "subject": "Geography",
-      "question": "Which pass connects Sikkim with Tibet (China)?",
-      "options": [
-        "Shipki La",
-        "Rohtang Pass",
-        "Nathu La",
-        "Zoji La"
-      ],
-      "answer": 2,
-      "explanation": "Nathu La is a mountain pass in the Himalayas connecting Sikkim with Tibet.",
-      "id": 26
-    },
-    {
-      "subject": "Geography",
-      "question": "Which layer of the atmosphere contains the Ozone Layer?",
-      "options": [
-        "Thermosphere",
-        "Stratosphere",
-        "Troposphere",
-        "Mesosphere"
-      ],
-      "answer": 1,
-      "explanation": "The ozone layer is concentrated in the lower portion of the Stratosphere.",
-      "id": 27
-    },
-    {
-      "subject": "Geography",
-      "question": "Rabi crops are generally harvested in which months?",
-      "options": [
-        "March - April",
-        "October - November",
-        "June - July",
-        "December - January"
+        "Atlantic Ocean",
+        "Arctic Ocean",
+        "Indian Ocean"
       ],
       "answer": 0,
-      "explanation": "Rabi crops (like wheat, mustard) are sown in winter and harvested in spring (March-April).",
-      "id": 28
+      "explanation": "The Pacific Ocean contains the Mariana Trench, the deepest point on Earth.",
+      "id": 21
+    },
+    {
+      "subject": "Geography",
+      "question": "Kaziranga National Park in Assam is famous for:",
+      "options": [
+        "Asiatic Lion",
+        "Bengal Tiger",
+        "One-horned Rhinoceros",
+        "Snow Leopard"
+      ],
+      "answer": 2,
+      "explanation": "Kaziranga is a UNESCO World Heritage site famous for the Indian one-horned rhinoceros.",
+      "id": 22
     },
     {
       "subject": "Geography",
       "question": "Which city is known as the 'Manchester of India'?",
       "options": [
-        "Surat",
         "Ahmedabad",
-        "Kanpur",
-        "Coimbatore"
+        "Surat",
+        "Coimbatore",
+        "Kanpur"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Ahmedabad is called the 'Manchester of India' due to its cotton textile industry.",
+      "id": 23
+    },
+    {
+      "subject": "Geography",
+      "question": "Which Indian state shares its border with the maximum number of states?",
+      "options": [
+        "Madhya Pradesh",
+        "Assam",
+        "Rajasthan",
+        "Uttar Pradesh"
+      ],
+      "answer": 3,
+      "explanation": "Uttar Pradesh borders 8 states and 1 Union Territory (Delhi).",
+      "id": 24
+    },
+    {
+      "subject": "Geography",
+      "question": "Which strait separates India from Sri Lanka?",
+      "options": [
+        "Malacca Strait",
+        "Bering Strait",
+        "Palk Strait",
+        "Hormuz Strait"
+      ],
+      "answer": 2,
+      "explanation": "The Palk Strait separates Tamil Nadu (India) from Jaffna (Sri Lanka).",
+      "id": 25
+    },
+    {
+      "subject": "Geography",
+      "question": "Which river is known as the 'Sorrow of Bengal'?",
+      "options": [
+        "Damodar",
+        "Teesta",
+        "Kosi",
+        "Hooghly"
+      ],
+      "answer": 0,
+      "explanation": "The Damodar River was historically called the 'Sorrow of Bengal' due to frequent floods.",
+      "id": 26
+    },
+    {
+      "subject": "Geography",
+      "question": "Which is the highest peak in India (under Indian administration)?",
+      "options": [
+        "Kanchenjunga",
+        "Nanda Devi",
+        "Kamet",
+        "Anamudi"
+      ],
+      "answer": 0,
+      "explanation": "Kanchenjunga (8,586 m) in Sikkim is the highest mountain peak in India.",
+      "id": 27
+    },
+    {
+      "subject": "Geography",
+      "question": "Which planet has the most prominent ring system in our Solar System?",
+      "options": [
+        "Uranus",
+        "Neptune",
+        "Jupiter",
+        "Saturn"
+      ],
+      "answer": 3,
+      "explanation": "Saturn is famous for its bright, extensive ring system.",
+      "id": 28
+    },
+    {
+      "subject": "Geography",
+      "question": "Which Indian state is the largest producer of tea?",
+      "options": [
+        "Kerala",
+        "Tamil Nadu",
+        "West Bengal",
+        "Assam"
+      ],
+      "answer": 3,
+      "explanation": "Assam is the largest tea-producing state in India, followed by West Bengal.",
       "id": 29
     },
     {
       "subject": "Geography",
       "question": "Silent Valley National Park is located in:",
       "options": [
-        "Karnataka",
+        "Kerala",
         "Uttarakhand",
         "Tamil Nadu",
-        "Kerala"
+        "Karnataka"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Silent Valley National Park is in the Nilgiri Hills of Kerala.",
       "id": 30
     },
     {
       "subject": "GK & Polity",
-      "question": "Who wrote the Indian National Anthem 'Jana Gana Mana'?",
+      "question": "In which year was the Right to Information (RTI) Act enacted?",
       "options": [
-        "Sarojini Naidu",
-        "Bankim Chandra Chattopadhyay",
-        "Rabindranath Tagore",
-        "Kazi Nazrul Islam"
+        "2005",
+        "2008",
+        "2002",
+        "2010"
       ],
-      "answer": 2,
-      "explanation": "Jana Gana Mana was composed by Rabindranath Tagore in Bengali.",
+      "answer": 0,
+      "explanation": "The RTI Act was enacted in June 2005 and came into force in October 2005.",
       "id": 31
     },
     {
       "subject": "GK & Polity",
-      "question": "What is the minimum age required to become a member of the Lok Sabha?",
+      "question": "Which body conducts the UPSC Civil Services Examination?",
       "options": [
-        "35 years",
-        "25 years",
-        "30 years",
-        "21 years"
+        "Staff Selection Commission",
+        "NITI Aayog",
+        "Ministry of Home Affairs",
+        "Union Public Service Commission"
       ],
-      "answer": 1,
-      "explanation": "A citizen must be at least 25 years old to contest Lok Sabha elections.",
+      "answer": 3,
+      "explanation": "UPSC is a constitutional body under Article 315 that conducts Civil Services Exams.",
       "id": 32
-    },
-    {
-      "subject": "GK & Polity",
-      "question": "National Voters' Day in India is celebrated every year on:",
-      "options": [
-        "15 August",
-        "2 October",
-        "26 January",
-        "25 January"
-      ],
-      "answer": 3,
-      "explanation": "25 January marks the foundation day of the Election Commission of India (1950).",
-      "id": 33
-    },
-    {
-      "subject": "GK & Polity",
-      "question": "How many schedules are currently in the Constitution of India?",
-      "options": [
-        "12",
-        "8",
-        "10",
-        "14"
-      ],
-      "answer": 0,
-      "explanation": "Originally 8 schedules, the Indian Constitution currently has 12 schedules.",
-      "id": 34
-    },
-    {
-      "subject": "GK & Polity",
-      "question": "Who is known as the 'Father of the Indian Constitution'?",
-      "options": [
-        "Dr. Rajendra Prasad",
-        "B.N. Rau",
-        "Jawaharlal Nehru",
-        "Dr. B.R. Ambedkar"
-      ],
-      "answer": 3,
-      "explanation": "Dr. B.R. Ambedkar was the Chairman of the Drafting Committee of the Indian Constitution.",
-      "id": 35
-    },
-    {
-      "subject": "GK & Polity",
-      "question": "Who was the first Indian to win the Nobel Prize?",
-      "options": [
-        "C.V. Raman",
-        "Amartya Sen",
-        "Rabindranath Tagore",
-        "Mother Teresa"
-      ],
-      "answer": 2,
-      "explanation": "Rabindranath Tagore won the Nobel Prize in Literature in 1913 for 'Gitanjali'.",
-      "id": 36
-    },
-    {
-      "subject": "GK & Polity",
-      "question": "Which Article of the Indian Constitution deals with 'Abolition of Untouchability'?",
-      "options": [
-        "Article 21",
-        "Article 19",
-        "Article 17",
-        "Article 14"
-      ],
-      "answer": 2,
-      "explanation": "Article 17 abolishes untouchability and forbids its practice in any form.",
-      "id": 37
     },
     {
       "subject": "GK & Polity",
       "question": "Which is the national aquatic animal of India?",
       "options": [
+        "Golden Mahseer",
         "Ganges River Dolphin",
         "Olive Ridley Turtle",
-        "Golden Mahseer",
         "Gharial"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "The Ganges River Dolphin was declared the National Aquatic Animal of India in 2009.",
+      "id": 33
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Which city is home to the Eden Gardens cricket stadium?",
+      "options": [
+        "Chennai",
+        "Delhi",
+        "Mumbai",
+        "Kolkata"
+      ],
+      "answer": 3,
+      "explanation": "Eden Gardens is located in Kolkata, West Bengal.",
+      "id": 34
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "How many Fundamental Rights are currently guaranteed by the Indian Constitution?",
+      "options": [
+        "5",
+        "6",
+        "8",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "Originally 7, after removing Right to Property (44th Amendment), there are 6 Fundamental Rights.",
+      "id": 35
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Directive Principles of State Policy (DPSP) in India are borrowed from:",
+      "options": [
+        "Australia",
+        "Ireland",
+        "Canada",
+        "USA"
+      ],
+      "answer": 1,
+      "explanation": "DPSP (Part IV) were borrowed from the Irish Constitution.",
+      "id": 36
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Which is the highest civilian award in India?",
+      "options": [
+        "Bharat Ratna",
+        "Padma Bhushan",
+        "Padma Vibhushan",
+        "Param Vir Chakra"
+      ],
+      "answer": 0,
+      "explanation": "Bharat Ratna, instituted in 1954, is India's highest civilian honour.",
+      "id": 37
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Who was the first woman Chief Minister of an Indian state?",
+      "options": [
+        "Sarojini Naidu",
+        "Mamata Banerjee",
+        "Sucheta Kripalani",
+        "Mayawati"
+      ],
+      "answer": 2,
+      "explanation": "Sucheta Kripalani became Chief Minister of Uttar Pradesh in 1963.",
       "id": 38
     },
     {
       "subject": "GK & Polity",
-      "question": "Who appoints the Chief Justice of India?",
+      "question": "How many members can the President nominate to the Rajya Sabha?",
       "options": [
-        "The Prime Minister",
-        "The Lok Sabha Speaker",
-        "The President of India",
-        "The Law Minister"
+        "12",
+        "10",
+        "2",
+        "15"
       ],
-      "answer": 2,
-      "explanation": "Under Article 124, the President of India appoints the Chief Justice of India.",
+      "answer": 0,
+      "explanation": "The President can nominate 12 members with special knowledge in art, literature, science, or social service.",
       "id": 39
     },
     {
       "subject": "GK & Polity",
-      "question": "Where is the headquarters of the Reserve Bank of India (RBI) located?",
+      "question": "Which Article empowers the President to declare a National Emergency?",
       "options": [
-        "Mumbai",
-        "New Delhi",
-        "Kolkata",
-        "Chennai"
+        "Article 370",
+        "Article 360",
+        "Article 352",
+        "Article 356"
       ],
-      "answer": 0,
-      "explanation": "RBI's central office was moved from Calcutta to Mumbai in 1937.",
+      "answer": 2,
+      "explanation": "Article 352 deals with National Emergency; Article 356 deals with President's Rule.",
       "id": 40
     },
     {
       "subject": "General Science",
-      "question": "What is the chemical symbol of Gold?",
+      "question": "What is the hardest naturally occurring substance on Earth?",
       "options": [
-        "Fe",
-        "Gd",
-        "Ag",
-        "Au"
+        "Corundum",
+        "Diamond",
+        "Quartz",
+        "Topaz"
       ],
-      "answer": 3,
-      "explanation": "Au comes from the Latin word 'Aurum', meaning gold.",
+      "answer": 1,
+      "explanation": "Diamond scores 10 on the Mohs hardness scale.",
       "id": 41
     },
     {
       "subject": "General Science",
-      "question": "What is the normal human body temperature in Celsius?",
+      "question": "What is the unit of Electrical Resistance?",
       "options": [
-        "37°C",
-        "98.6°C",
-        "39°C",
-        "35°C"
+        "Farad",
+        "Ohm",
+        "Volt",
+        "Ampere"
       ],
-      "answer": 0,
-      "explanation": "Normal human body temperature is approximately 37°C (98.6°F).",
+      "answer": 1,
+      "explanation": "Electrical resistance is measured in Ohms (Ω).",
       "id": 42
     },
     {
       "subject": "General Science",
-      "question": "Who discovered Penicillin?",
+      "question": "How many chromosomes are present in a normal human body cell?",
       "options": [
-        "Robert Koch",
-        "Alexander Fleming",
-        "Edward Jenner",
-        "Louis Pasteur"
+        "23",
+        "48 (24 pairs)",
+        "44 (22 pairs)",
+        "46 (23 pairs)"
       ],
-      "answer": 1,
-      "explanation": "Alexander Fleming discovered penicillin in 1928.",
+      "answer": 3,
+      "explanation": "Human somatic cells have 46 chromosomes arranged in 23 pairs.",
       "id": 43
     },
     {
       "subject": "General Science",
-      "question": "Photosynthesis takes place primarily in which part of a plant cell?",
+      "question": "What is the speed of light in vacuum (approx)?",
       "options": [
-        "Chloroplast",
-        "Mitochondria",
-        "Lysosome",
-        "Vacuole"
+        "3 × 10^10 m/s",
+        "3 × 10^6 m/s",
+        "3 × 10^5 m/s",
+        "3 × 10^8 m/s"
       ],
-      "answer": 0,
-      "explanation": "Chloroplasts contain chlorophyll which absorbs sunlight for photosynthesis.",
+      "answer": 3,
+      "explanation": "The speed of light in vacuum is approximately 3 × 10^8 meters per second.",
       "id": 44
     },
     {
       "subject": "General Science",
-      "question": "Which gas is most abundant in Earth's atmosphere?",
+      "question": "What is the chemical name of Vitamin B1?",
       "options": [
-        "Oxygen",
-        "Argon",
-        "Carbon Dioxide",
-        "Nitrogen"
+        "Riboflavin",
+        "Thiamine",
+        "Ascorbic Acid",
+        "Niacin"
       ],
-      "answer": 3,
-      "explanation": "Nitrogen makes up about 78% of Earth's atmosphere.",
+      "answer": 1,
+      "explanation": "Vitamin B1 is Thiamine; its deficiency causes Beriberi.",
       "id": 45
     },
     {
       "subject": "General Science",
-      "question": "Which gland is known as the 'Master Gland' of the human body?",
+      "question": "Which blood group is known as the 'Universal Recipient'?",
       "options": [
-        "Thyroid Gland",
-        "Pancreas",
-        "Pituitary Gland",
-        "Adrenal Gland"
+        "AB Positive",
+        "O Positive",
+        "O Negative",
+        "A Negative"
+      ],
+      "answer": 0,
+      "explanation": "AB Positive individuals have neither anti-A, anti-B, nor anti-Rh antibodies.",
+      "id": 46
+    },
+    {
+      "subject": "General Science",
+      "question": "Who is known as the 'Father of Vaccination'?",
+      "options": [
+        "Robert Koch",
+        "Louis Pasteur",
+        "Edward Jenner",
+        "Jonas Salk"
       ],
       "answer": 2,
-      "explanation": "The pituitary gland regulates several other endocrine glands.",
-      "id": 46
+      "explanation": "Edward Jenner developed the smallpox vaccine in 1796.",
+      "id": 47
+    },
+    {
+      "subject": "General Science",
+      "question": "Which non-metal is a good conductor of electricity?",
+      "options": [
+        "Diamond",
+        "Sulphur",
+        "Phosphorus",
+        "Graphite"
+      ],
+      "answer": 3,
+      "explanation": "Graphite (an allotrope of carbon) conducts electricity due to free delocalized electrons.",
+      "id": 48
+    },
+    {
+      "subject": "General Science",
+      "question": "Which blood vessel carries oxygenated blood from the lungs to the heart?",
+      "options": [
+        "Aorta",
+        "Pulmonary Artery",
+        "Vena Cava",
+        "Pulmonary Vein"
+      ],
+      "answer": 3,
+      "explanation": "Pulmonary veins carry oxygen-rich blood from the lungs to the left atrium.",
+      "id": 49
     },
     {
       "subject": "General Science",
       "question": "What is the pH value of pure neutral water at 25°C?",
       "options": [
-        "5.5",
+        "14",
         "7",
-        "0",
-        "14"
+        "5.5",
+        "0"
       ],
       "answer": 1,
       "explanation": "Pure water has a neutral pH of 7.",
-      "id": 47
-    },
-    {
-      "subject": "General Science",
-      "question": "Sound waves cannot travel through:",
-      "options": [
-        "Steel",
-        "Air",
-        "Vacuum",
-        "Water"
-      ],
-      "answer": 2,
-      "explanation": "Sound is a mechanical wave and requires a material medium; it cannot travel through vacuum.",
-      "id": 48
-    },
-    {
-      "subject": "General Science",
-      "question": "Which metal is liquid at room temperature?",
-      "options": [
-        "Lead",
-        "Sodium",
-        "Zinc",
-        "Mercury"
-      ],
-      "answer": 3,
-      "explanation": "Mercury (Hg) is the only metal that is liquid at standard room temperature.",
-      "id": 49
-    },
-    {
-      "subject": "General Science",
-      "question": "Dry ice is the solid form of:",
-      "options": [
-        "Oxygen",
-        "Water",
-        "Carbon Dioxide",
-        "Nitrogen"
-      ],
-      "answer": 2,
-      "explanation": "Dry ice is solid Carbon Dioxide (CO2), which sublimates directly to gas.",
       "id": 50
     }
   ]
