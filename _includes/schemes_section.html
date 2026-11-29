@@ -1,0 +1,118 @@
+<!-- Dedicated Government Schemes & Welfare Benefits Section -->
+<section id="schemes-section" class="max-w-7xl mx-auto px-4 py-10 border-t border-slate-200">
+  <div class="bg-gradient-to-r from-slate-900 via-teal-950 to-emerald-950 text-white rounded-3xl p-6 sm:p-8 mb-6 shadow-md">
+    <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+      <div>
+        <div class="inline-flex items-center gap-2 bg-amber-400/20 text-amber-300 border border-amber-400/30 rounded-full px-3 py-0.5 text-[11px] font-bold mb-2">
+          <i class="fas fa-landmark"></i>
+          <span>Central &amp; State Welfare Directory • Verified .gov.in Portals</span>
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold font-display tracking-tight">
+          Government Schemes, Scholarships &amp; <span class="text-emerald-300">Welfare Benefits</span>
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-300 mt-1.5 max-w-3xl">
+          Discover financial assistance, scholarships, e-Shram worker benefits, apprenticeships (NAPS/NATS), farmer subsidies, and business loans with verified official links.
+        </p>
+      </div>
+      <div class="w-full lg:w-80 relative shrink-0">
+        <input type="text" id="schemeSearchInput" oninput="filterSchemes()" placeholder="Search schemes (e.g. e-Shram, Mudra, Scholarship, Kisan)..." class="w-full pl-10 pr-4 py-2.5 rounded-xl text-slate-900 text-xs font-medium bg-white border-2 border-emerald-400/40 focus:outline-none focus:ring-2 focus:ring-emerald-400">
+        <i class="fas fa-search absolute left-3.5 top-3 text-emerald-600 text-xs"></i>
+      </div>
+    </div>
+  </div>
+
+  <!-- Target Group / Audience Filter Pills -->
+  <div class="flex flex-wrap items-center gap-2 mb-6" id="schemeFilterPills">
+    <button onclick="setSchemeCategory('all', this)" class="scheme-pill active px-3.5 py-1.5 rounded-full text-xs font-bold bg-emerald-600 text-white shadow-sm transition cursor-pointer">All Schemes ({{ site.data.schemes.size }})</button>
+    <button onclick="setSchemeCategory('youth', this)" class="scheme-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-200 text-slate-700 hover:bg-emerald-100 hover:text-emerald-800 transition cursor-pointer">🧑 Unemployed Youth</button>
+    <button onclick="setSchemeCategory('students', this)" class="scheme-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-200 text-slate-700 hover:bg-emerald-100 hover:text-emerald-800 transition cursor-pointer">🎓 Students &amp; Scholarships</button>
+    <button onclick="setSchemeCategory('workers', this)" class="scheme-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-200 text-slate-700 hover:bg-emerald-100 hover:text-emerald-800 transition cursor-pointer">🛠️ Workers &amp; e-Shram</button>
+    <button onclick="setSchemeCategory('skills', this)" class="scheme-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-200 text-slate-700 hover:bg-emerald-100 hover:text-emerald-800 transition cursor-pointer">📘 Apprenticeships &amp; Skills</button>
+    <button onclick="setSchemeCategory('business', this)" class="scheme-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-200 text-slate-700 hover:bg-emerald-100 hover:text-emerald-800 transition cursor-pointer">💼 Business &amp; Loans</button>
+    <button onclick="setSchemeCategory('farmers', this)" class="scheme-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-200 text-slate-700 hover:bg-emerald-100 hover:text-emerald-800 transition cursor-pointer">🌾 Farmers</button>
+    <button onclick="setSchemeCategory('women', this)" class="scheme-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-200 text-slate-700 hover:bg-emerald-100 hover:text-emerald-800 transition cursor-pointer">👩 Women Welfare</button>
+  </div>
+
+  <!-- Schemes Grid -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" id="schemesGrid">
+    {% for scheme in site.data.schemes %}
+    <article class="scheme-card bg-white rounded-2xl p-5 shadow-sm hover:shadow-md border border-slate-200 hover:border-emerald-300 transition flex flex-col justify-between"
+             data-category="{{ scheme.category }}"
+             data-search="{{ scheme.name | downcase }} {{ scheme.category_label | downcase }} {{ scheme.benefit | downcase }} {{ scheme.eligibility | downcase }} {{ scheme.documents | downcase }}">
+      <div>
+        <div class="flex items-center justify-between gap-2 mb-2.5">
+          <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200">
+            {{ scheme.category_label }}
+          </span>
+          <span class="text-[11px] font-semibold text-slate-400 truncate">{{ scheme.portal_name }}</span>
+        </div>
+
+        <h3 class="text-base font-extrabold text-slate-900 font-display leading-snug mb-2">
+          {{ scheme.name }}
+        </h3>
+
+        <p class="text-xs text-slate-700 leading-relaxed mb-3 bg-emerald-50/70 p-2.5 rounded-xl border border-emerald-100">
+          <strong class="text-emerald-900">Benefit:</strong> {{ scheme.benefit }}
+        </p>
+
+        <div class="space-y-1.5 text-xs text-slate-600 mb-4">
+          <p><strong class="text-slate-800">Eligibility:</strong> {{ scheme.eligibility }}</p>
+          <p><strong class="text-slate-800">Documents:</strong> {{ scheme.documents }}</p>
+        </div>
+      </div>
+
+      <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+        <span class="text-[11px] text-emerald-700 font-semibold flex items-center gap-1">
+          <i class="fas fa-shield-alt"></i> Official Portal
+        </span>
+        <a href="{{ scheme.official_url }}" target="_blank" rel="noopener nofollow" class="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 px-3.5 py-1.5 rounded-lg transition shadow-sm">
+          Apply / Details <i class="fas fa-external-link-alt text-[10px]"></i>
+        </a>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+
+  <!-- Official Govt Portals Quick Strip -->
+  <div class="mt-8 bg-slate-100 rounded-2xl p-5 border border-slate-200">
+    <h3 class="text-xs font-bold text-slate-600 uppercase tracking-wider mb-3 flex items-center gap-1.5">
+      <i class="fas fa-globe text-emerald-600"></i> Quick Directory of Official Government Portals
+    </h3>
+    <div class="flex flex-wrap gap-2 text-xs font-semibold">
+      <a href="https://www.myscheme.gov.in/" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-emerald-400 hover:text-emerald-700 transition">myScheme.gov.in</a>
+      <a href="https://www.ncs.gov.in/" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-emerald-400 hover:text-emerald-700 transition">National Career Service (NCS)</a>
+      <a href="https://www.pib.gov.in/" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-emerald-400 hover:text-emerald-700 transition">PIB Announcements</a>
+      <a href="https://scholarships.gov.in/" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-emerald-400 hover:text-emerald-700 transition">National Scholarship Portal</a>
+      <a href="https://eshram.gov.in/" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-emerald-400 hover:text-emerald-700 transition">e-Shram Portal</a>
+      <a href="https://www.epfindia.gov.in/" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-emerald-400 hover:text-emerald-700 transition">EPFO India</a>
+      <a href="https://www.apprenticeshipindia.gov.in/" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-emerald-400 hover:text-emerald-700 transition">NAPS Apprenticeships</a>
+      <a href="https://nats.education.gov.in/" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-emerald-400 hover:text-emerald-700 transition">NATS 2.0 Portal</a>
+    </div>
+  </div>
+</section>
+
+<script>
+let activeSchemeCategory = 'all';
+function setSchemeCategory(cat, btnEl) {
+  activeSchemeCategory = cat;
+  document.querySelectorAll('.scheme-pill').forEach(btn => {
+    btn.classList.remove('active', 'bg-emerald-600', 'text-white');
+    btn.classList.add('bg-slate-200', 'text-slate-700');
+  });
+  if (btnEl) {
+    btnEl.classList.add('active', 'bg-emerald-600', 'text-white');
+    btnEl.classList.remove('bg-slate-200', 'text-slate-700');
+  }
+  filterSchemes();
+}
+function filterSchemes() {
+  const q = (document.getElementById('schemeSearchInput')?.value || '').toLowerCase().trim();
+  document.querySelectorAll('.scheme-card').forEach(card => {
+    const cat = card.getAttribute('data-category') || '';
+    const txt = card.getAttribute('data-search') || '';
+    const matchCat = activeSchemeCategory === 'all' || cat === activeSchemeCategory;
+    const matchQ = !q || txt.includes(q);
+    card.style.display = (matchCat && matchQ) ? 'flex' : 'none';
+  });
+}
+</script>
