@@ -3,6 +3,7 @@ import re
 import json
 import requests
 from datetime import datetime
+from date_extractor import resolve_last_date
 
 def clean_slug(text):
     text = re.sub(r'[^a-zA-Z0-9\s-]', '', text).strip().lower()
@@ -53,6 +54,8 @@ def format_job_to_markdown(notice):
     pdf_link = notice.get("pdf_link", "")
     direct_apply_link = notice.get("apply_link", "")
     datetime_str = datetime.now().strftime("%Y-%m-%d %H:%M:%S +0530")
+    resolved_last_date = resolve_last_date(notice)
+    notice["last_date"] = resolved_last_date
 
     # Smart button action detection based on title
     custom_btn = notice.get("apply_btn_text")
@@ -183,7 +186,7 @@ state: "{state}"
 vacancies: "Refer Official Notification"
 qualification: "{qual}"
 age_limit: "As per Govt Norms"
-last_date: "Closing Soon"
+last_date: "{resolved_last_date}"
 apply_mode: "Online"
 official_link: "{official_link}"
 pdf_link: "{pdf_link}"
