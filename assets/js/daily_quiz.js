@@ -1,19 +1,44 @@
-// Daily 50-MCQ Govt Exam Quiz Controller
+// Daily 50-MCQ Govt Exam Quiz Controller (Multi-Exam PYQ Edition)
 let quizData = null;
+let activeQuestions = [];
+let selectedExamKey = "all";
+let selectedExamLabel = "All Exams Mixed (PSC • SSC • Rail • Police)";
 let currentIdx = 0;
 let userAnswers = [];
 let timerSeconds = 0;
 let timerInterval = null;
 let lastResultSummary = null;
 
+function _syncSelectedExam() {
+  if (!quizData) return;
+  const sel = document.getElementById("examTypeSelect");
+  selectedExamKey = (sel && sel.value) || "all";
+  if (quizData.exams && quizData.exams[selectedExamKey]) {
+    activeQuestions = quizData.exams[selectedExamKey].questions || [];
+    selectedExamLabel = quizData.exams[selectedExamKey].label || selectedExamKey.toUpperCase();
+  } else {
+    activeQuestions = quizData.questions || [];
+    selectedExamLabel = quizData.exam_level || "PSC / SSC / Railway / Police";
+  }
+}
+
+window.onExamTypeChange = function () {
+  _syncSelectedExam();
+  const badge = document.getElementById("quizDateBadge");
+  if (badge && quizData) {
+    badge.textContent = `${selectedExamLabel} • ${quizData.display_date} • ${activeQuestions.length} MCQs`;
+  }
+};
+
 document.addEventListener("DOMContentLoaded", async () => {
   try {
     const resp = await fetch("/assets/data/daily_quiz.json?v=" + new Date().toISOString().slice(0, 10));
     if (!resp.ok) throw new Error("Failed to load daily quiz JSON");
     quizData = await resp.json();
+    _syncSelectedExam();
     const badge = document.getElementById("quizDateBadge");
     if (badge && quizData) {
-      badge.textContent = `Daily Mock Test • ${quizData.display_date} • ${quizData.total_questions} MCQs`;
+      badge.textContent = `${selectedExamLabel} • ${quizData.display_date} • ${activeQuestions.length} MCQs`;
     }
   } catch (err) {
     console.error("[DailyQuiz] Error loading quiz:", err);
@@ -23,13 +48,14 @@ document.addEventListener("DOMContentLoaded", async () => {
 });
 
 function startDailyQuiz() {
-  if (!quizData || !quizData.questions || !quizData.questions.length) {
+  _syncSelectedExam();
+  if (!quizData || !activeQuestions.length) {
     alert("Quiz questions are still loading. Please try again in a second.");
     return;
   }
 
   currentIdx = 0;
-  userAnswers = new Array(quizData.questions.length).fill(null);
+  userAnswers = new Array(activeQuestions.length).fill(null);
   timerSeconds = 0;
   lastResultSummary = null;
 
@@ -59,10 +85,10 @@ function updateTimerDisplay() {
 
 function renderPalette() {
   const grid = document.getElementById("quizPaletteGrid");
-  if (!grid || !quizData) return;
+  if (!grid || !activeQuestions.length) return;
   grid.innerHTML = "";
 
-  quizData.questions.forEach((q, idx) => {
+  activeQuestions.forEach((q, idx) => {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.textContent = idx + 1;
@@ -84,8 +110,8 @@ function renderPalette() {
 }
 
 function renderQuestion() {
-  const total = quizData.questions.length;
-  const q = quizData.questions[currentIdx];
+  const total = activeQuestions.length;
+  const q = activeQuestions[currentIdx];
 
   document.getElementById("quizQuestionCounter").textContent = `Question ${currentIdx + 1} of ${total}`;
   document.getElementById("quizSubjectBadge").textContent = q.subject;
@@ -150,7 +176,7 @@ function prevQuizQuestion() {
 }
 
 function nextQuizQuestion() {
-  if (currentIdx < quizData.questions.length - 1) {
+  if (currentIdx < activeQuestions.length - 1) {
     currentIdx++;
     renderQuestion();
   }
@@ -162,13 +188,13 @@ function submitDailyQuiz() {
     timerInterval = null;
   }
 
-  const total = quizData.questions.length;
+  const total = activeQuestions.length;
   let correct = 0;
   let wrong = 0;
   let skipped = 0;
   const subjectStats = {};
 
-  quizData.questions.forEach((q, idx) => {
+  activeQuestions.forEach((q, idx) => {
     if (!subjectStats[q.subject]) {
       subjectStats[q.subject] = { correct: 0, total: 0 };
     }
@@ -240,7 +266,7 @@ function buildAnswerReview() {
   container.innerHTML = "";
   const letters = ["A", "B", "C", "D"];
 
-  quizData.questions.forEach((q, idx) => {
+  activeQuestions.forEach((q, idx) => {
     const uAns = userAnswers[idx];
     const isCorrect = uAns === q.answer;
     const isSkipped = uAns === null;
@@ -295,6 +321,7 @@ function _getShareText() {
     .join("\n");
 
   return `🎯 My Daily 50-MCQ Govt Exam Quiz Result (${r.date})
+📌 Exam Syllabus: ${selectedExamLabel}
 ${rankBadge}
 
 ✅ Total Score: ${r.correct}/${r.total} (${r.percent}%)

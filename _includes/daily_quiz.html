@@ -16,7 +16,14 @@
         </p>
       </div>
 
-      <div id="quizHeaderActions" class="flex items-center gap-3 shrink-0">
+      <div id="quizHeaderActions" class="flex flex-wrap items-center gap-2.5 shrink-0">
+        <select id="examTypeSelect" onchange="onExamTypeChange()" aria-label="Select Exam Type" class="px-3.5 py-2.5 rounded-xl bg-slate-800 text-white border border-emerald-400/40 text-xs sm:text-sm font-bold focus:outline-none focus:ring-2 focus:ring-emerald-400 cursor-pointer">
+          <option value="all">🎯 All Exams Mixed (50 MCQs)</option>
+          <option value="psc">🏛️ WBPSC / State PSC (Hard)</option>
+          <option value="ssc">📘 SSC CGL / CHSL (PYQ)</option>
+          <option value="rail">🚆 Railway RRB NTPC / Gr-D</option>
+          <option value="police">🎖️ Police / WBP / Defence</option>
+        </select>
         <button id="startQuizBtn" onclick="startDailyQuiz()" class="px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-sm shadow-lg transition flex items-center gap-2 cursor-pointer">
           <i class="fas fa-play-circle"></i> Start 50-MCQ Quiz
         </button>
