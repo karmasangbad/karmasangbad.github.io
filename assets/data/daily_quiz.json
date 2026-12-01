@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-30",
-  "display_date": "30 Nov 2026",
-  "title": "Daily 50-MCQ Govt Exam Mock Test (30 Nov 2026)",
+  "date": "2026-12-01",
+  "display_date": "01 Dec 2026",
+  "title": "Daily 50-MCQ Govt Exam Mock Test (01 Dec 2026)",
   "exam_level": "PSC / Railway / Police / SSC",
   "total_questions": 50,
   "subjects": [
@@ -14,652 +14,652 @@
   "questions": [
     {
       "subject": "Mathematics",
-      "question": "What is 20% of 240?",
+      "question": "Convert a speed of 36 km/hr into m/s.",
       "options": [
-        "48",
-        "52",
-        "47",
-        "44"
+        "6 m/s",
+        "11 m/s",
+        "20 m/s",
+        "10 m/s"
       ],
-      "answer": 0,
-      "explanation": "(20 / 100) × 240 = 48.",
+      "answer": 3,
+      "explanation": "36 × (5/18) = 10 m/s.",
       "id": 1
     },
     {
       "subject": "Mathematics",
-      "question": "An article is bought for Rs 300 and sold at a profit of 20%. Find the selling price.",
+      "question": "Find the area of a rectangle whose length is 13 cm and breadth is 8 cm.",
       "options": [
-        "360 Rs",
-        "365 Rs",
-        "361 Rs",
-        "355 Rs"
+        "116 sq cm",
+        "104 sq cm",
+        "102 sq cm",
+        "110 sq cm"
       ],
-      "answer": 0,
-      "explanation": "SP = 300 × (100 + 20) / 100 = Rs 360.",
+      "answer": 1,
+      "explanation": "Area = Length × Breadth = 13 × 8 = 104 sq cm.",
       "id": 2
     },
     {
       "subject": "Mathematics",
-      "question": "Find the next number in the series: 14, 26, 38, 50, ?",
+      "question": "A train travels at a speed of 36 km/hr. How much distance will it cover in 2 hours?",
       "options": [
-        "62",
-        "56",
-        "61",
-        "60"
+        "82 km",
+        "75 km",
+        "72 km",
+        "68 km"
       ],
-      "answer": 0,
-      "explanation": "Each term increases by +12. Next term = 50 + 12 = 62.",
+      "answer": 2,
+      "explanation": "Distance = Speed × Time = 36 × 2 = 72 km.",
       "id": 3
     },
     {
       "subject": "Mathematics",
-      "question": "Find the average of 17, 21, 25, 29, 33.",
+      "question": "Find the Simple Interest on Rs 4000 at 8% per annum for 3 years.",
       "options": [
-        "28",
-        "24",
-        "25",
-        "29"
+        "960 Rs",
+        "952 Rs",
+        "958 Rs",
+        "964 Rs"
       ],
-      "answer": 2,
-      "explanation": "Sum = 125, Count = 5. Average = 125 / 5 = 25.",
+      "answer": 0,
+      "explanation": "SI = (4000 × 8 × 3) / 100 = Rs 960.",
       "id": 4
     },
     {
       "subject": "Mathematics",
-      "question": "Rs 105 is divided between A and B in the ratio 2:5. What is A's share?",
+      "question": "What is 15% of 1500?",
       "options": [
-        "30 Rs",
-        "33 Rs",
-        "38 Rs",
-        "27 Rs"
+        "222",
+        "221",
+        "225",
+        "235"
       ],
-      "answer": 0,
-      "explanation": "A's share = (2 / 7) × 105 = Rs 30.",
+      "answer": 2,
+      "explanation": "(15 / 100) × 1500 = 225.",
       "id": 5
     },
     {
       "subject": "Mathematics",
-      "question": "Find the Simple Interest on Rs 2000 at 5% per annum for 3 years.",
+      "question": "Find the next number in the series: 16, 28, 40, 52, ?",
       "options": [
-        "300 Rs",
-        "306 Rs",
-        "303 Rs",
-        "312 Rs"
+        "60",
+        "70",
+        "62",
+        "64"
       ],
-      "answer": 0,
-      "explanation": "SI = (2000 × 5 × 3) / 100 = Rs 300.",
+      "answer": 3,
+      "explanation": "Each term increases by +12. Next term = 52 + 12 = 64.",
       "id": 6
     },
     {
       "subject": "Mathematics",
-      "question": "Find the perimeter of a rectangle with length 23 cm and breadth 11 cm.",
+      "question": "An article is bought for Rs 250 and sold at a profit of 20%. Find the selling price.",
       "options": [
-        "78 cm",
-        "69 cm",
-        "68 cm",
-        "66 cm"
+        "300 Rs",
+        "312 Rs",
+        "302 Rs",
+        "310 Rs"
       ],
-      "answer": 2,
-      "explanation": "Perimeter = 2 × (23 + 11) = 68 cm.",
+      "answer": 0,
+      "explanation": "SP = 250 × (100 + 20) / 100 = Rs 300.",
       "id": 7
     },
     {
       "subject": "Mathematics",
-      "question": "A can complete a work in 15 days and B can complete it in 30 days. In how many days can they complete it together?",
+      "question": "Rs 480 is divided between A and B in the ratio 5:7. What is A's share?",
       "options": [
-        "10 days",
-        "7 days",
-        "14 days",
-        "16 days"
+        "200 Rs",
+        "194 Rs",
+        "210 Rs",
+        "195 Rs"
       ],
       "answer": 0,
-      "explanation": "Together = (15 × 30) / (15 + 30) = 10 days.",
+      "explanation": "A's share = (5 / 12) × 480 = Rs 200.",
       "id": 8
     },
     {
       "subject": "Mathematics",
-      "question": "Convert a speed of 108 km/hr into m/s.",
+      "question": "Find the average of 14, 17, 20, 23, 26.",
       "options": [
-        "29 m/s",
-        "31 m/s",
-        "30 m/s",
-        "40 m/s"
+        "25",
+        "20",
+        "12",
+        "22"
       ],
-      "answer": 2,
-      "explanation": "108 × (5/18) = 30 m/s.",
+      "answer": 1,
+      "explanation": "Sum = 100, Count = 5. Average = 100 / 5 = 20.",
       "id": 9
     },
     {
       "subject": "Mathematics",
-      "question": "A train travels at a speed of 48 km/hr. How much distance will it cover in 6 hours?",
+      "question": "The marked price of an item is Rs 1000. If a discount of 15% is given, what is the selling price?",
       "options": [
-        "300 km",
-        "291 km",
-        "288 km",
-        "286 km"
+        "854 Rs",
+        "846 Rs",
+        "849 Rs",
+        "850 Rs"
       ],
-      "answer": 2,
-      "explanation": "Distance = Speed × Time = 48 × 6 = 288 km.",
+      "answer": 3,
+      "explanation": "SP = 1000 - (15% of 1000) = Rs 850.",
       "id": 10
     },
     {
       "subject": "History",
-      "question": "Who was the founder of the Maurya Empire?",
+      "question": "Who was the court poet of Harshavardhana?",
       "options": [
-        "Ashoka",
-        "Brihadratha",
-        "Chandragupta Maurya",
-        "Bindusara"
+        "Kalidasa",
+        "Ravikirti",
+        "Harisena",
+        "Banabhatta"
       ],
-      "answer": 2,
-      "explanation": "Chandragupta Maurya founded the Maurya Empire in 322 BCE with Kautilya's guidance.",
+      "answer": 3,
+      "explanation": "Banabhatta was the court poet of King Harshavardhana and wrote Harshacharita.",
       "id": 11
     },
     {
       "subject": "History",
-      "question": "Who authored the 'Arthashastra'?",
+      "question": "Who wrote 'Indica', an account of Mauryan India?",
       "options": [
+        "Fa-Hien",
+        "Hiuen Tsang",
         "Megasthenes",
-        "Patanjali",
-        "Kalhana",
-        "Kautilya (Chanakya)"
+        "Al-Biruni"
       ],
-      "answer": 3,
-      "explanation": "Kautilya (Chanakya) authored the Arthashastra, a treatise on statecraft and economics.",
+      "answer": 2,
+      "explanation": "Megasthenes, the Greek ambassador to Chandragupta Maurya's court, wrote Indica.",
       "id": 12
     },
     {
       "subject": "History",
-      "question": "In which year was the Battle of Buxar fought?",
+      "question": "Which Mughal Emperor built the 'Buland Darwaza' at Fatehpur Sikri?",
       "options": [
-        "1764",
-        "1757",
-        "1772",
-        "1761"
+        "Shah Jahan",
+        "Humayun",
+        "Akbar",
+        "Jahangir"
       ],
-      "answer": 0,
-      "explanation": "The Battle of Buxar was fought in October 1764 between the British EIC and combined Indian forces.",
+      "answer": 2,
+      "explanation": "Akbar built Buland Darwaza in 1575 to commemorate his victory over Gujarat.",
       "id": 13
     },
     {
       "subject": "History",
-      "question": "Who introduced the 'Subsidiary Alliance' system in India?",
+      "question": "Who was the first President of the Indian National Congress (1885)?",
       "options": [
-        "Lord Hastings",
-        "Warren Hastings",
-        "Lord Cornwallis",
-        "Lord Wellesley"
+        "Surendranath Banerjee",
+        "A.O. Hume",
+        "Dadabhai Naoroji",
+        "Womesh Chandra Bonnerjee"
       ],
       "answer": 3,
-      "explanation": "Lord Wellesley (1798-1805) extensively used the Subsidiary Alliance system.",
+      "explanation": "W.C. Bonnerjee presided over the first INC session in Bombay in December 1885.",
       "id": 14
     },
     {
       "subject": "History",
-      "question": "Where did Gautama Buddha deliver his first sermon?",
+      "question": "Who was the first Indian Governor-General of independent India?",
       "options": [
-        "Sarnath",
-        "Bodh Gaya",
-        "Kushinagar",
-        "Lumbini"
+        "C. Rajagopalachari",
+        "Dr. Rajendra Prasad",
+        "Lord Mountbatten",
+        "Sardar Patel"
       ],
       "answer": 0,
-      "explanation": "Buddha delivered his first sermon (Dharmachakrapravartana) at Sarnath near Varanasi.",
+      "explanation": "Chakravarti Rajagopalachari served as the only Indian Governor-General (1948-1950).",
       "id": 15
     },
     {
       "subject": "History",
-      "question": "Who led the Chittagong Armoury Raid in 1930?",
+      "question": "Who founded the 'Ghadar Party' in San Francisco in 1913?",
       "options": [
-        "Bagha Jatin",
         "Surya Sen",
-        "Pritilata Waddedar",
-        "Khudiram Bose"
+        "Bhagat Singh",
+        "Lala Hardayal",
+        "Rash Behari Bose"
       ],
-      "answer": 1,
-      "explanation": "Masterda Surya Sen led the Chittagong Armoury Raid on 18 April 1930.",
+      "answer": 2,
+      "explanation": "Lala Hardayal and Sohan Singh Bhakna founded the Ghadar Party in 1913.",
       "id": 16
     },
     {
       "subject": "History",
-      "question": "Who gave the slogan 'Inquilab Zindabad' popularised during the freedom struggle?",
+      "question": "Who founded the 'Forward Bloc' in 1939?",
       "options": [
-        "Ram Prasad Bismil",
-        "Chandrashekhar Azad",
         "Bhagat Singh",
-        "Hasrat Mohani"
+        "Jawaharlal Nehru",
+        "Chittaranjan Das",
+        "Subhas Chandra Bose"
       ],
       "answer": 3,
-      "explanation": "Coined by Maulana Hasrat Mohani in 1921 and popularised by Bhagat Singh.",
+      "explanation": "Subhas Chandra Bose founded the All India Forward Bloc in 1939 after resigning from Congress.",
       "id": 17
     },
     {
       "subject": "History",
-      "question": "The 'Doctrine of Lapse' was introduced by:",
+      "question": "The Indus Valley site 'Lothal' is located in which modern state?",
       "options": [
-        "Lord Dalhousie",
-        "Lord Ripon",
-        "Lord Curzon",
-        "Lord Canning"
+        "Haryana",
+        "Rajasthan",
+        "Punjab",
+        "Gujarat"
       ],
-      "answer": 0,
-      "explanation": "Lord Dalhousie used the Doctrine of Lapse to annex states like Satara, Jhansi, and Nagpur.",
+      "answer": 3,
+      "explanation": "Lothal, famous for its ancient dockyard, is located in Gujarat.",
       "id": 18
     },
     {
       "subject": "History",
-      "question": "Which Gupta ruler is known as the 'Napoleon of India'?",
+      "question": "The 'Dandi March' (Salt Satyagraha) started in:",
       "options": [
-        "Chandragupta I",
-        "Skandagupta",
-        "Chandragupta II",
-        "Samudragupta"
+        "March 1930",
+        "April 1929",
+        "January 1922",
+        "August 1942"
       ],
-      "answer": 3,
-      "explanation": "Historian V.A. Smith called Samudragupta the 'Napoleon of India' for his extensive military conquests.",
+      "answer": 0,
+      "explanation": "Gandhiji started the Dandi March from Sabarmati Ashram on 12 March 1930.",
       "id": 19
     },
     {
       "subject": "History",
-      "question": "Who was the leader of the 'Santhal Rebellion' (1855-56)?",
+      "question": "The 'Third Battle of Panipat' (1761) was fought between the Marathas and:",
       "options": [
-        "Birsa Munda",
-        "Titu Mir",
-        "Sidhu and Kanhu Murmu",
-        "Digambar Biswas"
+        "Akbar",
+        "Ahmad Shah Abdali",
+        "Nadir Shah",
+        "Babur"
       ],
-      "answer": 2,
-      "explanation": "Sidhu and Kanhu Murmu led the Santhal Hul rebellion against British & Zamindari oppression.",
+      "answer": 1,
+      "explanation": "Ahmad Shah Abdali defeated the Marathas in the Third Battle of Panipat in 1761.",
       "id": 20
     },
     {
       "subject": "Geography",
-      "question": "Which planet is closest to the Sun?",
+      "question": "Which river originates from Amarkantak Plateau and flows westward into the Arabian Sea?",
       "options": [
-        "Venus",
-        "Mercury",
-        "Earth",
-        "Mars"
+        "Godavari",
+        "Kaveri",
+        "Narmada",
+        "Mahanadi"
       ],
-      "answer": 1,
-      "explanation": "Mercury is the innermost planet in our Solar System.",
+      "answer": 2,
+      "explanation": "The Narmada originates at Amarkantak and flows westward through a rift valley.",
       "id": 21
     },
     {
       "subject": "Geography",
-      "question": "Darjeeling is famous for tea and lies in which mountain range?",
+      "question": "Which is the oldest mountain range in India?",
       "options": [
-        "Nilgiri Hills",
-        "Lesser Himalayas (Siwalik/Darjeeling Hills)",
-        "Vindhya Range",
-        "Satpura Range"
+        "Eastern Ghats",
+        "Aravalli Range",
+        "Western Ghats",
+        "Himalayas"
       ],
       "answer": 1,
-      "explanation": "Darjeeling sits in the Darjeeling Himalayan hill region of West Bengal.",
+      "explanation": "The Aravalli Range is one of the oldest fold mountain systems in the world.",
       "id": 22
     },
     {
       "subject": "Geography",
-      "question": "Nagarjuna Sagar Dam is built across which river?",
+      "question": "Which is the highest waterfall in India (Kunchikal Falls) located in?",
       "options": [
-        "Godavari",
-        "Tungabhadra",
-        "Kaveri",
-        "Krishna"
+        "Odisha",
+        "Karnataka",
+        "Meghalaya",
+        "Kerala"
       ],
-      "answer": 3,
-      "explanation": "Nagarjuna Sagar Dam is built across the Krishna River.",
+      "answer": 1,
+      "explanation": "Kunchikal Falls on the Varahi River is in Shimoga district, Karnataka.",
       "id": 23
     },
     {
       "subject": "Geography",
-      "question": "Which city is located on the banks of the Musi River?",
+      "question": "Which pass connects Sikkim with Tibet (China)?",
       "options": [
-        "Lucknow",
-        "Ahmedabad",
-        "Hyderabad",
-        "Surat"
+        "Rohtang Pass",
+        "Zoji La",
+        "Nathu La",
+        "Shipki La"
       ],
       "answer": 2,
-      "explanation": "Hyderabad sits on the banks of the Musi River.",
+      "explanation": "Nathu La is a mountain pass in the Himalayas connecting Sikkim with Tibet.",
       "id": 24
     },
     {
       "subject": "Geography",
-      "question": "Teesta River is a tributary of which major river?",
+      "question": "Which island group of India is of coral origin?",
       "options": [
-        "Brahmaputra",
-        "Mahanadi",
-        "Ganga",
-        "Indus"
+        "Majuli",
+        "Sagar Island",
+        "Andaman & Nicobar",
+        "Lakshadweep"
       ],
-      "answer": 0,
-      "explanation": "Teesta originates in Sikkim and joins the Brahmaputra (Jamuna) in Bangladesh.",
+      "answer": 3,
+      "explanation": "Lakshadweep consists of coral atolls in the Arabian Sea.",
       "id": 25
     },
     {
       "subject": "Geography",
-      "question": "Where is the 'Farakka Barrage' located?",
+      "question": "Which river is known as 'Dakshin Ganga' (Ganga of the South)?",
       "options": [
-        "Jharkhand",
-        "West Bengal",
-        "Bihar",
-        "Uttar Pradesh"
+        "Kaveri",
+        "Krishna",
+        "Godavari",
+        "Mahanadi"
       ],
-      "answer": 1,
-      "explanation": "Farakka Barrage is built across the Ganga in Murshidabad district, West Bengal.",
+      "answer": 2,
+      "explanation": "The Godavari is the largest peninsular river and is called Dakshin Ganga.",
       "id": 26
     },
     {
       "subject": "Geography",
-      "question": "Which layer of the atmosphere contains the Ozone Layer?",
+      "question": "Which is the largest freshwater lake in India?",
       "options": [
-        "Thermosphere",
-        "Stratosphere",
-        "Troposphere",
-        "Mesosphere"
+        "Wular Lake",
+        "Chilika Lake",
+        "Dal Lake",
+        "Pulicat Lake"
       ],
-      "answer": 1,
-      "explanation": "The ozone layer is concentrated in the lower portion of the Stratosphere.",
+      "answer": 0,
+      "explanation": "Wular Lake in Jammu & Kashmir is India's largest freshwater lake.",
       "id": 27
     },
     {
       "subject": "Geography",
-      "question": "Indian Standard Time (IST) is based on which longitude?",
+      "question": "Which river is known as the 'Sorrow of Bihar'?",
       "options": [
-        "82°30' E",
-        "80°00' E",
-        "90°00' E",
-        "75°30' E"
+        "Damodar",
+        "Kosi",
+        "Son",
+        "Gandak"
       ],
-      "answer": 0,
-      "explanation": "IST is calculated from 82.5° E longitude passing near Mirzapur (UP).",
+      "answer": 1,
+      "explanation": "The Kosi River frequently shifts course and causes floods in Bihar.",
       "id": 28
     },
     {
       "subject": "Geography",
-      "question": "Which mountain range separates India from Tibet/China along the northern border?",
+      "question": "Rabi crops are generally harvested in which months?",
       "options": [
-        "Vindhyas",
-        "Aravallis",
-        "Himalayas",
-        "Satpuras"
+        "March - April",
+        "October - November",
+        "December - January",
+        "June - July"
       ],
-      "answer": 2,
-      "explanation": "The Himalayas form the northern natural barrier of the Indian subcontinent.",
+      "answer": 0,
+      "explanation": "Rabi crops (like wheat, mustard) are sown in winter and harvested in spring (March-April).",
       "id": 29
     },
     {
       "subject": "Geography",
-      "question": "Which soil is most suitable for cotton cultivation in India?",
+      "question": "Which is the smallest state of India by area?",
       "options": [
-        "Laterite Soil",
-        "Alluvial Soil",
-        "Red Soil",
-        "Black Soil (Regur)"
+        "Sikkim",
+        "Goa",
+        "Mizoram",
+        "Tripura"
       ],
-      "answer": 3,
-      "explanation": "Black cotton soil (Regur soil) retains moisture well and is ideal for cotton.",
+      "answer": 1,
+      "explanation": "Goa is the smallest state in India by area (3,702 sq km).",
       "id": 30
     },
     {
       "subject": "GK & Polity",
-      "question": "The Panchayati Raj system was constitutionalized by which Amendment?",
+      "question": "Which Indian state was the first to be formed on a linguistic basis (1953)?",
       "options": [
-        "74th Amendment",
-        "42nd Amendment",
-        "73rd Amendment",
-        "86th Amendment"
+        "Tamil Nadu",
+        "Gujarat",
+        "Andhra Pradesh",
+        "Maharashtra"
       ],
       "answer": 2,
-      "explanation": "The 73rd Amendment Act, 1992 gave constitutional status to Panchayati Raj Institutions.",
+      "explanation": "Andhra State was formed on 1 October 1953 on a linguistic basis.",
       "id": 31
     },
     {
       "subject": "GK & Polity",
-      "question": "In India, 'Money Bill' can only be introduced in:",
+      "question": "Where is the headquarters of the Reserve Bank of India (RBI) located?",
       "options": [
-        "Lok Sabha",
-        "Rajya Sabha",
-        "Joint Sitting",
-        "Either House"
+        "Mumbai",
+        "New Delhi",
+        "Kolkata",
+        "Chennai"
       ],
       "answer": 0,
-      "explanation": "Under Article 110 & 109, a Money Bill can only be introduced in the Lok Sabha.",
+      "explanation": "RBI's central office was moved from Calcutta to Mumbai in 1937.",
       "id": 32
     },
     {
       "subject": "GK & Polity",
-      "question": "Which Constitutional Amendment is known as the 'Mini Constitution'?",
+      "question": "Who was the first Indian to go to space?",
       "options": [
-        "1st Amendment",
-        "42nd Amendment",
-        "73rd Amendment",
-        "44th Amendment"
+        "Sunita Williams",
+        "Kalpana Chawla",
+        "Rakesh Sharma",
+        "Ravish Malhotra"
       ],
-      "answer": 1,
-      "explanation": "The 42nd Amendment Act (1976) made sweeping changes including adding Fundamental Duties.",
+      "answer": 2,
+      "explanation": "Squadron Leader Rakesh Sharma flew aboard Soyuz T-11 in April 1984.",
       "id": 33
     },
     {
       "subject": "GK & Polity",
-      "question": "Which day is observed as 'World Environment Day'?",
+      "question": "How many schedules are currently in the Constitution of India?",
       "options": [
-        "5 June",
-        "22 April",
-        "11 July",
-        "16 September"
+        "14",
+        "8",
+        "12",
+        "10"
       ],
-      "answer": 0,
-      "explanation": "World Environment Day is celebrated annually on 5 June.",
+      "answer": 2,
+      "explanation": "Originally 8 schedules, the Indian Constitution currently has 12 schedules.",
       "id": 34
     },
     {
       "subject": "GK & Polity",
-      "question": "Fundamental Duties (Part IVA, Article 51A) were inspired by the constitution of:",
+      "question": "Who was the first Indian to win the Nobel Prize?",
       "options": [
-        "USSR (Russia)",
-        "UK",
-        "USA",
-        "Ireland"
+        "Amartya Sen",
+        "Rabindranath Tagore",
+        "C.V. Raman",
+        "Mother Teresa"
       ],
-      "answer": 0,
-      "explanation": "Fundamental Duties were added in 1976 based on the Swaran Singh Committee, inspired by USSR.",
+      "answer": 1,
+      "explanation": "Rabindranath Tagore won the Nobel Prize in Literature in 1913 for 'Gitanjali'.",
       "id": 35
     },
     {
       "subject": "GK & Polity",
-      "question": "Right to Education (Article 21A) makes education free and compulsory for ages:",
+      "question": "Who appoints the Chief Justice of India?",
       "options": [
-        "6 to 14 years",
-        "6 to 18 years",
-        "5 to 12 years",
-        "3 to 14 years"
+        "The Law Minister",
+        "The Prime Minister",
+        "The Lok Sabha Speaker",
+        "The President of India"
       ],
-      "answer": 0,
-      "explanation": "Added by the 86th Amendment Act, 2002, Article 21A covers children aged 6 to 14 years.",
+      "answer": 3,
+      "explanation": "Under Article 124, the President of India appoints the Chief Justice of India.",
       "id": 36
     },
     {
       "subject": "GK & Polity",
-      "question": "Who wrote the book 'Discovery of India'?",
+      "question": "Where is the International Court of Justice (ICJ) located?",
       "options": [
-        "Subhas Chandra Bose",
-        "Mahatma Gandhi",
-        "Jawaharlal Nehru",
-        "A.P.J. Abdul Kalam"
-      ],
-      "answer": 2,
-      "explanation": "Jawaharlal Nehru wrote 'The Discovery of India' while imprisoned in Ahmednagar Fort (1944).",
-      "id": 37
-    },
-    {
-      "subject": "GK & Polity",
-      "question": "Where is the headquarters of UNESCO located?",
-      "options": [
-        "Vienna",
-        "Paris",
+        "London",
+        "The Hague (Netherlands)",
         "Geneva",
         "New York"
       ],
       "answer": 1,
-      "explanation": "UNESCO headquarters is in Paris, France.",
+      "explanation": "The ICJ is seated at the Peace Palace in The Hague, Netherlands.",
+      "id": 37
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "What is the minimum age to be eligible for election as President of India?",
+      "options": [
+        "40 years",
+        "25 years",
+        "30 years",
+        "35 years"
+      ],
+      "answer": 3,
+      "explanation": "Article 58 specifies a minimum age of 35 years for the President of India.",
       "id": 38
     },
     {
       "subject": "GK & Polity",
-      "question": "ISRO (Indian Space Research Organisation) is headquartered in:",
+      "question": "Who wrote the Indian National Anthem 'Jana Gana Mana'?",
       "options": [
-        "Thiruvananthapuram",
-        "Hyderabad",
-        "Sriharikota",
-        "Bengaluru"
+        "Kazi Nazrul Islam",
+        "Rabindranath Tagore",
+        "Sarojini Naidu",
+        "Bankim Chandra Chattopadhyay"
       ],
-      "answer": 3,
-      "explanation": "ISRO headquarters is located in Bengaluru, Karnataka.",
+      "answer": 1,
+      "explanation": "Jana Gana Mana was composed by Rabindranath Tagore in Bengali.",
       "id": 39
     },
     {
       "subject": "GK & Polity",
-      "question": "Who was the first Indian woman to climb Mount Everest?",
+      "question": "What is the currency of Japan?",
       "options": [
-        "Arunima Sinha",
-        "Santosh Yadav",
-        "Premlata Agarwal",
-        "Bachendri Pal"
+        "Baht",
+        "Yuan",
+        "Yen",
+        "Won"
       ],
-      "answer": 3,
-      "explanation": "Bachendri Pal reached the summit of Mount Everest on 23 May 1984.",
+      "answer": 2,
+      "explanation": "The Japanese Yen (JPY) is the official currency of Japan.",
       "id": 40
     },
     {
       "subject": "General Science",
-      "question": "What is the largest gland in the human body?",
+      "question": "Photosynthesis takes place primarily in which part of a plant cell?",
       "options": [
-        "Pituitary",
-        "Pancreas",
-        "Thyroid",
-        "Liver"
+        "Vacuole",
+        "Mitochondria",
+        "Chloroplast",
+        "Lysosome"
       ],
-      "answer": 3,
-      "explanation": "The liver is the largest internal organ and gland in the human body.",
+      "answer": 2,
+      "explanation": "Chloroplasts contain chlorophyll which absorbs sunlight for photosynthesis.",
       "id": 41
     },
     {
       "subject": "General Science",
-      "question": "Which metal is liquid at room temperature?",
+      "question": "Which gas is used in electric bulbs to prevent filament oxidation?",
       "options": [
-        "Zinc",
-        "Lead",
-        "Sodium",
-        "Mercury"
+        "Hydrogen",
+        "Oxygen",
+        "Chlorine",
+        "Argon / Nitrogen"
       ],
       "answer": 3,
-      "explanation": "Mercury (Hg) is the only metal that is liquid at standard room temperature.",
+      "explanation": "Inert Argon (often mixed with Nitrogen) prevents the tungsten filament from burning.",
       "id": 42
     },
     {
       "subject": "General Science",
-      "question": "Which instrument measures the purity of milk?",
+      "question": "Which metal is the best conductor of electricity?",
       "options": [
-        "Hydrometer",
-        "Voltmeter",
-        "Lactometer",
-        "Barometer"
+        "Aluminium",
+        "Silver",
+        "Gold",
+        "Copper"
       ],
-      "answer": 2,
-      "explanation": "A lactometer measures the specific gravity/purity of milk.",
+      "answer": 1,
+      "explanation": "Silver has the highest electrical conductivity of all metals.",
       "id": 43
     },
     {
       "subject": "General Science",
-      "question": "Which vitamin is essential for blood clotting?",
+      "question": "What is the chemical formula of common table salt?",
       "options": [
-        "Vitamin D",
-        "Vitamin C",
-        "Vitamin A",
-        "Vitamin K"
+        "CaCO3",
+        "NaHCO3",
+        "NaCl",
+        "KCl"
       ],
-      "answer": 3,
-      "explanation": "Vitamin K helps produce prothrombin, a protein essential for blood clotting.",
+      "answer": 2,
+      "explanation": "Table salt is Sodium Chloride (NaCl).",
       "id": 44
     },
     {
       "subject": "General Science",
-      "question": "Sound waves cannot travel through:",
+      "question": "Which vitamin is synthesized in human skin in the presence of sunlight?",
       "options": [
-        "Steel",
-        "Air",
-        "Water",
-        "Vacuum"
+        "Vitamin A",
+        "Vitamin D",
+        "Vitamin E",
+        "Vitamin B12"
       ],
-      "answer": 3,
-      "explanation": "Sound is a mechanical wave and requires a material medium; it cannot travel through vacuum.",
+      "answer": 1,
+      "explanation": "UV-B rays in sunlight help synthesize Vitamin D in the skin.",
       "id": 45
     },
     {
       "subject": "General Science",
-      "question": "Who discovered Penicillin?",
+      "question": "Which lens is used to correct Myopia (short-sightedness)?",
       "options": [
-        "Edward Jenner",
-        "Louis Pasteur",
-        "Robert Koch",
-        "Alexander Fleming"
+        "Convex Lens",
+        "Concave Lens",
+        "Bifocal Lens",
+        "Cylindrical Lens"
       ],
-      "answer": 3,
-      "explanation": "Alexander Fleming discovered penicillin in 1928.",
+      "answer": 1,
+      "explanation": "A diverging (concave) lens corrects myopia by focusing light further back onto the retina.",
       "id": 46
     },
     {
       "subject": "General Science",
-      "question": "Which blood group is known as the 'Universal Donor'?",
+      "question": "Brass is an alloy of:",
       "options": [
-        "O Negative",
-        "A Positive",
-        "B Negative",
-        "AB Positive"
+        "Iron and Carbon",
+        "Copper and Zinc",
+        "Lead and Tin",
+        "Copper and Tin"
       ],
-      "answer": 0,
-      "explanation": "O Negative red blood cells lack A, B, and Rh antigens, making them universal donors.",
+      "answer": 1,
+      "explanation": "Brass is an alloy made primarily of Copper (Cu) and Zinc (Zn).",
       "id": 47
     },
     {
       "subject": "General Science",
-      "question": "What is the normal human body temperature in Celsius?",
+      "question": "What is the SI unit of Frequency?",
       "options": [
-        "37°C",
-        "35°C",
-        "39°C",
-        "98.6°C"
+        "Ohm",
+        "Decibel",
+        "Hertz",
+        "Newton"
       ],
-      "answer": 0,
-      "explanation": "Normal human body temperature is approximately 37°C (98.6°F).",
+      "answer": 2,
+      "explanation": "Frequency is measured in Hertz (Hz), equal to cycles per second.",
       "id": 48
     },
     {
       "subject": "General Science",
-      "question": "What is the boiling point of water at standard atmospheric pressure?",
+      "question": "What is the SI unit of Electric Current?",
       "options": [
-        "110°C",
-        "90°C",
-        "100°C",
-        "80°C"
+        "Watt",
+        "Ampere",
+        "Ohm",
+        "Volt"
       ],
-      "answer": 2,
-      "explanation": "Water boils at 100°C (212°F) at 1 atm pressure.",
+      "answer": 1,
+      "explanation": "Ampere (A) is the SI base unit of electric current.",
       "id": 49
     },
     {
       "subject": "General Science",
-      "question": "Newton's First Law of Motion is also known as:",
+      "question": "What is the SI unit of Force?",
       "options": [
-        "Law of Inertia",
-        "Law of Action-Reaction",
-        "Law of Momentum",
-        "Law of Gravitation"
+        "Newton",
+        "Watt",
+        "Pascal",
+        "Joule"
       ],
       "answer": 0,
-      "explanation": "Newton's First Law states that an object remains at rest or uniform motion unless acted on by a net force.",
+      "explanation": "Newton (N) is the SI unit of force (1 N = 1 kg·m/s²).",
       "id": 50
     }
   ]
