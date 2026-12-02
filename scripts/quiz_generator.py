@@ -261,6 +261,17 @@ def _pick_exam_subject_questions(exam_pool, fallback_pool, subject, rng, used_ha
 
     rng.shuffle(combined)
     chosen = combined[:count]
+
+    # Guarantee exact `count` questions even if a small exam pool + yesterday exclusion was < count
+    if len(chosen) < count:
+        chosen_texts = {item[1] for item in chosen}
+        extra_pool = [
+            item for item in (exam_subj + [(subject, q, opts, ans, exp) for (q, opts, ans, exp) in fallback_pool])
+            if item[1] not in chosen_texts
+        ]
+        rng.shuffle(extra_pool)
+        chosen.extend(extra_pool[: count - len(chosen)])
+
     selected = []
     for subj, q_text, opts, ans_idx, exp in chosen:
         used_hashes.add(_q_hash(q_text))
@@ -322,7 +333,7 @@ def generate_daily_quiz(output_path=None, target_date=None):
         try:
             with open(output_path, "r", encoding="utf-8") as f:
                 existing = json.load(f)
-            if existing.get("date") == today_str and "exams" in existing and len(existing["exams"].get("psc", {}).get("questions", [])) == 50:
+            if existing.get("date") == today_str and "exams" in existing and all(len(v.get("questions", [])) == 50 for v in existing["exams"].values()):
                 print(f"[Quiz] Multi-exam non-repetitive 50 MCQs for {today_str} already exist.")
                 return output_path
         except Exception:
