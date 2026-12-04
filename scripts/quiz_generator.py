@@ -312,6 +312,40 @@ def _build_50_for_exam(exam_key, exam_pool, rng, used_by_subj, last_day_hashes):
     return questions
 
 
+def _archive_quiz(base_dir, quiz_data):
+    """Saves an immutable archived copy of the daily quiz and updates quiz_archive/index.json."""
+    archive_dir = os.path.join(base_dir, "assets", "data", "quiz_archive")
+    os.makedirs(archive_dir, exist_ok=True)
+    date_str = quiz_data.get("date")
+    if not date_str:
+        return
+
+    arch_file = os.path.join(archive_dir, f"{date_str}.json")
+    with open(arch_file, "w", encoding="utf-8") as f:
+        json.dump(quiz_data, f, indent=2, ensure_ascii=False)
+
+    entries = []
+    for fname in sorted(os.listdir(archive_dir), reverse=True):
+        if not fname.endswith(".json") or fname == "index.json":
+            continue
+        fpath = os.path.join(archive_dir, fname)
+        try:
+            with open(fpath, "r", encoding="utf-8") as f:
+                qd = json.load(f)
+            entries.append({
+                "date": qd.get("date", fname[:-5]),
+                "display_date": qd.get("display_date", fname[:-5]),
+                "file": f"/assets/data/quiz_archive/{fname}"
+            })
+        except Exception:
+            pass
+
+    index_path = os.path.join(archive_dir, "index.json")
+    with open(index_path, "w", encoding="utf-8") as f:
+        json.dump({"archives": entries}, f, indent=2, ensure_ascii=False)
+    print(f"[Quiz] Archived {date_str} ({len(entries)} total archived quizzes in index.json)")
+
+
 def generate_daily_quiz(output_path=None, target_date=None):
     """
     Generates multi-exam (All Mixed, WBPSC, SSC, Railway, Police) 50-MCQ sets
@@ -335,6 +369,7 @@ def generate_daily_quiz(output_path=None, target_date=None):
                 existing = json.load(f)
             if existing.get("date") == today_str and "exams" in existing and all(len(v.get("questions", [])) == 50 for v in existing["exams"].values()):
                 print(f"[Quiz] Multi-exam non-repetitive 50 MCQs for {today_str} already exist.")
+                _archive_quiz(base_dir, existing)
                 return output_path
         except Exception:
             pass
@@ -388,6 +423,7 @@ def generate_daily_quiz(output_path=None, target_date=None):
     with open(output_path, "w", encoding="utf-8") as f:
         json.dump(quiz_data, f, indent=2, ensure_ascii=False)
 
+    _archive_quiz(base_dir, quiz_data)
     save_quiz_history(history_path, history)
     print(f"[Quiz] Generated 5 multi-exam 50-MCQ sets (250 hard PYQ MCQs) for {today_str} -> {output_path}")
     return output_path

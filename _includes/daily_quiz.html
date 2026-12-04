@@ -17,6 +17,9 @@
       </div>
 
       <div id="quizHeaderActions" class="flex flex-wrap items-center gap-2.5 shrink-0">
+        <select id="quizDateSelect" onchange="onQuizDateChange()" aria-label="Select Quiz Date or Archive" class="px-3 py-2.5 rounded-xl bg-slate-800 text-amber-200 border border-amber-400/40 text-xs sm:text-sm font-bold focus:outline-none focus:ring-2 focus:ring-amber-400 cursor-pointer">
+          <option value="latest">📅 Latest Quiz (Today)</option>
+        </select>
         <select id="examTypeSelect" onchange="onExamTypeChange()" aria-label="Select Exam Type" class="px-3.5 py-2.5 rounded-xl bg-slate-800 text-white border border-emerald-400/40 text-xs sm:text-sm font-bold focus:outline-none focus:ring-2 focus:ring-emerald-400 cursor-pointer">
           <option value="all">🎯 All Exams Mixed (50 MCQs)</option>
           <option value="psc">🏛️ WBPSC / State PSC (Hard)</option>

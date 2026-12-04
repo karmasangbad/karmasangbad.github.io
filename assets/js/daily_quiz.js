@@ -30,12 +30,48 @@ window.onExamTypeChange = function () {
   }
 };
 
-document.addEventListener("DOMContentLoaded", async () => {
+window.onQuizDateChange = async function () {
+  const dateSel = document.getElementById("quizDateSelect");
+  const chosenUrl = (dateSel && dateSel.value) || "latest";
+  const fetchUrl = chosenUrl === "latest" ? "/assets/data/daily_quiz.json?v=" + Date.now() : chosenUrl + "?v=" + Date.now();
   try {
-    const resp = await fetch("/assets/data/daily_quiz.json?v=" + new Date().toISOString().slice(0, 10));
-    if (!resp.ok) throw new Error("Failed to load daily quiz JSON");
+    const resp = await fetch(fetchUrl);
+    if (!resp.ok) throw new Error("Failed to load archived quiz");
     quizData = await resp.json();
     _syncSelectedExam();
+    const badge = document.getElementById("quizDateBadge");
+    if (badge && quizData) {
+      badge.textContent = `${selectedExamLabel} • ${quizData.display_date} • ${activeQuestions.length} MCQs`;
+    }
+  } catch (err) {
+    console.error("[DailyQuiz] Error loading selected date:", err);
+  }
+};
+
+document.addEventListener("DOMContentLoaded", async () => {
+  try {
+    const [quizResp, archResp] = await Promise.all([
+      fetch("/assets/data/daily_quiz.json?v=" + new Date().toISOString().slice(0, 10)),
+      fetch("/assets/data/quiz_archive/index.json?v=" + new Date().toISOString().slice(0, 10)).catch(() => null)
+    ]);
+    if (!quizResp.ok) throw new Error("Failed to load daily quiz JSON");
+    quizData = await quizResp.json();
+    _syncSelectedExam();
+
+    if (archResp && archResp.ok) {
+      const archData = await archResp.json();
+      const dateSel = document.getElementById("quizDateSelect");
+      if (dateSel && Array.isArray(archData.archives) && archData.archives.length) {
+        dateSel.innerHTML = "";
+        archData.archives.forEach((item, idx) => {
+          const opt = document.createElement("option");
+          opt.value = idx === 0 ? "latest" : item.file;
+          opt.textContent = idx === 0 ? `📅 ${item.display_date} (Latest)` : `🗂️ ${item.display_date} (Archive)`;
+          dateSel.appendChild(opt);
+        });
+      }
+    }
+
     const badge = document.getElementById("quizDateBadge");
     if (badge && quizData) {
       badge.textContent = `${selectedExamLabel} • ${quizData.display_date} • ${activeQuestions.length} MCQs`;
