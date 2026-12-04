@@ -10,15 +10,15 @@
   portal_name: "EPFO / Ministry of Labour"
 
 - id: wb-bharosa-yuba-shakti
-  name: "Banglar Yuba Shakti / Bharosa Scheme (West Bengal)"
+  name: "WB BHARSHA (ভরসা) / Banglar Yuba Shakti Scheme"
   category: "youth"
   category_label: "Unemployed Youth"
   badge_color: "emerald"
-  benefit: "Financial assistance & skill/employment support for eligible educated unemployed youth in West Bengal."
-  eligibility: "Permanent residents of West Bengal aged 21-40 years, minimum Madhyamik pass, unemployed."
-  documents: "Aadhaar Card, Voter ID, Madhyamik Certificate, Aadhaar-seeded Bank Passbook"
-  official_url: "https://yubasathi.wb.gov.in/"
-  portal_name: "Dept of Youth Services & Sports, WB"
+  benefit: "Assured monthly financial assistance for up to 5 years for Madhyamik, Graduate, and Govt. ITI unemployed youth of West Bengal."
+  eligibility: "Permanent residents of West Bengal aged 21-45 years (as on 1 Jan 2027), Madhyamik / Graduate / Govt ITI, unemployed."
+  documents: "Aadhaar Card, Voter ID, Madhyamik / Graduation / ITI Certificate, Aadhaar-seeded Bank Passbook"
+  official_url: "https://bharsha.wb.gov.in/"
+  portal_name: "bharsha.wb.gov.in (Dept of Youth Services & Sports)"
 
 - id: eshram-card
   name: "e-Shram Card (Unorganised Workers)"

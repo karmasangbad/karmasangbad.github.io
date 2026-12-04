@@ -23,6 +23,7 @@ from scrapers.wbpsc_scraper import get_wbpsc_notices
 from scrapers.wbprb_scraper import get_wbprb_notices
 from scrapers.karmasangsthan_scraper import get_all_karmasangsthan_notices
 from scrapers.yuvashakti_scraper import get_yuvashakti_notices
+from scrapers.bharsha_scraper import get_bharsha_notices
 from scrapers.pib_schemes_scraper import get_pib_scheme_notices
 from gemini_formatter import format_job_to_markdown
 from fb_publisher import auto_publish_job_to_fb
@@ -126,6 +127,14 @@ def run_pipeline():
         all_notices.extend(yuva)
     except Exception as e:
         print(f"[Runner] Yuva Shakti error: {e}")
+
+    # 10. WB BHARSHA Scheme Portal (bharsha.wb.gov.in) - Daily Application & Update Check
+    try:
+        bharsha = get_bharsha_notices(limit=5)
+        print(f"[Runner] Fetched {len(bharsha)} notices from WB BHARSHA.")
+        all_notices.extend(bharsha)
+    except Exception as e:
+        print(f"[Runner] BHARSHA error: {e}")
 
     # 10. PIB Official Government Schemes & Welfare Announcements
     try:
