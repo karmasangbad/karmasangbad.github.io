@@ -28,6 +28,7 @@ from scrapers.pib_schemes_scraper import get_pib_scheme_notices
 from gemini_formatter import format_job_to_markdown
 from fb_publisher import auto_publish_job_to_fb
 from quiz_generator import generate_daily_quiz
+from reel_generator import auto_generate_and_publish_daily_reel
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 POSTS_DIR = os.path.join(BASE_DIR, "_posts")
@@ -185,6 +186,12 @@ def run_pipeline():
         generate_daily_quiz()
     except Exception as q_err:
         print(f"[Runner] Daily Quiz generation error: {q_err}")
+
+    # Generate & publish 1 daily 9:16 Trending News Reel (Indian heavy male voice)
+    try:
+        auto_generate_and_publish_daily_reel(all_notices, today_str)
+    except Exception as r_err:
+        print(f"[Runner] Daily Reel error: {r_err}")
 
     print(f"[Runner] Completed successfully. {new_posts_count} new job articles published.")
 

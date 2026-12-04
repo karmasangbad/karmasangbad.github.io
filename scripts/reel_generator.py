@@ -3,6 +3,7 @@ import sys
 import asyncio
 import tempfile
 import subprocess
+import requests
 import edge_tts
 
 # Ensure scripts directory is importable
@@ -268,6 +269,91 @@ def generate_trending_reel(
             os.rmdir(tmp_dir)
         except Exception:
             pass
+
+
+def publish_trending_reel_to_fb(mp4_path, title, description):
+    """Uploads a 9:16 Reel MP4 to the Facebook Page via Graph Video API."""
+    page_id = os.environ.get("FB_PAGE_ID", "1586846211175136").strip()
+    access_token = os.environ.get("FB_PAGE_ACCESS_TOKEN", "").strip()
+    if not access_token or not os.path.exists(mp4_path):
+        print("[Reel FB] Missing token or MP4 file. Skipping Reel upload.")
+        return False
+
+    vid_url = f"https://graph-video.facebook.com/v21.0/{page_id}/videos"
+    try:
+        with open(mp4_path, "rb") as vf:
+            res = requests.post(
+                vid_url,
+                data={"title": title[:100], "description": description, "access_token": access_token},
+                files={"source": vf},
+                timeout=120
+            )
+        data = res.json()
+        if res.status_code == 200 and "id" in data:
+            print(f"[Reel FB] Successfully published daily 9:16 Reel! Video ID: {data['id']}")
+            return True
+        print(f"[Reel FB] Upload error ({res.status_code}): {data}")
+        return False
+    except Exception as e:
+        print(f"[Reel FB] Request error: {e}")
+        return False
+
+
+def auto_generate_and_publish_daily_reel(notices, today_str):
+    """
+    Generates and publishes 1 daily 9:16 Trending News Reel (Indian heavy male voice)
+    for the top trending recruitment/scheme notice of `today_str`, once per day.
+    """
+    base_dir = os.path.dirname(CURRENT_DIR)
+    out_mp4 = os.path.join(base_dir, "assets", "reels", f"daily_reel_{today_str}.mp4")
+    if os.path.exists(out_mp4):
+        print(f"[Reel] Daily Reel for {today_str} already generated ({out_mp4}).")
+        return out_mp4
+
+    # Pick top trending notice (prefer active recruitment / schemes / SSC / RRB / WBPSC / BHARSHA)
+    top_notice = None
+    priority_kw = ["recruitment", "bharsha", "yuba", "apprentice", "constable", "group", "cgl", "chsl", "po", "sbi"]
+    for n in notices:
+        if any(k in n.get("title", "").lower() for k in priority_kw):
+            top_notice = n
+            break
+    if not top_notice and notices:
+        top_notice = notices[0]
+
+    if top_notice:
+        post_name = top_notice.get("title", "All India Govt Job Recruitment")[:90]
+        qual = top_notice.get("qualification") or "Check Official Notification"
+        last_date = top_notice.get("last_date") or today_str
+        dept = top_notice.get("department", "Government of India")
+    else:
+        post_name = "Daily Govt Jobs & 50-MCQ Practice Mock Test"
+        qual = "10th / 12th / Graduate Aspirants"
+        last_date = today_str
+        dept = "KarmaSangbad Portal"
+
+    mp4_path = generate_trending_reel(
+        output_mp4=out_mp4,
+        date_label=last_date,
+        post_name=post_name,
+        qualification=qual
+    )
+
+    caption = f"""🚨 TOP TRENDING GOVT JOB & EXAM ALERT ({today_str})!
+
+📌 {post_name}
+🏛️ Organization: {dept}
+🎓 Qualification: {qual}
+🗓️ Important Date / Status: {last_date}
+
+👉 Full Official PDF, Apply Link & Today's Daily 50-MCQ Mock Test:
+🔗 https://karmasangbad.github.io/
+
+💬 Follow KarmaSangbad & Tag a friend preparing for Govt Exams!
+
+#GovtJobs #SarkariNaukri #JobAlert #SSC #RailwayJobs #BankJobs #WBPSC #DailyQuiz #KarmaSangbad #ReelsIndia"""
+
+    publish_trending_reel_to_fb(mp4_path, post_name, caption)
+    return mp4_path
 
 
 if __name__ == "__main__":
