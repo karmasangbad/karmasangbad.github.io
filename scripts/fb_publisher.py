@@ -61,6 +61,8 @@ def generate_fb_banner(notice, slug):
         print("[FB Banner] Chrome/Chromium/Edge browser not found. Skipping banner generation.")
         return None
 
+    title_font_size = "42px" if len(title) > 95 else "50px"
+
     html_content = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -75,35 +77,35 @@ def generate_fb_banner(notice, slug):
       box-sizing: border-box;
     }}
     body {{
-      width: 1200px;
-      height: 630px;
+      width: 1080px;
+      height: 1920px;
       overflow: hidden;
       font-family: 'Inter', 'Hind Siliguri', sans-serif;
-      background: linear-gradient(135deg, #091e17 0%, #064e3b 50%, #0f172a 100%);
+      background: linear-gradient(160deg, #061813 0%, #064e3b 48%, #0f172a 100%);
       color: #ffffff;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      padding: 45px 55px;
+      padding: 210px 75px 340px 75px;
       position: relative;
     }}
     .bg-accent {{
       position: absolute;
-      top: -100px;
-      right: -100px;
-      width: 450px;
-      height: 450px;
-      background: radial-gradient(circle, rgba(16, 185, 129, 0.25) 0%, rgba(0,0,0,0) 70%);
+      top: -120px;
+      right: -120px;
+      width: 620px;
+      height: 620px;
+      background: radial-gradient(circle, rgba(16, 185, 129, 0.28) 0%, rgba(0,0,0,0) 70%);
       border-radius: 50%;
       pointer-events: none;
     }}
     .bg-accent-bottom {{
       position: absolute;
-      bottom: -150px;
-      left: -100px;
-      width: 500px;
-      height: 500px;
-      background: radial-gradient(circle, rgba(6, 95, 70, 0.3) 0%, rgba(0,0,0,0) 70%);
+      bottom: -160px;
+      left: -120px;
+      width: 680px;
+      height: 680px;
+      background: radial-gradient(circle, rgba(245, 158, 11, 0.16) 0%, rgba(0,0,0,0) 70%);
       border-radius: 50%;
       pointer-events: none;
     }}
@@ -111,28 +113,29 @@ def generate_fb_banner(notice, slug):
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 16px;
       z-index: 10;
     }}
     .brand-logo {{
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 16px;
     }}
     .brand-icon {{
-      width: 44px;
-      height: 44px;
+      width: 64px;
+      height: 64px;
       background: #10b981;
-      border-radius: 12px;
+      border-radius: 18px;
       display: flex;
       align-items: center;
       justify-content: center;
       font-weight: 800;
-      font-size: 22px;
-      box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+      font-size: 32px;
+      box-shadow: 0 6px 20px rgba(16, 185, 129, 0.45);
     }}
     .brand-name {{
       font-family: 'Poppins', sans-serif;
-      font-size: 24px;
+      font-size: 36px;
       font-weight: 800;
       letter-spacing: -0.5px;
     }}
@@ -140,86 +143,107 @@ def generate_fb_banner(notice, slug):
       color: #34d399;
     }}
     .category-badge {{
-      background: rgba(16, 185, 129, 0.2);
-      border: 1.5px solid #10b981;
+      background: rgba(16, 185, 129, 0.22);
+      border: 2px solid #10b981;
       color: #6ee7b7;
-      padding: 6px 20px;
-      border-radius: 30px;
-      font-size: 17px;
-      font-weight: 700;
-      letter-spacing: 0.5px;
+      padding: 10px 26px;
+      border-radius: 40px;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
       text-transform: uppercase;
+      text-align: center;
+    }}
+    .hook-bar {{
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: linear-gradient(90deg, #dc2626 0%, #ea580c 100%);
+      color: #ffffff;
+      padding: 12px 28px;
+      border-radius: 14px;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+      box-shadow: 0 6px 24px rgba(220, 38, 38, 0.45);
     }}
     .main-content {{
-      margin: 15px 0;
+      margin: 20px 0;
       z-index: 10;
     }}
     .dept-title {{
-      font-size: 20px;
-      color: #94a3b8;
-      font-weight: 600;
-      margin-bottom: 8px;
-      letter-spacing: 0.5px;
+      font-size: 28px;
+      color: #a7f3d0;
+      font-weight: 700;
+      margin-bottom: 16px;
+      line-height: 1.35;
+      word-wrap: break-word;
     }}
     .job-title {{
       font-family: 'Poppins', 'Hind Siliguri', sans-serif;
-      font-size: 38px;
+      font-size: {title_font_size};
       font-weight: 800;
-      line-height: 1.25;
+      line-height: 1.28;
       color: #ffffff;
-      text-shadow: 0 2px 10px rgba(0,0,0,0.5);
-      margin-bottom: 25px;
-      max-height: 110px;
-      overflow: hidden;
+      text-shadow: 0 3px 14px rgba(0,0,0,0.55);
+      margin-bottom: 36px;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
     }}
     .highlights-grid {{
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
+      grid-template-columns: 1fr;
+      gap: 20px;
     }}
     .card {{
-      background: rgba(255, 255, 255, 0.08);
-      backdrop-filter: blur(10px);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      border-radius: 14px;
-      padding: 14px 20px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+      border: 1.5px solid rgba(255, 255, 255, 0.2);
+      border-radius: 20px;
+      padding: 22px 28px;
     }}
     .card-label {{
-      font-size: 14px;
+      font-size: 20px;
       color: #cbd5e1;
-      margin-bottom: 4px;
-      font-weight: 500;
+      margin-bottom: 6px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
     }}
     .card-value {{
-      font-size: 20px;
-      font-weight: 700;
+      font-size: 30px;
+      font-weight: 800;
       color: #fef08a;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      line-height: 1.3;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
     }}
     .footer {{
       display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-top: 15px;
-      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      flex-direction: column;
+      gap: 18px;
+      padding-top: 26px;
+      border-top: 2px solid rgba(255, 255, 255, 0.18);
       z-index: 10;
     }}
-    .website-url {{
-      font-size: 18px;
-      color: #a7f3d0;
-      font-weight: 600;
-      letter-spacing: 0.5px;
-    }}
-    .apply-badge {{
+    .cta-box {{
       background: linear-gradient(90deg, #10b981 0%, #059669 100%);
       color: #ffffff;
-      padding: 10px 24px;
-      border-radius: 10px;
-      font-size: 17px;
+      padding: 20px 30px;
+      border-radius: 18px;
+      font-size: 28px;
+      font-weight: 800;
+      text-align: center;
+      box-shadow: 0 8px 25px rgba(16, 185, 129, 0.45);
+    }}
+    .website-url {{
+      font-size: 24px;
+      color: #a7f3d0;
       font-weight: 700;
-      box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+      text-align: center;
+      letter-spacing: 0.4px;
     }}
   </style>
 </head>
@@ -236,28 +260,29 @@ def generate_fb_banner(notice, slug):
   </div>
 
   <div class="main-content">
+    <div class="hook-bar">🚨 NEW RECRUITMENT ALERT • 2026</div>
     <div class="dept-title">{department} • {state}</div>
     <div class="job-title">{title}</div>
     
     <div class="highlights-grid">
       <div class="card">
-        <div class="card-label">Total Vacancies</div>
+        <div class="card-label">👥 Total Vacancies</div>
         <div class="card-value">{vacancies}</div>
       </div>
       <div class="card">
-        <div class="card-label">Educational Qualification</div>
-        <div class="card-value">{qualification}</div>
+        <div class="card-label">🎓 Educational Qualification</div>
+        <div class="card-value" style="color: #ffffff;">{qualification}</div>
       </div>
       <div class="card">
-        <div class="card-label">Last Date to Apply</div>
-        <div class="card-value" style="color: #f87171;">{last_date}</div>
+        <div class="card-label">🗓️ Last Date / Current Status</div>
+        <div class="card-value" style="color: #fca5a5;">{last_date}</div>
       </div>
     </div>
   </div>
 
   <div class="footer">
-    <div class="website-url">🌐 karmasangbad.github.io • All India Govt Job News</div>
-    <div class="apply-badge">Apply Online Now →</div>
+    <div class="cta-box">👇 Full Details, PDF &amp; Apply Link in Caption!</div>
+    <div class="website-url">🌐 karmasangbad.github.io • Save &amp; Share with Friends</div>
   </div>
 </body>
 </html>
@@ -274,7 +299,7 @@ def generate_fb_banner(notice, slug):
             "--disable-gpu",
             "--no-sandbox",
             "--disable-dev-shm-usage",
-            f"--window-size=1200,630",
+            f"--window-size=1080,1920",
             f"--screenshot={output_path}",
             f"file:///{os.path.abspath(temp_html_path).replace(os.sep, '/')}"
         ]
@@ -344,17 +369,20 @@ def auto_publish_job_to_fb(notice, article_url, slug):
         print("[Facebook Bot] Could not create banner image.")
         return False
 
-    caption = f"""📢 NEW GOVT JOB RECRUITMENT NOTIFICATION OUT!
+    caption = f"""🚨 BIG GOVT JOB ALERT! Don't miss this opportunity 👇
 
 📌 Post: {title}
 🏛 Organization: {department}
 🗺 Location: {state}
 👥 Total Vacancies: {vacancies}
 🎓 Eligibility: {qualification}
-🗓 Last Date to Apply: {last_date}
+🗓 Last Date / Status: {last_date}
 
-👉 Step-by-step application procedure, eligibility criteria & direct PDF notification download:
+👉 Official PDF Notification, Eligibility & Direct Apply Link:
 🔗 {article_url}
+
+💬 Tag a friend preparing for Govt Exams & Save this post so you don't miss the deadline!
+📝 Practice today's Daily 50-MCQ Mock Test (PSC / SSC / Rail / Police) free on our website!
 
 #GovtJobs #SarkariNaukri #AllIndiaJobs #JobAlert #CentralGovtJobs #RailwayJobs #BankJobs #SSC #UPSC #Recruitment2026
 """
