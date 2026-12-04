@@ -8,6 +8,103 @@ let userAnswers = [];
 let timerSeconds = 0;
 let timerInterval = null;
 let lastResultSummary = null;
+let currentHighScore = null;
+
+// Optional: Paste your free Firebase Realtime Database URL (without trailing slash)
+// e.g. "https://your-project-default-rtdb.firebaseio.com/quiz_leaderboard"
+// so high scores sync globally across all visitors worldwide.
+const GLOBAL_LEADERBOARD_URL = "";
+
+function _getLeaderboardKey() {
+  const d = (quizData && quizData.date) || new Date().toISOString().slice(0, 10);
+  return `${d}_${selectedExamKey}`;
+}
+
+async function refreshHighScoreBanner() {
+  const key = _getLeaderboardKey();
+  let best = null;
+
+  if (GLOBAL_LEADERBOARD_URL) {
+    try {
+      const r = await fetch(`${GLOBAL_LEADERBOARD_URL}/${key}.json?t=${Date.now()}`);
+      if (r.ok) {
+        const d = await r.json();
+        if (d && typeof d.score === "number") best = d;
+      }
+    } catch (_) {}
+  }
+
+  if (!best) {
+    try {
+      const raw = localStorage.getItem("ks_highscore_" + key);
+      if (raw) best = JSON.parse(raw);
+    } catch (_) {}
+  }
+
+  currentHighScore = best;
+  const txtEl = document.getElementById("quizHighScoreText");
+  if (!txtEl) return;
+  if (best && best.name) {
+    txtEl.textContent = `Top Scorer: ${best.name} — ${best.score}/${best.total} (${best.percent}%)`;
+  } else {
+    txtEl.textContent = "Top Scorer: Be the first to set today's record!";
+  }
+}
+
+function _isNewHighScore(score, timeSec) {
+  if (score <= 0) return false;
+  if (!currentHighScore || typeof currentHighScore.score !== "number") return true;
+  if (score > currentHighScore.score) return true;
+  if (score === currentHighScore.score && timeSec < (currentHighScore.timeSeconds || 99999)) return true;
+  return false;
+}
+
+window.saveHighScoreWinner = async function () {
+  const input = document.getElementById("highScoreNameInput");
+  const name = (input && input.value.trim()) || "";
+  if (!name) {
+    if (input) input.focus();
+    return;
+  }
+  if (!lastResultSummary) return;
+
+  const key = _getLeaderboardKey();
+  const payload = {
+    name,
+    score: lastResultSummary.correct,
+    total: lastResultSummary.total,
+    percent: lastResultSummary.percent,
+    timeSeconds: timerSeconds,
+    timeStr: lastResultSummary.timeStr,
+    updatedAt: new Date().toISOString()
+  };
+
+  try {
+    localStorage.setItem("ks_highscore_" + key, JSON.stringify(payload));
+  } catch (_) {}
+
+  if (GLOBAL_LEADERBOARD_URL) {
+    try {
+      await fetch(`${GLOBAL_LEADERBOARD_URL}/${key}.json`, {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+    } catch (_) {}
+  }
+
+  currentHighScore = payload;
+  const txtEl = document.getElementById("quizHighScoreText");
+  if (txtEl) {
+    txtEl.textContent = `Top Scorer: ${payload.name} — ${payload.score}/${payload.total} (${payload.percent}%)`;
+  }
+  closeHighScoreModal();
+};
+
+window.closeHighScoreModal = function () {
+  const modal = document.getElementById("highScoreModal");
+  if (modal) modal.classList.add("hidden");
+};
 
 function _syncSelectedExam() {
   if (!quizData) return;
@@ -28,6 +125,7 @@ window.onExamTypeChange = function () {
   if (badge && quizData) {
     badge.textContent = `${selectedExamLabel} • ${quizData.display_date} • ${activeQuestions.length} MCQs`;
   }
+  refreshHighScoreBanner();
 };
 
 window.onQuizDateChange = async function () {
@@ -43,6 +141,7 @@ window.onQuizDateChange = async function () {
     if (badge && quizData) {
       badge.textContent = `${selectedExamLabel} • ${quizData.display_date} • ${activeQuestions.length} MCQs`;
     }
+    refreshHighScoreBanner();
   } catch (err) {
     console.error("[DailyQuiz] Error loading selected date:", err);
   }
@@ -76,6 +175,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (badge && quizData) {
       badge.textContent = `${selectedExamLabel} • ${quizData.display_date} • ${activeQuestions.length} MCQs`;
     }
+    refreshHighScoreBanner();
   } catch (err) {
     console.error("[DailyQuiz] Error loading quiz:", err);
     const badge = document.getElementById("quizDateBadge");
@@ -294,6 +394,19 @@ function submitDailyQuiz() {
   const previewEl = document.getElementById("quizSharePreviewText");
   if (previewEl) {
     previewEl.textContent = _getShareText() + "\n👉 Join Today's Quiz: https://karmasangbad.github.io/#daily-quiz";
+  }
+
+  // Show High Score Name Popup if player beat or set the record
+  document.getElementById("quizIntroBar").classList.remove("hidden");
+  if (_isNewHighScore(correct, timerSeconds)) {
+    const modal = document.getElementById("highScoreModal");
+    const desc = document.getElementById("highScoreModalDesc");
+    if (desc) {
+      desc.textContent = currentHighScore
+        ? `You beat ${currentHighScore.name}'s record (${currentHighScore.score}/${total}) with ${correct}/${total} (${percent}%)! Enter your name:`
+        : `You set the first record of ${correct}/${total} (${percent}%)! Enter your name to display on the quiz section:`;
+    }
+    if (modal) modal.classList.remove("hidden");
   }
 }
 

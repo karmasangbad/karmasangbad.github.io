@@ -33,7 +33,7 @@
       </div>
     </div>
 
-    <!-- Subject Pills (Intro State) -->
+    <!-- Subject Pills & Live High Scorer Banner (Intro State) -->
     <div id="quizIntroBar" class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
       <div class="flex flex-wrap items-center gap-2 text-xs">
         <span class="font-bold text-slate-500 uppercase tracking-wider mr-1">Subjects (10 Qs each):</span>
@@ -43,7 +43,10 @@
         <span class="px-2.5 py-1 rounded-full bg-purple-100 text-purple-800 font-semibold">⚖️ GK &amp; Polity</span>
         <span class="px-2.5 py-1 rounded-full bg-cyan-100 text-cyan-800 font-semibold">🔬 General Science</span>
       </div>
-      <span class="text-xs text-slate-500 font-medium"><i class="fas fa-share-alt text-blue-600 mr-1"></i> Share your score on Facebook after completion!</span>
+      <div id="quizHighScoreBanner" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-100 border border-amber-300 text-amber-950 text-xs font-bold shadow-sm">
+        <i class="fas fa-crown text-amber-600"></i>
+        <span id="quizHighScoreText">Top Scorer: Be the first to set today's record!</span>
+      </div>
     </div>
 
     <!-- Active Quiz Workspace (Hidden initially) -->
@@ -181,4 +184,27 @@
     </div>
   </div>
 </section>
+
+<!-- New High Score Name Entry Modal -->
+<div id="highScoreModal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4">
+  <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-amber-300 text-center">
+    <div class="w-16 h-16 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-3xl mx-auto mb-3 shadow-inner">
+      <i class="fas fa-crown"></i>
+    </div>
+    <h3 class="text-xl font-extrabold text-slate-900 font-display">New Highest Score!</h3>
+    <p id="highScoreModalDesc" class="text-xs sm:text-sm text-slate-600 mt-1 mb-4">
+      You set the new record! Enter your name to display on the quiz leaderboard.
+    </p>
+    <input type="text" id="highScoreNameInput" maxlength="32" placeholder="Enter your full name (e.g. Rahul Das)" class="w-full px-4 py-2.5 rounded-xl border-2 border-amber-300 focus:outline-none focus:border-emerald-600 text-sm font-semibold text-slate-900 mb-3">
+    <div class="flex items-center gap-2">
+      <button onclick="saveHighScoreWinner()" class="flex-1 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow transition cursor-pointer">
+        <i class="fas fa-trophy mr-1"></i> Save &amp; Display Name
+      </button>
+      <button onclick="closeHighScoreModal()" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs font-semibold transition cursor-pointer">
+        Skip
+      </button>
+    </div>
+  </div>
+</div>
+
 <script src="{{ site.baseurl }}/assets/js/daily_quiz.js" defer></script>
