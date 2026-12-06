@@ -1,6 +1,11 @@
 {
   "archives": [
     {
+      "date": "2026-12-06",
+      "display_date": "06 Dec 2026",
+      "file": "/assets/data/quiz_archive/2026-12-06.json"
+    },
+    {
       "date": "2026-12-05",
       "display_date": "05 Dec 2026",
       "file": "/assets/data/quiz_archive/2026-12-05.json"
