@@ -12,13 +12,13 @@
 - id: wb-bharosa-yuba-shakti
   name: "WB BHARSHA (ভরসা) / Banglar Yuba Shakti Scheme"
   category: "youth"
-  category_label: "Unemployed Youth"
+  category_label: "Unemployed Youth • Verification Ongoing"
   badge_color: "emerald"
-  benefit: "Assured monthly financial assistance for up to 5 years for Madhyamik, Graduate, and Govt. ITI unemployed youth of West Bengal."
-  eligibility: "Permanent residents of West Bengal aged 21-45 years (as on 1 Jan 2027), Madhyamik / Graduate / Govt ITI, unemployed."
-  documents: "Aadhaar Card, Voter ID, Madhyamik / Graduation / ITI Certificate, Aadhaar-seeded Bank Passbook"
+  benefit: "Assured monthly financial assistance for up to 5 years. Verification started at nearest Municipality, Gram Panchayat & BHARSHA Camps!"
+  eligibility: "WB permanent residents aged 21-45 yrs (as on 1 Jan 2027), Madhyamik / HS / Graduate / Govt ITI, unemployed."
+  documents: "Original + Copy: Self & Father/Mother Aadhaar, Voter ID, PAN; Madhyamik Admit Card, HS/Graduation/ITI Certificates, Aadhaar-seeded Bank Passbook"
   official_url: "https://bharsha.wb.gov.in/"
-  portal_name: "bharsha.wb.gov.in (Dept of Youth Services & Sports)"
+  portal_name: "bharsha.wb.gov.in (Camp Verification Started)"
 
 - id: eshram-card
   name: "e-Shram Card (Unorganised Workers)"
