@@ -1,0 +1,3943 @@
+{
+  "date": "2026-12-17",
+  "display_date": "17 Dec 2026",
+  "title": "Daily 50-MCQ Govt Exam Mock Test (17 Dec 2026)",
+  "exam_level": "PSC / SSC / Railway / Police (PYQ Hard Level)",
+  "total_questions": 50,
+  "subjects": [
+    "Mathematics",
+    "History",
+    "Geography",
+    "GK & Polity",
+    "General Science"
+  ],
+  "exams": {
+    "all": {
+      "label": "All Exams Mixed (PSC • SSC • Rail • Police)",
+      "questions": [
+        {
+          "subject": "Mathematics",
+          "question": "If x + (1/x) = 12, find the value of x² + (1/x²).",
+          "options": [
+            "132",
+            "134",
+            "144",
+            "142"
+          ],
+          "answer": 3,
+          "explanation": "x² + 1/x² = k² - 2 = 12² - 2 = 142.",
+          "id": 1
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The present ages of A and B are in the ratio 3:5. After 6 years, the sum of their ages will be 60 years. What is A's present age?",
+          "options": [
+            "18 yrs",
+            "12 yrs",
+            "33 yrs",
+            "26 yrs"
+          ],
+          "answer": 0,
+          "explanation": "(3x + 6) + (5x + 6) = 60 => 8x = 48 => x = 6. A's age = 18 yrs.",
+          "id": 2
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A car travels from A to B at 30 km/hr and returns from B to A at 60 km/hr. Find the average speed for the whole journey.",
+          "options": [
+            "46 km/hr",
+            "40 km/hr",
+            "44 km/hr",
+            "48 km/hr"
+          ],
+          "answer": 1,
+          "explanation": "Average Speed = (2 × 30 × 60) / (30 + 60) = 40 km/hr.",
+          "id": 3
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Two successive discounts of 15% and 20% are equivalent to a single discount of:",
+          "options": [
+            "26%",
+            "31%",
+            "32%",
+            "47%"
+          ],
+          "answer": 2,
+          "explanation": "Equivalent discount = 15 + 20 - (15×20)/100 = 32%.",
+          "id": 4
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A 240 m long train running at 36 km/hr crosses a 300 m long bridge. How much time will it take?",
+          "options": [
+            "62 sec",
+            "54 sec",
+            "57 sec",
+            "50 sec"
+          ],
+          "answer": 1,
+          "explanation": "Speed = 36×5/18 = 10 m/s. Total distance = 240+300 = 540 m. Time = 54 sec.",
+          "id": 5
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A shopkeeper marks an article at Rs 1350 (cost price Rs 1000) and gives a discount of 20%. Find his profit percentage.",
+          "options": [
+            "8%",
+            "18%",
+            "11%",
+            "12%"
+          ],
+          "answer": 0,
+          "explanation": "SP = 1350 × (100-20)/100 = Rs 1080. Profit% = ((1080-1000)/1000)×100 = 8%.",
+          "id": 6
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A boat's speed in still water is 14 km/hr and the stream's speed is 3 km/hr. How far will it travel upstream in 2 hours?",
+          "options": [
+            "37 km",
+            "22 km",
+            "20 km",
+            "14 km"
+          ],
+          "answer": 1,
+          "explanation": "Upstream speed = 14 - 3 = 11 km/hr. Distance = 11 × 2 = 22 km.",
+          "id": 7
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Find the difference between Compound Interest and Simple Interest on Rs 1600 at 5% per annum for 2 years.",
+          "options": [
+            "1 Rs",
+            "4 Rs",
+            "14 Rs",
+            "9 Rs"
+          ],
+          "answer": 1,
+          "explanation": "2-year CI - SI = P × (R/100)² = 1600 × (5/100)² = Rs 4.",
+          "id": 8
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The HCF and LCM of two numbers are 18 and 216 respectively. If one number is 54, find the other number.",
+          "options": [
+            "73",
+            "72",
+            "80",
+            "82"
+          ],
+          "answer": 1,
+          "explanation": "Other number = (HCF × LCM) / First number = (18 × 216) / 54 = 72.",
+          "id": 9
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If the price of sugar increases by 50%, by what percentage must a family reduce its consumption so that expenditure remains unchanged?",
+          "options": [
+            "33.33%",
+            "27.33%",
+            "31.33%",
+            "35.33%"
+          ],
+          "answer": 0,
+          "explanation": "Reduction % = [50 / (100 + 50)] × 100 = 33.33%.",
+          "id": 10
+        },
+        {
+          "subject": "History",
+          "question": "The Permanent Settlement of Bengal (1793) was introduced by:",
+          "options": [
+            "Lord Cornwallis",
+            "Lord Wellesley",
+            "Robert Clive",
+            "Lord Dalhousie"
+          ],
+          "answer": 0,
+          "explanation": "Lord Cornwallis introduced Permanent Settlement in 1793.",
+          "id": 11
+        },
+        {
+          "subject": "History",
+          "question": "Who presided over the First Buddhist Council held at Rajagriha?",
+          "options": [
+            "Vasumitra",
+            "Mahakassapa",
+            "Moggaliputta Tissa",
+            "Sabakami"
+          ],
+          "answer": 1,
+          "explanation": "Mahakassapa presided over the First Buddhist Council shortly after Buddha's Parinirvana.",
+          "id": 12
+        },
+        {
+          "subject": "History",
+          "question": "Who founded the 'Indian Home Rule League' in Pune in April 1916?",
+          "options": [
+            "Bipin Chandra Pal",
+            "Bal Gangadhar Tilak",
+            "Lala Lajpat Rai",
+            "Annie Besant"
+          ],
+          "answer": 1,
+          "explanation": "Tilak founded his Home Rule League in April 1916 (Annie Besant founded hers in September 1916).",
+          "id": 13
+        },
+        {
+          "subject": "History",
+          "question": "Who presided over the historic Lucknow Session (1916) of the Indian National Congress?",
+          "options": [
+            "Bal Gangadhar Tilak",
+            "Madan Mohan Malaviya",
+            "Ambica Charan Mazumdar",
+            "Annie Besant"
+          ],
+          "answer": 2,
+          "explanation": "Ambica Charan Mazumdar presided over the 1916 Lucknow Session which saw the Lucknow Pact.",
+          "id": 14
+        },
+        {
+          "subject": "History",
+          "question": "Which battle established Babur's Mughal Empire in India in 1526?",
+          "options": [
+            "Battle of Ghaghra",
+            "Battle of Chanderi",
+            "Battle of Khanwa",
+            "First Battle of Panipat"
+          ],
+          "answer": 3,
+          "explanation": "Babur defeated Ibrahim Lodi in the First Battle of Panipat on 21 April 1526.",
+          "id": 15
+        },
+        {
+          "subject": "History",
+          "question": "The 'Sepoy Mutiny' (First War of Independence, 1857) began in Bengal from which cantonment?",
+          "options": [
+            "Dum Dum",
+            "Murshidabad",
+            "Barrackpore (Mangal Pandey)",
+            "Midnapore"
+          ],
+          "answer": 2,
+          "explanation": "Mangal Pandey fired the first shot at Barrackpore on 29 March 1857 before the Meerut outbreak.",
+          "id": 16
+        },
+        {
+          "subject": "History",
+          "question": "Which Viceroy repealed the Vernacular Press Act in 1882?",
+          "options": [
+            "Lord Lytton",
+            "Lord Mayo",
+            "Lord Ripon",
+            "Lord Dufferin"
+          ],
+          "answer": 2,
+          "explanation": "Lord Ripon repealed the Vernacular Press Act in 1882 and introduced local self-government.",
+          "id": 17
+        },
+        {
+          "subject": "History",
+          "question": "The 'Third Battle of Panipat' (1761) was fought between the Marathas and:",
+          "options": [
+            "Nadir Shah",
+            "Ahmad Shah Abdali",
+            "Akbar",
+            "Babur"
+          ],
+          "answer": 1,
+          "explanation": "Ahmad Shah Abdali defeated the Marathas in 1761.",
+          "id": 18
+        },
+        {
+          "subject": "History",
+          "question": "Who led the 'Faraizi Movement' in Eastern Bengal?",
+          "options": [
+            "Karam Shah",
+            "Dudu Miyan",
+            "Titu Mir",
+            "Haji Shariatullah"
+          ],
+          "answer": 3,
+          "explanation": "Haji Shariatullah started the Faraizi Movement in 1818 in East Bengal.",
+          "id": 19
+        },
+        {
+          "subject": "History",
+          "question": "Who was the author of 'Aine-Akbari' and 'Akbarnama'?",
+          "options": [
+            "Faizi",
+            "Badauni",
+            "Abul Fazl",
+            "Birbal"
+          ],
+          "answer": 2,
+          "explanation": "Abul Fazl, one of Akbar's Navratnas, wrote Akbarnama (third volume is Ain-i-Akbari).",
+          "id": 20
+        },
+        {
+          "subject": "Geography",
+          "question": "Where is the 'National Geophysical Research Institute' (NGRI) located?",
+          "options": [
+            "Hyderabad",
+            "Dehradun",
+            "Pune",
+            "Kolkata"
+          ],
+          "answer": 0,
+          "explanation": "CSIR-NGRI is located in Hyderabad.",
+          "id": 21
+        },
+        {
+          "subject": "Geography",
+          "question": "Which soil is most suitable for cotton cultivation in India?",
+          "options": [
+            "Red Soil",
+            "Laterite Soil",
+            "Alluvial Soil",
+            "Black Soil (Regur)"
+          ],
+          "answer": 3,
+          "explanation": "Black Regur soil retains moisture well for cotton.",
+          "id": 22
+        },
+        {
+          "subject": "Geography",
+          "question": "Which state is the largest producer of Saffron in India?",
+          "options": [
+            "Jammu & Kashmir",
+            "Sikkim",
+            "Uttarakhand",
+            "Himachal Pradesh"
+          ],
+          "answer": 0,
+          "explanation": "Pampore in Jammu & Kashmir is famous for GI-tagged Kashmiri saffron.",
+          "id": 23
+        },
+        {
+          "subject": "Geography",
+          "question": "Which river is known as 'Dakshin Ganga'?",
+          "options": [
+            "Mahanadi",
+            "Godavari",
+            "Krishna",
+            "Kaveri"
+          ],
+          "answer": 1,
+          "explanation": "Godavari is the largest peninsular river.",
+          "id": 24
+        },
+        {
+          "subject": "Geography",
+          "question": "How many districts are currently in West Bengal?",
+          "options": [
+            "19",
+            "23",
+            "25",
+            "21"
+          ],
+          "answer": 1,
+          "explanation": "West Bengal currently has 23 administrative districts.",
+          "id": 25
+        },
+        {
+          "subject": "Geography",
+          "question": "Which city is situated on the confluence of Ganga, Yamuna, and mythical Saraswati?",
+          "options": [
+            "Kanpur",
+            "Prayagraj",
+            "Haridwar",
+            "Varanasi"
+          ],
+          "answer": 1,
+          "explanation": "Triveni Sangam is located at Prayagraj (Allahabad).",
+          "id": 26
+        },
+        {
+          "subject": "Geography",
+          "question": "Chilika Lake, India's largest brackish water lagoon, is in:",
+          "options": [
+            "Odisha",
+            "West Bengal",
+            "Andhra Pradesh",
+            "Kerala"
+          ],
+          "answer": 0,
+          "explanation": "Chilika Lake is in Odisha.",
+          "id": 27
+        },
+        {
+          "subject": "Geography",
+          "question": "The 'Sundarbans' is famous for which type of forest?",
+          "options": [
+            "Deciduous Forest",
+            "Thorn Forest",
+            "Mangrove Forest",
+            "Alpine Forest"
+          ],
+          "answer": 2,
+          "explanation": "Sundarbans is the world's largest contiguous tidal mangrove forest.",
+          "id": 28
+        },
+        {
+          "subject": "Geography",
+          "question": "Which tunnel is the world's longest highway tunnel above 10,000 feet (Himachal Pradesh)?",
+          "options": [
+            "Sela Tunnel",
+            "Chenani-Nashri Tunnel",
+            "Atal Tunnel (Rohtang)",
+            "Jawahar Tunnel"
+          ],
+          "answer": 2,
+          "explanation": "Atal Tunnel (9.02 km) connects Manali to Lahaul-Spiti under Rohtang Pass.",
+          "id": 29
+        },
+        {
+          "subject": "Geography",
+          "question": "Which planet rotates from East to West (clockwise) unlike most planets?",
+          "options": [
+            "Mercury and Saturn",
+            "Mars and Jupiter",
+            "Venus and Uranus",
+            "Earth and Neptune"
+          ],
+          "answer": 2,
+          "explanation": "Venus and Uranus have retrograde (clockwise) rotation.",
+          "id": 30
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Who is the ex-officio Chairman of the Rajya Sabha?",
+          "options": [
+            "The Speaker",
+            "The President of India",
+            "The Prime Minister",
+            "The Vice President of India"
+          ],
+          "answer": 3,
+          "explanation": "Under Article 64, Vice President is ex-officio Chairman.",
+          "id": 31
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "The 'Anti-Defection Law' is contained in which Schedule of the Indian Constitution?",
+          "options": [
+            "Ninth Schedule",
+            "Tenth Schedule",
+            "Eleventh Schedule",
+            "Eighth Schedule"
+          ],
+          "answer": 1,
+          "explanation": "Added by the 52nd Amendment Act, 1985, the Tenth Schedule deals with anti-defection.",
+          "id": 32
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "In India, the 'Monetary Policy Committee' (MPC) is chaired by:",
+          "options": [
+            "Governor of RBI",
+            "Union Finance Minister",
+            "Finance Secretary",
+            "Chief Economic Advisor"
+          ],
+          "answer": 0,
+          "explanation": "The RBI Governor is the ex-officio Chairperson of the 6-member Monetary Policy Committee.",
+          "id": 33
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Article empowers Parliament to legislate on a State List subject in the national interest?",
+          "options": [
+            "Article 312",
+            "Article 256",
+            "Article 252",
+            "Article 249"
+          ],
+          "answer": 3,
+          "explanation": "Under Article 249, Rajya Sabha can pass a 2/3rd majority resolution empowering Parliament to legislate on State List items.",
+          "id": 34
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "How many Railway Zones are currently in Indian Railways (including Metro Railway Kolkata)?",
+          "options": [
+            "14",
+            "16",
+            "19 (18 + South Coast)",
+            "17"
+          ],
+          "answer": 2,
+          "explanation": "Indian Railways operates with 18/19 zones including Metro Railway Kolkata and South Coast Railway.",
+          "id": 35
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Who appoints the Chairman of a State Public Service Commission (SPSC)?",
+          "options": [
+            "The Chief Justice of High Court",
+            "The Governor of the State",
+            "The Chief Minister",
+            "The President of India"
+          ],
+          "answer": 1,
+          "explanation": "The Governor appoints SPSC members/chairman, though only the President can remove them.",
+          "id": 36
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "In which year did India officially adopt the decimal coinage system (1 Rupee = 100 Paise)?",
+          "options": [
+            "1962",
+            "1950",
+            "1955",
+            "1957"
+          ],
+          "answer": 3,
+          "explanation": "India shifted to decimal currency on 1 April 1957.",
+          "id": 37
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "What does 'FIR' stand for in policing?",
+          "options": [
+            "Formal Inquiry Record",
+            "Final Investigation Report",
+            "First Information Report",
+            "First Incident Register"
+          ],
+          "answer": 2,
+          "explanation": "An FIR is a written document prepared by police upon receiving information about a cognizable offence.",
+          "id": 38
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "The Panchayati Raj system was constitutionalized by which Amendment?",
+          "options": [
+            "86th Amendment",
+            "73rd Amendment",
+            "42nd Amendment",
+            "74th Amendment"
+          ],
+          "answer": 1,
+          "explanation": "73rd Amendment Act, 1992.",
+          "id": 39
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Who was the Chairman of the 'States Reorganisation Commission' (1953)?",
+          "options": [
+            "Fazl Ali",
+            "H.N. Kunzru",
+            "Sardar Patel",
+            "K.M. Panikkar"
+          ],
+          "answer": 0,
+          "explanation": "Justice Fazl Ali chaired the States Reorganisation Commission (with Panikkar and Kunzru).",
+          "id": 40
+        },
+        {
+          "subject": "General Science",
+          "question": "Which metal is stored under kerosene oil to prevent vigorous reaction with air and moisture?",
+          "options": [
+            "Calcium",
+            "Aluminium",
+            "Magnesium",
+            "Sodium"
+          ],
+          "answer": 3,
+          "explanation": "Sodium and Potassium are highly reactive alkali metals stored under kerosene.",
+          "id": 41
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the commercial unit of electrical energy consumed in households?",
+          "options": [
+            "Watt",
+            "Volt-ampere",
+            "Joule",
+            "Kilowatt-hour (kWh)"
+          ],
+          "answer": 3,
+          "explanation": "1 unit of electricity = 1 kWh = 3.6 × 10^6 Joules.",
+          "id": 42
+        },
+        {
+          "subject": "General Science",
+          "question": "Which disease is caused by a protozoan parasite (Leishmania donovani)?",
+          "options": [
+            "Typhoid",
+            "Tuberculosis",
+            "Cholera",
+            "Kala-azar"
+          ],
+          "answer": 3,
+          "explanation": "Kala-azar (visceral leishmaniasis) is transmitted by sandflies carrying Leishmania.",
+          "id": 43
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the phenomenon of splitting white light into seven colours through a prism called?",
+          "options": [
+            "Diffraction",
+            "Dispersion",
+            "Polarisation",
+            "Interference"
+          ],
+          "answer": 1,
+          "explanation": "Dispersion occurs because different wavelengths refract by different angles through a prism.",
+          "id": 44
+        },
+        {
+          "subject": "General Science",
+          "question": "Which blood cells are responsible for immunity and fighting infections?",
+          "options": [
+            "Leukocytes (WBC)",
+            "Plasma",
+            "Erythrocytes (RBC)",
+            "Thrombocytes (Platelets)"
+          ],
+          "answer": 0,
+          "explanation": "White Blood Cells (Leukocytes) defend the body against pathogens.",
+          "id": 45
+        },
+        {
+          "subject": "General Science",
+          "question": "Which planet is known as the 'Red Planet' due to iron oxide on its surface?",
+          "options": [
+            "Venus",
+            "Mars",
+            "Saturn",
+            "Jupiter"
+          ],
+          "answer": 1,
+          "explanation": "Iron oxide dust gives Mars its reddish appearance.",
+          "id": 46
+        },
+        {
+          "subject": "General Science",
+          "question": "Which blood vessel has the thickest muscular wall to pump blood at high pressure?",
+          "options": [
+            "Capillary",
+            "Artery (Aorta)",
+            "Vein",
+            "Venule"
+          ],
+          "answer": 1,
+          "explanation": "Arteries carry blood under high pressure from the heart and have thick elastic walls.",
+          "id": 47
+        },
+        {
+          "subject": "General Science",
+          "question": "Which synthetic fibre is commonly known as 'Artificial Silk'?",
+          "options": [
+            "Polyester",
+            "Acrylic",
+            "Rayon",
+            "Nylon"
+          ],
+          "answer": 2,
+          "explanation": "Rayon is regenerated cellulose fibre with properties resembling natural silk.",
+          "id": 48
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the focal length of a plane mirror?",
+          "options": [
+            "1 m",
+            "Zero",
+            "100 cm",
+            "Infinity"
+          ],
+          "answer": 3,
+          "explanation": "A plane mirror has infinite radius of curvature and infinite focal length.",
+          "id": 49
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the normal blood pressure of a healthy adult human?",
+          "options": [
+            "150/100 mmHg",
+            "100/60 mmHg",
+            "120/80 mmHg",
+            "140/90 mmHg"
+          ],
+          "answer": 2,
+          "explanation": "Normal human systolic/diastolic blood pressure is 120/80 mmHg.",
+          "id": 50
+        }
+      ]
+    },
+    "psc": {
+      "label": "WBPSC / State PSC Level",
+      "questions": [
+        {
+          "subject": "Mathematics",
+          "question": "Pipe A can fill a tank in 12 hours and Pipe B can empty it in 24 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+          "options": [
+            "23 hrs",
+            "39 hrs",
+            "24 hrs",
+            "30 hrs"
+          ],
+          "answer": 2,
+          "explanation": "Net rate = 1/12 - 1/24 = (24-12)/(288) = 1/24 per hour -> 24 hours.",
+          "id": 1
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The HCF and LCM of two numbers are 8 and 48 respectively. If one number is 16, find the other number.",
+          "options": [
+            "19",
+            "24",
+            "18",
+            "36"
+          ],
+          "answer": 1,
+          "explanation": "Other number = (HCF × LCM) / First number = (8 × 48) / 16 = 24.",
+          "id": 2
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Two successive discounts of 25% and 20% are equivalent to a single discount of:",
+          "options": [
+            "30%",
+            "40%",
+            "52%",
+            "42%"
+          ],
+          "answer": 1,
+          "explanation": "Equivalent discount = 25 + 20 - (25×20)/100 = 40%.",
+          "id": 3
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If the price of sugar increases by 50%, by what percentage must a family reduce its consumption so that expenditure remains unchanged?",
+          "options": [
+            "33.33%",
+            "28.33%",
+            "32.33%",
+            "48.33%"
+          ],
+          "answer": 0,
+          "explanation": "Reduction % = [50 / (100 + 50)] × 100 = 33.33%.",
+          "id": 4
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A 120 m long train running at 36 km/hr crosses a 200 m long bridge. How much time will it take?",
+          "options": [
+            "32 sec",
+            "27 sec",
+            "42 sec",
+            "29 sec"
+          ],
+          "answer": 0,
+          "explanation": "Speed = 36×5/18 = 10 m/s. Total distance = 120+200 = 320 m. Time = 32 sec.",
+          "id": 5
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The present ages of A and B are in the ratio 3:4. After 6 years, the sum of their ages will be 33 years. What is A's present age?",
+          "options": [
+            "17 yrs",
+            "10 yrs",
+            "9 yrs",
+            "21 yrs"
+          ],
+          "answer": 2,
+          "explanation": "(3x + 6) + (4x + 6) = 33 => 7x = 21 => x = 3. A's age = 9 yrs.",
+          "id": 6
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If x + (1/x) = 9, find the value of x² + (1/x²).",
+          "options": [
+            "84",
+            "79",
+            "73",
+            "85"
+          ],
+          "answer": 1,
+          "explanation": "x² + 1/x² = k² - 2 = 9² - 2 = 79.",
+          "id": 7
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A car travels from A to B at 20 km/hr and returns from B to A at 30 km/hr. Find the average speed for the whole journey.",
+          "options": [
+            "24 km/hr",
+            "20 km/hr",
+            "27 km/hr",
+            "34 km/hr"
+          ],
+          "answer": 0,
+          "explanation": "Average Speed = (2 × 20 × 30) / (20 + 30) = 24 km/hr.",
+          "id": 8
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A shopkeeper marks an article at Rs 1500 (cost price Rs 1000) and gives a discount of 10%. Find his profit percentage.",
+          "options": [
+            "25%",
+            "38%",
+            "35%",
+            "45%"
+          ],
+          "answer": 2,
+          "explanation": "SP = 1500 × (100-10)/100 = Rs 1350. Profit% = ((1350-1000)/1000)×100 = 35%.",
+          "id": 9
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A boat's speed in still water is 12 km/hr and the stream's speed is 5 km/hr. How far will it travel upstream in 2 hours?",
+          "options": [
+            "19 km",
+            "20 km",
+            "11 km",
+            "14 km"
+          ],
+          "answer": 3,
+          "explanation": "Upstream speed = 12 - 5 = 7 km/hr. Distance = 7 × 2 = 14 km.",
+          "id": 10
+        },
+        {
+          "subject": "History",
+          "question": "The Permanent Settlement of Bengal (1793) was introduced by:",
+          "options": [
+            "Robert Clive",
+            "Lord Cornwallis",
+            "Lord Dalhousie",
+            "Lord Wellesley"
+          ],
+          "answer": 1,
+          "explanation": "Lord Cornwallis introduced Permanent Settlement in 1793.",
+          "id": 11
+        },
+        {
+          "subject": "History",
+          "question": "Who led the 'Faraizi Movement' in Eastern Bengal?",
+          "options": [
+            "Dudu Miyan",
+            "Titu Mir",
+            "Haji Shariatullah",
+            "Karam Shah"
+          ],
+          "answer": 2,
+          "explanation": "Haji Shariatullah started the Faraizi Movement in 1818 in East Bengal.",
+          "id": 12
+        },
+        {
+          "subject": "History",
+          "question": "Which Pala king founded the famous Vikramashila University?",
+          "options": [
+            "Gopala",
+            "Mahipala I",
+            "Dharmapala",
+            "Devapala"
+          ],
+          "answer": 2,
+          "explanation": "Dharmapala (770-810 CE) founded Vikramashila University in Bhagalpur, Bihar.",
+          "id": 13
+        },
+        {
+          "subject": "History",
+          "question": "The 'Third Battle of Panipat' (1761) was fought between the Marathas and:",
+          "options": [
+            "Nadir Shah",
+            "Ahmad Shah Abdali",
+            "Babur",
+            "Akbar"
+          ],
+          "answer": 1,
+          "explanation": "Ahmad Shah Abdali defeated the Marathas in 1761.",
+          "id": 14
+        },
+        {
+          "subject": "History",
+          "question": "Which ruler of Bengal shifted the capital from Dhaka to Murshidabad?",
+          "options": [
+            "Alivardi Khan",
+            "Shuja-ud-Din",
+            "Murshid Quli Khan",
+            "Siraj-ud-Daulah"
+          ],
+          "answer": 2,
+          "explanation": "Murshid Quli Khan shifted the Diwani and capital from Dhaka to Murshidabad in 1704.",
+          "id": 15
+        },
+        {
+          "subject": "History",
+          "question": "Who presided over the historic Lucknow Session (1916) of the Indian National Congress?",
+          "options": [
+            "Ambica Charan Mazumdar",
+            "Madan Mohan Malaviya",
+            "Annie Besant",
+            "Bal Gangadhar Tilak"
+          ],
+          "answer": 0,
+          "explanation": "Ambica Charan Mazumdar presided over the 1916 Lucknow Session which saw the Lucknow Pact.",
+          "id": 16
+        },
+        {
+          "subject": "History",
+          "question": "Who founded the 'Brahmo Samaj' in 1828?",
+          "options": [
+            "Raja Ram Mohan Roy",
+            "Dayananda Saraswati",
+            "Ishwar Chandra Vidyasagar",
+            "Swami Vivekananda"
+          ],
+          "answer": 0,
+          "explanation": "Raja Ram Mohan Roy founded the Brahmo Samaj in Calcutta in 1828.",
+          "id": 17
+        },
+        {
+          "subject": "History",
+          "question": "The 'Quit India Movement' was launched in which year?",
+          "options": [
+            "1942",
+            "1930",
+            "1920",
+            "1945"
+          ],
+          "answer": 0,
+          "explanation": "Mahatma Gandhi launched the Quit India Movement on 8 August 1942.",
+          "id": 18
+        },
+        {
+          "subject": "History",
+          "question": "Who was the founder of the 'Tattwabodhini Sabha' in 1839?",
+          "options": [
+            "Akshay Kumar Datta",
+            "Keshab Chandra Sen",
+            "Debendranath Tagore",
+            "Raja Ram Mohan Roy"
+          ],
+          "answer": 2,
+          "explanation": "Debendranath Tagore established Tattwabodhini Sabha in Calcutta in 1839.",
+          "id": 19
+        },
+        {
+          "subject": "History",
+          "question": "Who was the first woman President of the Indian National Congress?",
+          "options": [
+            "Sarojini Naidu",
+            "Annie Besant",
+            "Sucheta Kripalani",
+            "Vijaya Lakshmi Pandit"
+          ],
+          "answer": 1,
+          "explanation": "Annie Besant became President of INC in 1917.",
+          "id": 20
+        },
+        {
+          "subject": "Geography",
+          "question": "Which is the highest peak in India (under Indian administration)?",
+          "options": [
+            "Anamudi",
+            "Kanchenjunga",
+            "Nanda Devi",
+            "Kamet"
+          ],
+          "answer": 1,
+          "explanation": "Kanchenjunga (8,586 m) in Sikkim.",
+          "id": 21
+        },
+        {
+          "subject": "Geography",
+          "question": "Which soil is most suitable for cotton cultivation in India?",
+          "options": [
+            "Black Soil (Regur)",
+            "Laterite Soil",
+            "Red Soil",
+            "Alluvial Soil"
+          ],
+          "answer": 0,
+          "explanation": "Black Regur soil retains moisture well for cotton.",
+          "id": 22
+        },
+        {
+          "subject": "Geography",
+          "question": "Which river is known as 'Dakshin Ganga'?",
+          "options": [
+            "Krishna",
+            "Godavari",
+            "Mahanadi",
+            "Kaveri"
+          ],
+          "answer": 1,
+          "explanation": "Godavari is the largest peninsular river.",
+          "id": 23
+        },
+        {
+          "subject": "Geography",
+          "question": "Which mountain pass connects Kullu Valley with Lahaul and Spiti Valleys in Himachal Pradesh?",
+          "options": [
+            "Bara-lacha La",
+            "Rohtang Pass",
+            "Zoji La",
+            "Shipki La"
+          ],
+          "answer": 1,
+          "explanation": "Rohtang Pass on the eastern Pir Panjal Range connects Kullu with Lahaul and Spiti.",
+          "id": 24
+        },
+        {
+          "subject": "Geography",
+          "question": "The 'Ten Degree Channel' separates:",
+          "options": [
+            "South Andaman and Little Andaman",
+            "Minicoy and Lakshadweep",
+            "Little Andaman and Car Nicobar",
+            "India and Sri Lanka"
+          ],
+          "answer": 2,
+          "explanation": "The Ten Degree Channel separates the Andaman Islands from the Nicobar Islands.",
+          "id": 25
+        },
+        {
+          "subject": "Geography",
+          "question": "Which hill range acts as the watershed between the Narmada and Tapti rivers?",
+          "options": [
+            "Maikal Range",
+            "Vindhya Range",
+            "Satpura Range",
+            "Mahadeo Hills"
+          ],
+          "answer": 2,
+          "explanation": "The Satpura Range runs east-west between the Narmada valley (north) and Tapti valley (south).",
+          "id": 26
+        },
+        {
+          "subject": "Geography",
+          "question": "Which atmospheric layer reflects radio waves back to Earth?",
+          "options": [
+            "Stratosphere",
+            "Mesosphere",
+            "Troposphere",
+            "Ionosphere (Thermosphere)"
+          ],
+          "answer": 3,
+          "explanation": "The Ionosphere contains ionized particles that reflect HF radio waves back to Earth.",
+          "id": 27
+        },
+        {
+          "subject": "Geography",
+          "question": "Chilika Lake, India's largest brackish water lagoon, is in:",
+          "options": [
+            "Andhra Pradesh",
+            "Kerala",
+            "West Bengal",
+            "Odisha"
+          ],
+          "answer": 3,
+          "explanation": "Chilika Lake is in Odisha.",
+          "id": 28
+        },
+        {
+          "subject": "Geography",
+          "question": "Which state has the longest coastline in India?",
+          "options": [
+            "Gujarat",
+            "Tamil Nadu",
+            "Maharashtra",
+            "Andhra Pradesh"
+          ],
+          "answer": 0,
+          "explanation": "Gujarat has the longest coastline (~1,600 km).",
+          "id": 29
+        },
+        {
+          "subject": "Geography",
+          "question": "Indian Standard Time (IST) is based on which longitude?",
+          "options": [
+            "82°30' E",
+            "80°00' E",
+            "90°00' E",
+            "75°30' E"
+          ],
+          "answer": 0,
+          "explanation": "IST is based on 82.5° E longitude.",
+          "id": 30
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Who appoints the Chairman of a State Public Service Commission (SPSC)?",
+          "options": [
+            "The Chief Minister",
+            "The Chief Justice of High Court",
+            "The President of India",
+            "The Governor of the State"
+          ],
+          "answer": 3,
+          "explanation": "The Governor appoints SPSC members/chairman, though only the President can remove them.",
+          "id": 31
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Article empowers Parliament to legislate on a State List subject in the national interest?",
+          "options": [
+            "Article 252",
+            "Article 256",
+            "Article 312",
+            "Article 249"
+          ],
+          "answer": 3,
+          "explanation": "Under Article 249, Rajya Sabha can pass a 2/3rd majority resolution empowering Parliament to legislate on State List items.",
+          "id": 32
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which body replaced the Planning Commission in India in 2015?",
+          "options": [
+            "NABARD",
+            "Finance Commission",
+            "SEBI",
+            "NITI Aayog"
+          ],
+          "answer": 3,
+          "explanation": "NITI Aayog was formed on 1 January 2015.",
+          "id": 33
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Five-Year Plan in India was based on the 'Mahalanobis Model'?",
+          "options": [
+            "Third Five-Year Plan",
+            "Fourth Five-Year Plan",
+            "First Five-Year Plan",
+            "Second Five-Year Plan"
+          ],
+          "answer": 3,
+          "explanation": "The Second Five-Year Plan (1956-61) focused on rapid industrialization using the P.C. Mahalanobis model.",
+          "id": 34
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "In India, the 'Monetary Policy Committee' (MPC) is chaired by:",
+          "options": [
+            "Finance Secretary",
+            "Union Finance Minister",
+            "Governor of RBI",
+            "Chief Economic Advisor"
+          ],
+          "answer": 2,
+          "explanation": "The RBI Governor is the ex-officio Chairperson of the 6-member Monetary Policy Committee.",
+          "id": 35
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Article deals with 'Abolition of Untouchability'?",
+          "options": [
+            "Article 14",
+            "Article 19",
+            "Article 17",
+            "Article 21"
+          ],
+          "answer": 2,
+          "explanation": "Article 17 abolishes untouchability.",
+          "id": 36
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Article empowers the President to declare a National Emergency?",
+          "options": [
+            "Article 352",
+            "Article 370",
+            "Article 360",
+            "Article 356"
+          ],
+          "answer": 0,
+          "explanation": "Article 352 deals with National Emergency.",
+          "id": 37
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "The phrase 'Procedure Established by Law' in Article 21 is borrowed from the Constitution of:",
+          "options": [
+            "Japan",
+            "Canada",
+            "USA",
+            "United Kingdom"
+          ],
+          "answer": 0,
+          "explanation": "Procedure Established by Law was adopted from the Japanese Constitution.",
+          "id": 38
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Who was the Chairman of the 'States Reorganisation Commission' (1953)?",
+          "options": [
+            "K.M. Panikkar",
+            "H.N. Kunzru",
+            "Fazl Ali",
+            "Sardar Patel"
+          ],
+          "answer": 2,
+          "explanation": "Justice Fazl Ali chaired the States Reorganisation Commission (with Panikkar and Kunzru).",
+          "id": 39
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Finance Commission recommended raising states' share in central taxes from 32% to 42%?",
+          "options": [
+            "14th Finance Commission",
+            "13th Finance Commission",
+            "12th Finance Commission",
+            "15th Finance Commission"
+          ],
+          "answer": 0,
+          "explanation": "The 14th Finance Commission chaired by Y.V. Reddy increased vertical devolution to 42%.",
+          "id": 40
+        },
+        {
+          "subject": "General Science",
+          "question": "Which vitamin deficiency causes 'Pernicious Anaemia'?",
+          "options": [
+            "Vitamin E",
+            "Vitamin B6",
+            "Vitamin B12",
+            "Vitamin B1"
+          ],
+          "answer": 2,
+          "explanation": "Vitamin B12 (Cyanocobalamin) deficiency leads to pernicious/megaloblastic anaemia.",
+          "id": 41
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the SI unit of Magnetic Flux?",
+          "options": [
+            "Tesla",
+            "Gauss",
+            "Henry",
+            "Weber"
+          ],
+          "answer": 3,
+          "explanation": "Weber (Wb) is the SI unit of magnetic flux; Tesla is the unit of magnetic flux density.",
+          "id": 42
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the unit of Electrical Resistance?",
+          "options": [
+            "Ampere",
+            "Volt",
+            "Farad",
+            "Ohm"
+          ],
+          "answer": 3,
+          "explanation": "Electrical resistance is measured in Ohms.",
+          "id": 43
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the functional unit of the human kidney?",
+          "options": [
+            "Nephron",
+            "Neuron",
+            "Glomerulus",
+            "Alveolus"
+          ],
+          "answer": 0,
+          "explanation": "Each human kidney contains about 1 million nephrons that filter blood to form urine.",
+          "id": 44
+        },
+        {
+          "subject": "General Science",
+          "question": "The 'Blue Baby Syndrome' (Methemoglobinemia) in infants is caused by excess of which ion in drinking water?",
+          "options": [
+            "Lead",
+            "Fluoride",
+            "Arsenic",
+            "Nitrate"
+          ],
+          "answer": 3,
+          "explanation": "High nitrate concentration in drinking water causes Blue Baby Syndrome.",
+          "id": 45
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the chemical formula of Baking Soda?",
+          "options": [
+            "CaOCl2",
+            "Na2CO3",
+            "NaOH",
+            "NaHCO3"
+          ],
+          "answer": 3,
+          "explanation": "Sodium Bicarbonate (NaHCO3).",
+          "id": 46
+        },
+        {
+          "subject": "General Science",
+          "question": "Which blood vessel carries oxygenated blood from lungs to heart?",
+          "options": [
+            "Pulmonary Artery",
+            "Aorta",
+            "Vena Cava",
+            "Pulmonary Vein"
+          ],
+          "answer": 3,
+          "explanation": "Pulmonary veins carry oxygenated blood to the left atrium.",
+          "id": 47
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the SI unit of Electric Current?",
+          "options": [
+            "Watt",
+            "Ampere",
+            "Volt",
+            "Ohm"
+          ],
+          "answer": 1,
+          "explanation": "Ampere (A) is the SI unit of electric current.",
+          "id": 48
+        },
+        {
+          "subject": "General Science",
+          "question": "Which vitamin is essential for blood clotting?",
+          "options": [
+            "Vitamin A",
+            "Vitamin C",
+            "Vitamin K",
+            "Vitamin D"
+          ],
+          "answer": 2,
+          "explanation": "Vitamin K helps produce prothrombin for clotting.",
+          "id": 49
+        },
+        {
+          "subject": "General Science",
+          "question": "Which hormone regulates the blood sugar level in the human body?",
+          "options": [
+            "Estrogen",
+            "Adrenaline",
+            "Insulin",
+            "Thyroxine"
+          ],
+          "answer": 2,
+          "explanation": "Insulin secreted by pancreatic beta cells lowers blood glucose levels.",
+          "id": 50
+        }
+      ]
+    },
+    "ssc": {
+      "label": "SSC (CGL / CHSL / MTS) Level",
+      "questions": [
+        {
+          "subject": "Mathematics",
+          "question": "Pipe A can fill a tank in 12 hours and Pipe B can empty it in 20 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+          "options": [
+            "32 hrs",
+            "33 hrs",
+            "28 hrs",
+            "30 hrs"
+          ],
+          "answer": 3,
+          "explanation": "Net rate = 1/12 - 1/20 = (20-12)/(240) = 1/30 per hour -> 30 hours.",
+          "id": 1
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Two successive discounts of 20% and 25% are equivalent to a single discount of:",
+          "options": [
+            "37%",
+            "52%",
+            "40%",
+            "36%"
+          ],
+          "answer": 2,
+          "explanation": "Equivalent discount = 20 + 25 - (20×25)/100 = 40%.",
+          "id": 2
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Find the difference between Compound Interest and Simple Interest on Rs 300 at 20% per annum for 2 years.",
+          "options": [
+            "8 Rs",
+            "12 Rs",
+            "13 Rs",
+            "27 Rs"
+          ],
+          "answer": 1,
+          "explanation": "2-year CI - SI = P × (R/100)² = 300 × (20/100)² = Rs 12.",
+          "id": 3
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A 150 m long train running at 36 km/hr crosses a 300 m long bridge. How much time will it take?",
+          "options": [
+            "53 sec",
+            "45 sec",
+            "48 sec",
+            "37 sec"
+          ],
+          "answer": 1,
+          "explanation": "Speed = 36×5/18 = 10 m/s. Total distance = 150+300 = 450 m. Time = 45 sec.",
+          "id": 4
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The present ages of A and B are in the ratio 3:5. After 5 years, the sum of their ages will be 34 years. What is A's present age?",
+          "options": [
+            "5 yrs",
+            "9 yrs",
+            "21 yrs",
+            "17 yrs"
+          ],
+          "answer": 1,
+          "explanation": "(3x + 5) + (5x + 5) = 34 => 8x = 24 => x = 3. A's age = 9 yrs.",
+          "id": 5
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If x + (1/x) = 9, find the value of x² + (1/x²).",
+          "options": [
+            "73",
+            "75",
+            "79",
+            "87"
+          ],
+          "answer": 2,
+          "explanation": "x² + 1/x² = k² - 2 = 9² - 2 = 79.",
+          "id": 6
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A shopkeeper marks an article at Rs 1152 (cost price Rs 800) and gives a discount of 25%. Find his profit percentage.",
+          "options": [
+            "11%",
+            "2%",
+            "9%",
+            "8%"
+          ],
+          "answer": 3,
+          "explanation": "SP = 1152 × (100-25)/100 = Rs 864. Profit% = ((864-800)/800)×100 = 8%.",
+          "id": 7
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A car travels from A to B at 40 km/hr and returns from B to A at 60 km/hr. Find the average speed for the whole journey.",
+          "options": [
+            "48 km/hr",
+            "46 km/hr",
+            "60 km/hr",
+            "44 km/hr"
+          ],
+          "answer": 0,
+          "explanation": "Average Speed = (2 × 40 × 60) / (40 + 60) = 48 km/hr.",
+          "id": 8
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The HCF and LCM of two numbers are 9 and 135 respectively. If one number is 27, find the other number.",
+          "options": [
+            "43",
+            "45",
+            "49",
+            "41"
+          ],
+          "answer": 1,
+          "explanation": "Other number = (HCF × LCM) / First number = (9 × 135) / 27 = 45.",
+          "id": 9
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If the price of sugar increases by 20%, by what percentage must a family reduce its consumption so that expenditure remains unchanged?",
+          "options": [
+            "16.67%",
+            "31.67%",
+            "26.67%",
+            "20.67%"
+          ],
+          "answer": 0,
+          "explanation": "Reduction % = [20 / (100 + 20)] × 100 = 16.67%.",
+          "id": 10
+        },
+        {
+          "subject": "History",
+          "question": "Which Viceroy repealed the Vernacular Press Act in 1882?",
+          "options": [
+            "Lord Dufferin",
+            "Lord Lytton",
+            "Lord Mayo",
+            "Lord Ripon"
+          ],
+          "answer": 3,
+          "explanation": "Lord Ripon repealed the Vernacular Press Act in 1882 and introduced local self-government.",
+          "id": 11
+        },
+        {
+          "subject": "History",
+          "question": "The Permanent Settlement of Bengal (1793) was introduced by:",
+          "options": [
+            "Lord Wellesley",
+            "Lord Dalhousie",
+            "Lord Cornwallis",
+            "Robert Clive"
+          ],
+          "answer": 2,
+          "explanation": "Lord Cornwallis introduced Permanent Settlement in 1793.",
+          "id": 12
+        },
+        {
+          "subject": "History",
+          "question": "Who presided over the First Buddhist Council held at Rajagriha?",
+          "options": [
+            "Vasumitra",
+            "Moggaliputta Tissa",
+            "Mahakassapa",
+            "Sabakami"
+          ],
+          "answer": 2,
+          "explanation": "Mahakassapa presided over the First Buddhist Council shortly after Buddha's Parinirvana.",
+          "id": 13
+        },
+        {
+          "subject": "History",
+          "question": "Who was the author of 'Aine-Akbari' and 'Akbarnama'?",
+          "options": [
+            "Faizi",
+            "Badauni",
+            "Abul Fazl",
+            "Birbal"
+          ],
+          "answer": 2,
+          "explanation": "Abul Fazl, one of Akbar's Navratnas, wrote Akbarnama (third volume is Ain-i-Akbari).",
+          "id": 14
+        },
+        {
+          "subject": "History",
+          "question": "The 'Third Battle of Panipat' (1761) was fought between the Marathas and:",
+          "options": [
+            "Babur",
+            "Nadir Shah",
+            "Ahmad Shah Abdali",
+            "Akbar"
+          ],
+          "answer": 2,
+          "explanation": "Ahmad Shah Abdali defeated the Marathas in 1761.",
+          "id": 15
+        },
+        {
+          "subject": "History",
+          "question": "Which Mughal ruler built the Moti Masjid inside the Red Fort, Delhi?",
+          "options": [
+            "Akbar",
+            "Aurangzeb",
+            "Jahangir",
+            "Shah Jahan"
+          ],
+          "answer": 1,
+          "explanation": "Aurangzeb built the Moti Masjid in Delhi Red Fort (Shah Jahan built the one in Agra Fort).",
+          "id": 16
+        },
+        {
+          "subject": "History",
+          "question": "Who was the founder of the 'Vijayanagara Empire' in 1336?",
+          "options": [
+            "Narasimha Saluva",
+            "Krishnadevaraya",
+            "Harihara and Bukka",
+            "Deva Raya II"
+          ],
+          "answer": 2,
+          "explanation": "Harihara I and Bukka Raya I founded the Vijayanagara Empire in 1336.",
+          "id": 17
+        },
+        {
+          "subject": "History",
+          "question": "Who founded the 'Poona Sarvajanik Sabha' in 1870?",
+          "options": [
+            "Dadabhai Naoroji",
+            "Gopal Krishna Gokhale",
+            "Bal Gangadhar Tilak",
+            "Mahadev Govind Ranade"
+          ],
+          "answer": 3,
+          "explanation": "M.G. Ranade and G.V. Joshi founded the Poona Sarvajanik Sabha in 1870.",
+          "id": 18
+        },
+        {
+          "subject": "History",
+          "question": "In which year did the Battle of Plassey take place?",
+          "options": [
+            "1773",
+            "1857",
+            "1757",
+            "1764"
+          ],
+          "answer": 2,
+          "explanation": "The Battle of Plassey was fought on 23 June 1757.",
+          "id": 19
+        },
+        {
+          "subject": "History",
+          "question": "Who wrote the famous book 'Anandamath'?",
+          "options": [
+            "Dinabandhu Mitra",
+            "Rabindranath Tagore",
+            "Sarat Chandra Chattopadhyay",
+            "Bankim Chandra Chattopadhyay"
+          ],
+          "answer": 3,
+          "explanation": "Bankim Chandra Chattopadhyay wrote Anandamath (1882).",
+          "id": 20
+        },
+        {
+          "subject": "Geography",
+          "question": "Which is the highest peak in India (under Indian administration)?",
+          "options": [
+            "Kanchenjunga",
+            "Nanda Devi",
+            "Kamet",
+            "Anamudi"
+          ],
+          "answer": 0,
+          "explanation": "Kanchenjunga (8,586 m) in Sikkim.",
+          "id": 21
+        },
+        {
+          "subject": "Geography",
+          "question": "Chilika Lake, India's largest brackish water lagoon, is in:",
+          "options": [
+            "Odisha",
+            "Andhra Pradesh",
+            "West Bengal",
+            "Kerala"
+          ],
+          "answer": 0,
+          "explanation": "Chilika Lake is in Odisha.",
+          "id": 22
+        },
+        {
+          "subject": "Geography",
+          "question": "Which soil is most suitable for cotton cultivation in India?",
+          "options": [
+            "Alluvial Soil",
+            "Laterite Soil",
+            "Red Soil",
+            "Black Soil (Regur)"
+          ],
+          "answer": 3,
+          "explanation": "Black Regur soil retains moisture well for cotton.",
+          "id": 23
+        },
+        {
+          "subject": "Geography",
+          "question": "Which is the largest saline water lake in India?",
+          "options": [
+            "Pulicat Lake",
+            "Sambhar Lake",
+            "Chilika Lake",
+            "Wular Lake"
+          ],
+          "answer": 1,
+          "explanation": "Sambhar Lake in Rajasthan is India's largest inland salt lake.",
+          "id": 24
+        },
+        {
+          "subject": "Geography",
+          "question": "Which river is known as 'Dakshin Ganga'?",
+          "options": [
+            "Krishna",
+            "Mahanadi",
+            "Godavari",
+            "Kaveri"
+          ],
+          "answer": 2,
+          "explanation": "Godavari is the largest peninsular river.",
+          "id": 25
+        },
+        {
+          "subject": "Geography",
+          "question": "Which planet rotates from East to West (clockwise) unlike most planets?",
+          "options": [
+            "Venus and Uranus",
+            "Mercury and Saturn",
+            "Earth and Neptune",
+            "Mars and Jupiter"
+          ],
+          "answer": 0,
+          "explanation": "Venus and Uranus have retrograde (clockwise) rotation.",
+          "id": 26
+        },
+        {
+          "subject": "Geography",
+          "question": "Which river is known as the 'Sorrow of Bengal'?",
+          "options": [
+            "Teesta",
+            "Hooghly",
+            "Damodar",
+            "Kosi"
+          ],
+          "answer": 2,
+          "explanation": "Damodar River was historically called Sorrow of Bengal.",
+          "id": 27
+        },
+        {
+          "subject": "Geography",
+          "question": "Which wind system brings the majority of rainfall to India?",
+          "options": [
+            "Trade Winds",
+            "South-West Monsoon",
+            "Western Disturbances",
+            "North-East Monsoon"
+          ],
+          "answer": 1,
+          "explanation": "South-West Monsoon brings ~75% of India's annual rainfall.",
+          "id": 28
+        },
+        {
+          "subject": "Geography",
+          "question": "Which line demarcates the boundary between India and China (Eastern Sector)?",
+          "options": [
+            "McMahon Line",
+            "Line of Control",
+            "Durand Line",
+            "Radcliffe Line"
+          ],
+          "answer": 0,
+          "explanation": "The McMahon Line (1914) demarcates Arunachal Pradesh/India and Tibet/China.",
+          "id": 29
+        },
+        {
+          "subject": "Geography",
+          "question": "Which is the largest river island in the world, located in Assam?",
+          "options": [
+            "Sagar",
+            "Diu",
+            "Umananda",
+            "Majuli"
+          ],
+          "answer": 3,
+          "explanation": "Majuli on the Brahmaputra is the world's largest river island.",
+          "id": 30
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Article deals with 'Abolition of Untouchability'?",
+          "options": [
+            "Article 21",
+            "Article 14",
+            "Article 19",
+            "Article 17"
+          ],
+          "answer": 3,
+          "explanation": "Article 17 abolishes untouchability.",
+          "id": 31
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "What does Gross National Product (GNP) add to Gross Domestic Product (GDP)?",
+          "options": [
+            "Indirect Taxes",
+            "Depreciation",
+            "Net Factor Income from Abroad",
+            "Government Subsidies"
+          ],
+          "answer": 2,
+          "explanation": "GNP = GDP + Net Factor Income from Abroad (NFIA).",
+          "id": 32
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Article of the Constitution provides for a 'Finance Commission' every five years?",
+          "options": [
+            "Article 280",
+            "Article 300A",
+            "Article 265",
+            "Article 315"
+          ],
+          "answer": 0,
+          "explanation": "Article 280 provides for the constitution of a Finance Commission by the President.",
+          "id": 33
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Hornbill Festival is celebrated annually in which Indian state?",
+          "options": [
+            "Mizoram",
+            "Manipur",
+            "Nagaland",
+            "Arunachal Pradesh"
+          ],
+          "answer": 2,
+          "explanation": "The Hornbill Festival is known as the 'Festival of Festivals' in Nagaland.",
+          "id": 34
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which classical dance form belongs to Kerala and is known for elaborate facial makeup?",
+          "options": [
+            "Bharatanatyam",
+            "Odissi",
+            "Kuchipudi",
+            "Kathakali"
+          ],
+          "answer": 3,
+          "explanation": "Kathakali is a major classical dance-drama form from Kerala.",
+          "id": 35
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Who was the first Chief Election Commissioner of India?",
+          "options": [
+            "K.V.K. Sundaram",
+            "Sukumar Sen",
+            "T.N. Seshan",
+            "S.P. Sen Verma"
+          ],
+          "answer": 1,
+          "explanation": "Sukumar Sen served as the first Chief Election Commissioner of India (1950-1958).",
+          "id": 36
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "In economics, the 'Phillips Curve' shows the inverse relationship between:",
+          "options": [
+            "Supply and Price",
+            "Tax Rate and Revenue",
+            "Income and Inequality",
+            "Inflation and Unemployment"
+          ],
+          "answer": 3,
+          "explanation": "The Phillips Curve illustrates an inverse trade-off between unemployment and inflation.",
+          "id": 37
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "'Trade Unions' is enumerated in which list of the Seventh Schedule of the Indian Constitution?",
+          "options": [
+            "State List",
+            "Concurrent List",
+            "Union List",
+            "Residuary List"
+          ],
+          "answer": 1,
+          "explanation": "Both Parliament and State Legislatures can legislate on Trade Unions under the Concurrent List.",
+          "id": 38
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Article empowers the President to declare a National Emergency?",
+          "options": [
+            "Article 356",
+            "Article 360",
+            "Article 352",
+            "Article 370"
+          ],
+          "answer": 2,
+          "explanation": "Article 352 deals with National Emergency.",
+          "id": 39
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "In which year did India officially adopt the decimal coinage system (1 Rupee = 100 Paise)?",
+          "options": [
+            "1950",
+            "1957",
+            "1962",
+            "1955"
+          ],
+          "answer": 1,
+          "explanation": "India shifted to decimal currency on 1 April 1957.",
+          "id": 40
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the chemical formula of Baking Soda?",
+          "options": [
+            "Na2CO3",
+            "NaHCO3",
+            "NaOH",
+            "CaOCl2"
+          ],
+          "answer": 1,
+          "explanation": "Sodium Bicarbonate (NaHCO3).",
+          "id": 41
+        },
+        {
+          "subject": "General Science",
+          "question": "Which gas is known as 'Laughing Gas'?",
+          "options": [
+            "Methane (CH4)",
+            "Nitrogen Dioxide (NO2)",
+            "Nitric Oxide (NO)",
+            "Nitrous Oxide (N2O)"
+          ],
+          "answer": 3,
+          "explanation": "Nitrous Oxide (N2O) is called laughing gas and is used as a mild anaesthetic.",
+          "id": 42
+        },
+        {
+          "subject": "General Science",
+          "question": "Which instrument is used to measure the purity/specific gravity of milk?",
+          "options": [
+            "Anemometer",
+            "Hydrometer",
+            "Lactometer",
+            "Pyrometer"
+          ],
+          "answer": 2,
+          "explanation": "A lactometer measures the specific gravity of milk.",
+          "id": 43
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the SI unit of Electric Current?",
+          "options": [
+            "Ohm",
+            "Volt",
+            "Watt",
+            "Ampere"
+          ],
+          "answer": 3,
+          "explanation": "Ampere (A) is the SI unit of electric current.",
+          "id": 44
+        },
+        {
+          "subject": "General Science",
+          "question": "Which blood vessel carries oxygenated blood from lungs to heart?",
+          "options": [
+            "Pulmonary Vein",
+            "Pulmonary Artery",
+            "Vena Cava",
+            "Aorta"
+          ],
+          "answer": 0,
+          "explanation": "Pulmonary veins carry oxygenated blood to the left atrium.",
+          "id": 45
+        },
+        {
+          "subject": "General Science",
+          "question": "Which vitamin is essential for blood clotting?",
+          "options": [
+            "Vitamin C",
+            "Vitamin A",
+            "Vitamin K",
+            "Vitamin D"
+          ],
+          "answer": 2,
+          "explanation": "Vitamin K helps produce prothrombin for clotting.",
+          "id": 46
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the chemical formula of Washing Soda?",
+          "options": [
+            "Na2CO3 · 10H2O",
+            "CaSO4 · 1/2H2O",
+            "NaOH",
+            "NaHCO3"
+          ],
+          "answer": 0,
+          "explanation": "Washing soda is sodium carbonate decahydrate (Na2CO3·10H2O).",
+          "id": 47
+        },
+        {
+          "subject": "General Science",
+          "question": "Bile juice is secreted by the _____ and stored in the _____.",
+          "options": [
+            "Pancreas, Liver",
+            "Stomach, Pancreas",
+            "Liver, Gallbladder",
+            "Gallbladder, Liver"
+          ],
+          "answer": 2,
+          "explanation": "The liver secretes bile, which is stored and concentrated in the gallbladder.",
+          "id": 48
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the unit of Electrical Resistance?",
+          "options": [
+            "Farad",
+            "Volt",
+            "Ampere",
+            "Ohm"
+          ],
+          "answer": 3,
+          "explanation": "Electrical resistance is measured in Ohms.",
+          "id": 49
+        },
+        {
+          "subject": "General Science",
+          "question": "Which polymer is used in making non-stick cookware coatings?",
+          "options": [
+            "Bakelite",
+            "PVC",
+            "Teflon (PTFE)",
+            "Nylon-6,6"
+          ],
+          "answer": 2,
+          "explanation": "Polytetrafluoroethylene (Teflon) is used for non-stick cookware.",
+          "id": 50
+        }
+      ]
+    },
+    "rail": {
+      "label": "Railway (RRB NTPC / Group D) Level",
+      "questions": [
+        {
+          "subject": "Mathematics",
+          "question": "A car travels from A to B at 30 km/hr and returns from B to A at 60 km/hr. Find the average speed for the whole journey.",
+          "options": [
+            "52 km/hr",
+            "32 km/hr",
+            "40 km/hr",
+            "35 km/hr"
+          ],
+          "answer": 2,
+          "explanation": "Average Speed = (2 × 30 × 60) / (30 + 60) = 40 km/hr.",
+          "id": 1
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A boat's speed in still water is 12 km/hr and the stream's speed is 4 km/hr. How far will it travel upstream in 4 hours?",
+          "options": [
+            "42 km",
+            "29 km",
+            "32 km",
+            "36 km"
+          ],
+          "answer": 2,
+          "explanation": "Upstream speed = 12 - 4 = 8 km/hr. Distance = 8 × 4 = 32 km.",
+          "id": 2
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The present ages of A and B are in the ratio 4:5. After 4 years, the sum of their ages will be 35 years. What is A's present age?",
+          "options": [
+            "27 yrs",
+            "9 yrs",
+            "10 yrs",
+            "12 yrs"
+          ],
+          "answer": 3,
+          "explanation": "(4x + 4) + (5x + 4) = 35 => 9x = 27 => x = 3. A's age = 12 yrs.",
+          "id": 3
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A shopkeeper marks an article at Rs 1120 (cost price Rs 800) and gives a discount of 25%. Find his profit percentage.",
+          "options": [
+            "20%",
+            "10%",
+            "15%",
+            "5%"
+          ],
+          "answer": 3,
+          "explanation": "SP = 1120 × (100-25)/100 = Rs 840. Profit% = ((840-800)/800)×100 = 5%.",
+          "id": 4
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The HCF and LCM of two numbers are 9 and 315 respectively. If one number is 45, find the other number.",
+          "options": [
+            "63",
+            "62",
+            "65",
+            "73"
+          ],
+          "answer": 0,
+          "explanation": "Other number = (HCF × LCM) / First number = (9 × 315) / 45 = 63.",
+          "id": 5
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If the price of sugar increases by 25%, by what percentage must a family reduce its consumption so that expenditure remains unchanged?",
+          "options": [
+            "25%",
+            "23%",
+            "35%",
+            "20%"
+          ],
+          "answer": 3,
+          "explanation": "Reduction % = [25 / (100 + 25)] × 100 = 20%.",
+          "id": 6
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If x + (1/x) = 9, find the value of x² + (1/x²).",
+          "options": [
+            "79",
+            "78",
+            "74",
+            "77"
+          ],
+          "answer": 0,
+          "explanation": "x² + 1/x² = k² - 2 = 9² - 2 = 79.",
+          "id": 7
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A 120 m long train running at 54 km/hr crosses a 120 m long bridge. How much time will it take?",
+          "options": [
+            "8 sec",
+            "14 sec",
+            "28 sec",
+            "16 sec"
+          ],
+          "answer": 3,
+          "explanation": "Speed = 54×5/18 = 15 m/s. Total distance = 120+120 = 240 m. Time = 16 sec.",
+          "id": 8
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Find the difference between Compound Interest and Simple Interest on Rs 3200 at 5% per annum for 2 years.",
+          "options": [
+            "5 Rs",
+            "8 Rs",
+            "7 Rs",
+            "23 Rs"
+          ],
+          "answer": 1,
+          "explanation": "2-year CI - SI = P × (R/100)² = 3200 × (5/100)² = Rs 8.",
+          "id": 9
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Pipe A can fill a tank in 15 hours and Pipe B can empty it in 30 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+          "options": [
+            "30 hrs",
+            "35 hrs",
+            "40 hrs",
+            "38 hrs"
+          ],
+          "answer": 0,
+          "explanation": "Net rate = 1/15 - 1/30 = (30-15)/(450) = 1/30 per hour -> 30 hours.",
+          "id": 10
+        },
+        {
+          "subject": "History",
+          "question": "Which Mughal Emperor abolished the 'Jizya' tax in 1564?",
+          "options": [
+            "Babur",
+            "Jahangir",
+            "Shah Jahan",
+            "Akbar"
+          ],
+          "answer": 3,
+          "explanation": "Akbar abolished the Jizya tax on non-Muslims in 1564.",
+          "id": 11
+        },
+        {
+          "subject": "History",
+          "question": "The Permanent Settlement of Bengal (1793) was introduced by:",
+          "options": [
+            "Robert Clive",
+            "Lord Cornwallis",
+            "Lord Wellesley",
+            "Lord Dalhousie"
+          ],
+          "answer": 1,
+          "explanation": "Lord Cornwallis introduced Permanent Settlement in 1793.",
+          "id": 12
+        },
+        {
+          "subject": "History",
+          "question": "Who founded the 'Indian Home Rule League' in Pune in April 1916?",
+          "options": [
+            "Bal Gangadhar Tilak",
+            "Annie Besant",
+            "Bipin Chandra Pal",
+            "Lala Lajpat Rai"
+          ],
+          "answer": 0,
+          "explanation": "Tilak founded his Home Rule League in April 1916 (Annie Besant founded hers in September 1916).",
+          "id": 13
+        },
+        {
+          "subject": "History",
+          "question": "Which battle established Babur's Mughal Empire in India in 1526?",
+          "options": [
+            "Battle of Ghaghra",
+            "Battle of Chanderi",
+            "Battle of Khanwa",
+            "First Battle of Panipat"
+          ],
+          "answer": 3,
+          "explanation": "Babur defeated Ibrahim Lodi in the First Battle of Panipat on 21 April 1526.",
+          "id": 14
+        },
+        {
+          "subject": "History",
+          "question": "The 'Third Battle of Panipat' (1761) was fought between the Marathas and:",
+          "options": [
+            "Akbar",
+            "Babur",
+            "Ahmad Shah Abdali",
+            "Nadir Shah"
+          ],
+          "answer": 2,
+          "explanation": "Ahmad Shah Abdali defeated the Marathas in 1761.",
+          "id": 15
+        },
+        {
+          "subject": "History",
+          "question": "In which year did the Battle of Plassey take place?",
+          "options": [
+            "1857",
+            "1773",
+            "1757",
+            "1764"
+          ],
+          "answer": 2,
+          "explanation": "The Battle of Plassey was fought on 23 June 1757.",
+          "id": 16
+        },
+        {
+          "subject": "History",
+          "question": "Which Gupta ruler is known as the 'Napoleon of India'?",
+          "options": [
+            "Samudragupta",
+            "Skandagupta",
+            "Chandragupta II",
+            "Chandragupta I"
+          ],
+          "answer": 0,
+          "explanation": "V.A. Smith called Samudragupta the 'Napoleon of India'.",
+          "id": 17
+        },
+        {
+          "subject": "History",
+          "question": "Where did Gautama Buddha deliver his first sermon?",
+          "options": [
+            "Lumbini",
+            "Bodh Gaya",
+            "Sarnath",
+            "Kushinagar"
+          ],
+          "answer": 2,
+          "explanation": "Buddha delivered his first sermon at Sarnath.",
+          "id": 18
+        },
+        {
+          "subject": "History",
+          "question": "Who founded the 'Brahmo Samaj' in 1828?",
+          "options": [
+            "Raja Ram Mohan Roy",
+            "Ishwar Chandra Vidyasagar",
+            "Dayananda Saraswati",
+            "Swami Vivekananda"
+          ],
+          "answer": 0,
+          "explanation": "Raja Ram Mohan Roy founded the Brahmo Samaj in Calcutta in 1828.",
+          "id": 19
+        },
+        {
+          "subject": "History",
+          "question": "Who founded the 'Forward Bloc' in 1939?",
+          "options": [
+            "Bhagat Singh",
+            "Subhas Chandra Bose",
+            "Jawaharlal Nehru",
+            "Chittaranjan Das"
+          ],
+          "answer": 1,
+          "explanation": "Subhas Chandra Bose founded the All India Forward Bloc in 1939.",
+          "id": 20
+        },
+        {
+          "subject": "Geography",
+          "question": "Which is the highest peak in India (under Indian administration)?",
+          "options": [
+            "Kamet",
+            "Kanchenjunga",
+            "Nanda Devi",
+            "Anamudi"
+          ],
+          "answer": 1,
+          "explanation": "Kanchenjunga (8,586 m) in Sikkim.",
+          "id": 21
+        },
+        {
+          "subject": "Geography",
+          "question": "Where is the 'National Geophysical Research Institute' (NGRI) located?",
+          "options": [
+            "Hyderabad",
+            "Pune",
+            "Dehradun",
+            "Kolkata"
+          ],
+          "answer": 0,
+          "explanation": "CSIR-NGRI is located in Hyderabad.",
+          "id": 22
+        },
+        {
+          "subject": "Geography",
+          "question": "Chilika Lake, India's largest brackish water lagoon, is in:",
+          "options": [
+            "Odisha",
+            "Kerala",
+            "Andhra Pradesh",
+            "West Bengal"
+          ],
+          "answer": 0,
+          "explanation": "Chilika Lake is in Odisha.",
+          "id": 23
+        },
+        {
+          "subject": "Geography",
+          "question": "Which river is known as 'Dakshin Ganga'?",
+          "options": [
+            "Godavari",
+            "Mahanadi",
+            "Kaveri",
+            "Krishna"
+          ],
+          "answer": 0,
+          "explanation": "Godavari is the largest peninsular river.",
+          "id": 24
+        },
+        {
+          "subject": "Geography",
+          "question": "Which soil is most suitable for cotton cultivation in India?",
+          "options": [
+            "Red Soil",
+            "Laterite Soil",
+            "Alluvial Soil",
+            "Black Soil (Regur)"
+          ],
+          "answer": 3,
+          "explanation": "Black Regur soil retains moisture well for cotton.",
+          "id": 25
+        },
+        {
+          "subject": "Geography",
+          "question": "Which mineral is mined at Jaduguda in Jharkhand?",
+          "options": [
+            "Iron Ore",
+            "Coal",
+            "Copper",
+            "Uranium"
+          ],
+          "answer": 3,
+          "explanation": "Jaduguda mine in East Singhbhum, Jharkhand is India's first uranium mine.",
+          "id": 26
+        },
+        {
+          "subject": "Geography",
+          "question": "Which river flows through the Rift Valley between the Vindhya and Satpura ranges?",
+          "options": [
+            "Kaveri",
+            "Godavari",
+            "Krishna",
+            "Narmada"
+          ],
+          "answer": 3,
+          "explanation": "The Narmada flows westward in a rift valley between Vindhyas and Satpuras.",
+          "id": 27
+        },
+        {
+          "subject": "Geography",
+          "question": "Which tunnel is the world's longest highway tunnel above 10,000 feet (Himachal Pradesh)?",
+          "options": [
+            "Sela Tunnel",
+            "Atal Tunnel (Rohtang)",
+            "Chenani-Nashri Tunnel",
+            "Jawahar Tunnel"
+          ],
+          "answer": 1,
+          "explanation": "Atal Tunnel (9.02 km) connects Manali to Lahaul-Spiti under Rohtang Pass.",
+          "id": 28
+        },
+        {
+          "subject": "Geography",
+          "question": "Which wind system brings the majority of rainfall to India?",
+          "options": [
+            "North-East Monsoon",
+            "Western Disturbances",
+            "Trade Winds",
+            "South-West Monsoon"
+          ],
+          "answer": 3,
+          "explanation": "South-West Monsoon brings ~75% of India's annual rainfall.",
+          "id": 29
+        },
+        {
+          "subject": "Geography",
+          "question": "Which is the largest river island in the world, located in Assam?",
+          "options": [
+            "Diu",
+            "Majuli",
+            "Umananda",
+            "Sagar"
+          ],
+          "answer": 1,
+          "explanation": "Majuli on the Brahmaputra is the world's largest river island.",
+          "id": 30
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "In which year was the Railway Budget merged with the Union General Budget in India?",
+          "options": [
+            "2017",
+            "2014",
+            "2019",
+            "2015"
+          ],
+          "answer": 0,
+          "explanation": "The 92-year-old separate Railway Budget was merged with the Union Budget in 2017-18.",
+          "id": 31
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Where is the Chittaranjan Locomotive Works (CLW) situated?",
+          "options": [
+            "Tamil Nadu",
+            "Uttar Pradesh",
+            "West Bengal",
+            "Jharkhand"
+          ],
+          "answer": 2,
+          "explanation": "Chittaranjan Locomotive Works is in Paschim Bardhaman, West Bengal.",
+          "id": 32
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Where is the headquarters of Eastern Railway Zone located?",
+          "options": [
+            "Howrah",
+            "Kolkata (Fairlie Place)",
+            "Asansol",
+            "Malda"
+          ],
+          "answer": 1,
+          "explanation": "Eastern Railway is headquartered in Kolkata.",
+          "id": 33
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Who is known as the 'Metro Man of India'?",
+          "options": [
+            "Ratan Tata",
+            "E. Sreedharan",
+            "M. Visvesvaraya",
+            "Sam Pitroda"
+          ],
+          "answer": 1,
+          "explanation": "E. Sreedharan led the Konkan Railway and Delhi Metro projects.",
+          "id": 34
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Article empowers the President to declare a National Emergency?",
+          "options": [
+            "Article 370",
+            "Article 360",
+            "Article 352",
+            "Article 356"
+          ],
+          "answer": 2,
+          "explanation": "Article 352 deals with National Emergency.",
+          "id": 35
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which is the longest railway platform in the world (located in Karnataka)?",
+          "options": [
+            "Kollam Junction",
+            "Kharagpur Junction",
+            "Hubballi Junction (Sri Siddharoodha Swamiji)",
+            "Gorakhpur Junction"
+          ],
+          "answer": 2,
+          "explanation": "Hubballi Junction's platform (1,507 m) holds the Guinness World Record.",
+          "id": 36
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which body replaced the Planning Commission in India in 2015?",
+          "options": [
+            "SEBI",
+            "NABARD",
+            "Finance Commission",
+            "NITI Aayog"
+          ],
+          "answer": 3,
+          "explanation": "NITI Aayog was formed on 1 January 2015.",
+          "id": 37
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which railway line connects Jammu & Kashmir across the Chenab Rail Bridge (world's highest)?",
+          "options": [
+            "Kalka-Shimla Railway",
+            "Konkan Railway",
+            "Darjeeling Himalayan Railway",
+            "USBRL (Udhampur-Srinagar-Baramulla)"
+          ],
+          "answer": 3,
+          "explanation": "The Chenab Bridge (359 m above river) is part of the USBRL project.",
+          "id": 38
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Article deals with 'Abolition of Untouchability'?",
+          "options": [
+            "Article 21",
+            "Article 17",
+            "Article 19",
+            "Article 14"
+          ],
+          "answer": 1,
+          "explanation": "Article 17 abolishes untouchability.",
+          "id": 39
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Where is the Integral Coach Factory (ICF) of Indian Railways located?",
+          "options": [
+            "Rae Bareli",
+            "Perambur (Chennai)",
+            "Varanasi",
+            "Kapurthala"
+          ],
+          "answer": 1,
+          "explanation": "ICF (which manufactures Vande Bharat coaches) is in Perambur, Chennai.",
+          "id": 40
+        },
+        {
+          "subject": "General Science",
+          "question": "The SI unit of electrical capacitance is:",
+          "options": [
+            "Henry",
+            "Farad",
+            "Volt",
+            "Ohm"
+          ],
+          "answer": 1,
+          "explanation": "Capacitance is measured in Farads (F), named after Michael Faraday.",
+          "id": 41
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the SI unit of Electric Current?",
+          "options": [
+            "Ohm",
+            "Volt",
+            "Ampere",
+            "Watt"
+          ],
+          "answer": 2,
+          "explanation": "Ampere (A) is the SI unit of electric current.",
+          "id": 42
+        },
+        {
+          "subject": "General Science",
+          "question": "Who discovered the Electron in 1897?",
+          "options": [
+            "Niels Bohr",
+            "J.J. Thomson",
+            "James Chadwick",
+            "Ernest Rutherford"
+          ],
+          "answer": 1,
+          "explanation": "J.J. Thomson discovered the electron via cathode-ray experiments.",
+          "id": 43
+        },
+        {
+          "subject": "General Science",
+          "question": "Floating and sinking of objects in fluids is governed by:",
+          "options": [
+            "Bernoulli's Theorem",
+            "Boyle's Law",
+            "Pascal's Law",
+            "Archimedes' Principle"
+          ],
+          "answer": 3,
+          "explanation": "Archimedes' Principle relates buoyant force to the weight of displaced fluid.",
+          "id": 44
+        },
+        {
+          "subject": "General Science",
+          "question": "Which vitamin is essential for blood clotting?",
+          "options": [
+            "Vitamin A",
+            "Vitamin D",
+            "Vitamin K",
+            "Vitamin C"
+          ],
+          "answer": 2,
+          "explanation": "Vitamin K helps produce prothrombin for clotting.",
+          "id": 45
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the chemical formula of Baking Soda?",
+          "options": [
+            "NaOH",
+            "CaOCl2",
+            "Na2CO3",
+            "NaHCO3"
+          ],
+          "answer": 3,
+          "explanation": "Sodium Bicarbonate (NaHCO3).",
+          "id": 46
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the chemical formula of rust formed on iron?",
+          "options": [
+            "Fe2O3 · xH2O",
+            "Fe3O4",
+            "FeO",
+            "FeSO4"
+          ],
+          "answer": 0,
+          "explanation": "Rust is hydrated iron(III) oxide (Fe2O3·xH2O).",
+          "id": 47
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the SI unit of Acceleration?",
+          "options": [
+            "N·s",
+            "m/s²",
+            "kg·m/s",
+            "m/s"
+          ],
+          "answer": 1,
+          "explanation": "Acceleration = Change in velocity / Time; SI unit is m/s².",
+          "id": 48
+        },
+        {
+          "subject": "General Science",
+          "question": "Which law states V = I × R at constant physical conditions?",
+          "options": [
+            "Ohm's Law",
+            "Coulomb's Law",
+            "Joule's Law",
+            "Faraday's Law"
+          ],
+          "answer": 0,
+          "explanation": "Ohm's Law states current is directly proportional to potential difference (V = IR).",
+          "id": 49
+        },
+        {
+          "subject": "General Science",
+          "question": "Brass is an alloy of:",
+          "options": [
+            "Lead and Tin",
+            "Copper and Zinc",
+            "Iron and Carbon",
+            "Copper and Tin"
+          ],
+          "answer": 1,
+          "explanation": "Brass is made of Copper and Zinc.",
+          "id": 50
+        }
+      ]
+    },
+    "police": {
+      "label": "Police / WBP / Defence Level",
+      "questions": [
+        {
+          "subject": "Mathematics",
+          "question": "A boat's speed in still water is 20 km/hr and the stream's speed is 5 km/hr. How far will it travel upstream in 2 hours?",
+          "options": [
+            "26 km",
+            "42 km",
+            "30 km",
+            "35 km"
+          ],
+          "answer": 2,
+          "explanation": "Upstream speed = 20 - 5 = 15 km/hr. Distance = 15 × 2 = 30 km.",
+          "id": 1
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The HCF and LCM of two numbers are 18 and 108 respectively. If one number is 36, find the other number.",
+          "options": [
+            "53",
+            "66",
+            "54",
+            "62"
+          ],
+          "answer": 2,
+          "explanation": "Other number = (HCF × LCM) / First number = (18 × 108) / 36 = 54.",
+          "id": 2
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The present ages of A and B are in the ratio 3:5. After 4 years, the sum of their ages will be 32 years. What is A's present age?",
+          "options": [
+            "1 yrs",
+            "12 yrs",
+            "9 yrs",
+            "8 yrs"
+          ],
+          "answer": 2,
+          "explanation": "(3x + 4) + (5x + 4) = 32 => 8x = 24 => x = 3. A's age = 9 yrs.",
+          "id": 3
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A car travels from A to B at 30 km/hr and returns from B to A at 60 km/hr. Find the average speed for the whole journey.",
+          "options": [
+            "40 km/hr",
+            "34 km/hr",
+            "39 km/hr",
+            "50 km/hr"
+          ],
+          "answer": 0,
+          "explanation": "Average Speed = (2 × 30 × 60) / (30 + 60) = 40 km/hr.",
+          "id": 4
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Find the difference between Compound Interest and Simple Interest on Rs 4800 at 5% per annum for 2 years.",
+          "options": [
+            "7 Rs",
+            "27 Rs",
+            "12 Rs",
+            "11 Rs"
+          ],
+          "answer": 2,
+          "explanation": "2-year CI - SI = P × (R/100)² = 4800 × (5/100)² = Rs 12.",
+          "id": 5
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A shopkeeper marks an article at Rs 560 (cost price Rs 400) and gives a discount of 10%. Find his profit percentage.",
+          "options": [
+            "20%",
+            "25%",
+            "26%",
+            "32%"
+          ],
+          "answer": 2,
+          "explanation": "SP = 560 × (100-10)/100 = Rs 504. Profit% = ((504-400)/400)×100 = 26%.",
+          "id": 6
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Pipe A can fill a tank in 15 hours and Pipe B can empty it in 30 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+          "options": [
+            "34 hrs",
+            "30 hrs",
+            "42 hrs",
+            "31 hrs"
+          ],
+          "answer": 1,
+          "explanation": "Net rate = 1/15 - 1/30 = (30-15)/(450) = 1/30 per hour -> 30 hours.",
+          "id": 7
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A 200 m long train running at 72 km/hr crosses a 360 m long bridge. How much time will it take?",
+          "options": [
+            "28 sec",
+            "30 sec",
+            "26 sec",
+            "22 sec"
+          ],
+          "answer": 0,
+          "explanation": "Speed = 72×5/18 = 20 m/s. Total distance = 200+360 = 560 m. Time = 28 sec.",
+          "id": 8
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If x + (1/x) = 6, find the value of x² + (1/x²).",
+          "options": [
+            "49",
+            "32",
+            "38",
+            "34"
+          ],
+          "answer": 3,
+          "explanation": "x² + 1/x² = k² - 2 = 6² - 2 = 34.",
+          "id": 9
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If the price of sugar increases by 25%, by what percentage must a family reduce its consumption so that expenditure remains unchanged?",
+          "options": [
+            "25%",
+            "16%",
+            "35%",
+            "20%"
+          ],
+          "answer": 3,
+          "explanation": "Reduction % = [25 / (100 + 25)] × 100 = 20%.",
+          "id": 10
+        },
+        {
+          "subject": "History",
+          "question": "The 'Sepoy Mutiny' (First War of Independence, 1857) began in Bengal from which cantonment?",
+          "options": [
+            "Barrackpore (Mangal Pandey)",
+            "Midnapore",
+            "Murshidabad",
+            "Dum Dum"
+          ],
+          "answer": 0,
+          "explanation": "Mangal Pandey fired the first shot at Barrackpore on 29 March 1857 before the Meerut outbreak.",
+          "id": 11
+        },
+        {
+          "subject": "History",
+          "question": "The 'Third Battle of Panipat' (1761) was fought between the Marathas and:",
+          "options": [
+            "Ahmad Shah Abdali",
+            "Nadir Shah",
+            "Babur",
+            "Akbar"
+          ],
+          "answer": 0,
+          "explanation": "Ahmad Shah Abdali defeated the Marathas in 1761.",
+          "id": 12
+        },
+        {
+          "subject": "History",
+          "question": "The Permanent Settlement of Bengal (1793) was introduced by:",
+          "options": [
+            "Lord Dalhousie",
+            "Lord Wellesley",
+            "Lord Cornwallis",
+            "Robert Clive"
+          ],
+          "answer": 2,
+          "explanation": "Lord Cornwallis introduced Permanent Settlement in 1793.",
+          "id": 13
+        },
+        {
+          "subject": "History",
+          "question": "Who founded the 'Indian National Army' (Azad Hind Fauj) first in Singapore in 1942?",
+          "options": [
+            "Shah Nawaz Khan",
+            "Rash Behari Bose",
+            "Subhas Chandra Bose",
+            "Mohan Singh (later led by Subhas Bose)"
+          ],
+          "answer": 3,
+          "explanation": "Captain Mohan Singh formed the first INA in 1942; Subhas Chandra Bose reorganized it in 1943.",
+          "id": 14
+        },
+        {
+          "subject": "History",
+          "question": "Who founded the 'Bengal Chemical and Pharmaceutical Works' in 1901?",
+          "options": [
+            "Jagadish Chandra Bose",
+            "Meghnad Saha",
+            "Satyendra Nath Bose",
+            "Acharya Prafulla Chandra Ray"
+          ],
+          "answer": 3,
+          "explanation": "Father of Indian Chemistry Acharya P.C. Ray founded Bengal Chemicals in 1901.",
+          "id": 15
+        },
+        {
+          "subject": "History",
+          "question": "Which freedom fighter is known as 'Bagha Jatin'?",
+          "options": [
+            "Surya Sen",
+            "Jatindra Nath Das",
+            "Pulin Behari Das",
+            "Jatindranath Mukherjee"
+          ],
+          "answer": 3,
+          "explanation": "Jatindranath Mukherjee earned the name Bagha Jatin after killing a Royal Bengal Tiger single-handedly.",
+          "id": 16
+        },
+        {
+          "subject": "History",
+          "question": "Who founded the 'Brahmo Samaj' in 1828?",
+          "options": [
+            "Ishwar Chandra Vidyasagar",
+            "Dayananda Saraswati",
+            "Swami Vivekananda",
+            "Raja Ram Mohan Roy"
+          ],
+          "answer": 3,
+          "explanation": "Raja Ram Mohan Roy founded the Brahmo Samaj in Calcutta in 1828.",
+          "id": 17
+        },
+        {
+          "subject": "History",
+          "question": "Who wrote the famous book 'Anandamath'?",
+          "options": [
+            "Sarat Chandra Chattopadhyay",
+            "Rabindranath Tagore",
+            "Dinabandhu Mitra",
+            "Bankim Chandra Chattopadhyay"
+          ],
+          "answer": 3,
+          "explanation": "Bankim Chandra Chattopadhyay wrote Anandamath (1882).",
+          "id": 18
+        },
+        {
+          "subject": "History",
+          "question": "Who gave the famous call 'Dilli Chalo' and 'Give me blood, I will give you freedom'?",
+          "options": [
+            "Bhagat Singh",
+            "Netaji Subhas Chandra Bose",
+            "Chandrashekhar Azad",
+            "Mahatma Gandhi"
+          ],
+          "answer": 1,
+          "explanation": "Netaji Subhas Chandra Bose gave these rallying cries to the Azad Hind Fauj.",
+          "id": 19
+        },
+        {
+          "subject": "History",
+          "question": "Who founded the 'Forward Bloc' in 1939?",
+          "options": [
+            "Subhas Chandra Bose",
+            "Jawaharlal Nehru",
+            "Chittaranjan Das",
+            "Bhagat Singh"
+          ],
+          "answer": 0,
+          "explanation": "Subhas Chandra Bose founded the All India Forward Bloc in 1939.",
+          "id": 20
+        },
+        {
+          "subject": "Geography",
+          "question": "Which is the highest peak in India (under Indian administration)?",
+          "options": [
+            "Kanchenjunga",
+            "Anamudi",
+            "Kamet",
+            "Nanda Devi"
+          ],
+          "answer": 0,
+          "explanation": "Kanchenjunga (8,586 m) in Sikkim.",
+          "id": 21
+        },
+        {
+          "subject": "Geography",
+          "question": "Which Indian state has the longest international border with Bangladesh?",
+          "options": [
+            "Meghalaya",
+            "Tripura",
+            "Assam",
+            "West Bengal"
+          ],
+          "answer": 3,
+          "explanation": "West Bengal shares over 2,216 km of international border with Bangladesh.",
+          "id": 22
+        },
+        {
+          "subject": "Geography",
+          "question": "Chilika Lake, India's largest brackish water lagoon, is in:",
+          "options": [
+            "Kerala",
+            "Andhra Pradesh",
+            "Odisha",
+            "West Bengal"
+          ],
+          "answer": 2,
+          "explanation": "Chilika Lake is in Odisha.",
+          "id": 23
+        },
+        {
+          "subject": "Geography",
+          "question": "Which soil is most suitable for cotton cultivation in India?",
+          "options": [
+            "Laterite Soil",
+            "Alluvial Soil",
+            "Red Soil",
+            "Black Soil (Regur)"
+          ],
+          "answer": 3,
+          "explanation": "Black Regur soil retains moisture well for cotton.",
+          "id": 24
+        },
+        {
+          "subject": "Geography",
+          "question": "Which river is known as 'Dakshin Ganga'?",
+          "options": [
+            "Godavari",
+            "Mahanadi",
+            "Krishna",
+            "Kaveri"
+          ],
+          "answer": 0,
+          "explanation": "Godavari is the largest peninsular river.",
+          "id": 25
+        },
+        {
+          "subject": "Geography",
+          "question": "The 'Sundarbans' is famous for which type of forest?",
+          "options": [
+            "Thorn Forest",
+            "Alpine Forest",
+            "Mangrove Forest",
+            "Deciduous Forest"
+          ],
+          "answer": 2,
+          "explanation": "Sundarbans is the world's largest contiguous tidal mangrove forest.",
+          "id": 26
+        },
+        {
+          "subject": "Geography",
+          "question": "Jaldhaka and Teesta rivers flow through which region of West Bengal?",
+          "options": [
+            "Plateau Region",
+            "Rarh Bengal",
+            "North Bengal (Dooars/Terai)",
+            "Sundarbans Delta"
+          ],
+          "answer": 2,
+          "explanation": "Both Teesta and Jaldhaka originate in the Himalayas and flow through North Bengal.",
+          "id": 27
+        },
+        {
+          "subject": "Geography",
+          "question": "Indian Standard Time (IST) is based on which longitude?",
+          "options": [
+            "90°00' E",
+            "82°30' E",
+            "75°30' E",
+            "80°00' E"
+          ],
+          "answer": 1,
+          "explanation": "IST is based on 82.5° E longitude.",
+          "id": 28
+        },
+        {
+          "subject": "Geography",
+          "question": "Which river flows through Kolkata and Haldia?",
+          "options": [
+            "Teesta River",
+            "Hooghly River",
+            "Subarnarekha River",
+            "Damodar River"
+          ],
+          "answer": 1,
+          "explanation": "The Hooghly (Bhagirathi-Hooghly) distributary of the Ganga flows through Kolkata.",
+          "id": 29
+        },
+        {
+          "subject": "Geography",
+          "question": "Which is the largest river island in the world, located in Assam?",
+          "options": [
+            "Sagar",
+            "Majuli",
+            "Diu",
+            "Umananda"
+          ],
+          "answer": 1,
+          "explanation": "Majuli on the Brahmaputra is the world's largest river island.",
+          "id": 30
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Article of the Indian Constitution guarantees 'Right to Life and Personal Liberty'?",
+          "options": [
+            "Article 19",
+            "Article 25",
+            "Article 14",
+            "Article 21"
+          ],
+          "answer": 3,
+          "explanation": "Article 21 states no person shall be deprived of life or personal liberty except according to procedure established by law.",
+          "id": 31
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which body replaced the Planning Commission in India in 2015?",
+          "options": [
+            "SEBI",
+            "Finance Commission",
+            "NABARD",
+            "NITI Aayog"
+          ],
+          "answer": 3,
+          "explanation": "NITI Aayog was formed on 1 January 2015.",
+          "id": 32
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Who is the head of the Police Department in an Indian state?",
+          "options": [
+            "Superintendent of Police (SP)",
+            "Commissioner of Police",
+            "Inspector General (IG)",
+            "Director General of Police (DGP)"
+          ],
+          "answer": 3,
+          "explanation": "The DGP is the highest-ranking police officer heading the state police force.",
+          "id": 33
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "How many spokes are there in the Ashoka Chakra on the Indian National Flag?",
+          "options": [
+            "18",
+            "20",
+            "32",
+            "24"
+          ],
+          "answer": 3,
+          "explanation": "The Ashoka Chakra has 24 spokes representing 24 hours / virtues.",
+          "id": 34
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which colour on the Indian National Flag stands for courage and sacrifice?",
+          "options": [
+            "White",
+            "Saffron (Kesari)",
+            "Navy Blue",
+            "Green"
+          ],
+          "answer": 1,
+          "explanation": "Saffron represents strength, courage, and sacrifice.",
+          "id": 35
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Article deals with 'Abolition of Untouchability'?",
+          "options": [
+            "Article 21",
+            "Article 19",
+            "Article 17",
+            "Article 14"
+          ],
+          "answer": 2,
+          "explanation": "Article 17 abolishes untouchability.",
+          "id": 36
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "What is the minimum age to contest Panchayat elections in India?",
+          "options": [
+            "25 years",
+            "21 years",
+            "18 years",
+            "30 years"
+          ],
+          "answer": 1,
+          "explanation": "Under Article 243F, 21 years is the minimum age for Panchayat membership.",
+          "id": 37
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which new criminal code replaced the Indian Penal Code (IPC) 1860 in India?",
+          "options": [
+            "Bharatiya Sakshya Adhiniyam (BSA)",
+            "Bharatiya Nagarik Suraksha Sanhita (BNSS)",
+            "Bharatiya Nyaya Sanhita (BNS), 2023",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "BNS 2023 replaced IPC; BNSS replaced CrPC; BSA replaced the Indian Evidence Act.",
+          "id": 38
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "What does 'FIR' stand for in policing?",
+          "options": [
+            "First Incident Register",
+            "Formal Inquiry Record",
+            "First Information Report",
+            "Final Investigation Report"
+          ],
+          "answer": 2,
+          "explanation": "An FIR is a written document prepared by police upon receiving information about a cognizable offence.",
+          "id": 39
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Article empowers the President to declare a National Emergency?",
+          "options": [
+            "Article 356",
+            "Article 360",
+            "Article 370",
+            "Article 352"
+          ],
+          "answer": 3,
+          "explanation": "Article 352 deals with National Emergency.",
+          "id": 40
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the chemical formula of Baking Soda?",
+          "options": [
+            "Na2CO3",
+            "CaOCl2",
+            "NaHCO3",
+            "NaOH"
+          ],
+          "answer": 2,
+          "explanation": "Sodium Bicarbonate (NaHCO3).",
+          "id": 41
+        },
+        {
+          "subject": "General Science",
+          "question": "Which acid is present in human stomach (gastric juice) to aid digestion?",
+          "options": [
+            "Acetic Acid",
+            "Hydrochloric Acid (HCl)",
+            "Nitric Acid",
+            "Sulphuric Acid"
+          ],
+          "answer": 1,
+          "explanation": "HCl kills bacteria and activates pepsinogen in the stomach.",
+          "id": 42
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the SI unit of Electric Current?",
+          "options": [
+            "Ohm",
+            "Ampere",
+            "Volt",
+            "Watt"
+          ],
+          "answer": 1,
+          "explanation": "Ampere (A) is the SI unit of electric current.",
+          "id": 43
+        },
+        {
+          "subject": "General Science",
+          "question": "Which device converts mechanical energy into electrical energy?",
+          "options": [
+            "Transformer",
+            "Electric Motor",
+            "Generator (Dynamo)",
+            "Battery"
+          ],
+          "answer": 2,
+          "explanation": "A generator/dynamo works on electromagnetic induction to produce electricity.",
+          "id": 44
+        },
+        {
+          "subject": "General Science",
+          "question": "Which blood component helps in clotting at an injury site?",
+          "options": [
+            "RBCs",
+            "WBCs",
+            "Haemoglobin",
+            "Platelets (Thrombocytes)"
+          ],
+          "answer": 3,
+          "explanation": "Platelets clump together and release clotting factors to stop bleeding.",
+          "id": 45
+        },
+        {
+          "subject": "General Science",
+          "question": "Which part of the human brain controls balance and posture?",
+          "options": [
+            "Hypothalamus",
+            "Medulla Oblongata",
+            "Cerebellum",
+            "Cerebrum"
+          ],
+          "answer": 2,
+          "explanation": "The cerebellum coordinates voluntary movements, balance, and posture.",
+          "id": 46
+        },
+        {
+          "subject": "General Science",
+          "question": "Which lens is used to correct Myopia (short-sightedness)?",
+          "options": [
+            "Cylindrical Lens",
+            "Convex Lens",
+            "Concave Lens",
+            "Bifocal Lens"
+          ],
+          "answer": 2,
+          "explanation": "A diverging concave lens corrects myopia.",
+          "id": 47
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the unit of Electrical Resistance?",
+          "options": [
+            "Farad",
+            "Volt",
+            "Ampere",
+            "Ohm"
+          ],
+          "answer": 3,
+          "explanation": "Electrical resistance is measured in Ohms.",
+          "id": 48
+        },
+        {
+          "subject": "General Science",
+          "question": "Which vitamin is essential for blood clotting?",
+          "options": [
+            "Vitamin D",
+            "Vitamin C",
+            "Vitamin K",
+            "Vitamin A"
+          ],
+          "answer": 2,
+          "explanation": "Vitamin K helps produce prothrombin for clotting.",
+          "id": 49
+        },
+        {
+          "subject": "General Science",
+          "question": "Which blood vessel carries oxygenated blood from lungs to heart?",
+          "options": [
+            "Aorta",
+            "Vena Cava",
+            "Pulmonary Artery",
+            "Pulmonary Vein"
+          ],
+          "answer": 3,
+          "explanation": "Pulmonary veins carry oxygenated blood to the left atrium.",
+          "id": 50
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "subject": "Mathematics",
+      "question": "If x + (1/x) = 12, find the value of x² + (1/x²).",
+      "options": [
+        "132",
+        "134",
+        "144",
+        "142"
+      ],
+      "answer": 3,
+      "explanation": "x² + 1/x² = k² - 2 = 12² - 2 = 142.",
+      "id": 1
+    },
+    {
+      "subject": "Mathematics",
+      "question": "The present ages of A and B are in the ratio 3:5. After 6 years, the sum of their ages will be 60 years. What is A's present age?",
+      "options": [
+        "18 yrs",
+        "12 yrs",
+        "33 yrs",
+        "26 yrs"
+      ],
+      "answer": 0,
+      "explanation": "(3x + 6) + (5x + 6) = 60 => 8x = 48 => x = 6. A's age = 18 yrs.",
+      "id": 2
+    },
+    {
+      "subject": "Mathematics",
+      "question": "A car travels from A to B at 30 km/hr and returns from B to A at 60 km/hr. Find the average speed for the whole journey.",
+      "options": [
+        "46 km/hr",
+        "40 km/hr",
+        "44 km/hr",
+        "48 km/hr"
+      ],
+      "answer": 1,
+      "explanation": "Average Speed = (2 × 30 × 60) / (30 + 60) = 40 km/hr.",
+      "id": 3
+    },
+    {
+      "subject": "Mathematics",
+      "question": "Two successive discounts of 15% and 20% are equivalent to a single discount of:",
+      "options": [
+        "26%",
+        "31%",
+        "32%",
+        "47%"
+      ],
+      "answer": 2,
+      "explanation": "Equivalent discount = 15 + 20 - (15×20)/100 = 32%.",
+      "id": 4
+    },
+    {
+      "subject": "Mathematics",
+      "question": "A 240 m long train running at 36 km/hr crosses a 300 m long bridge. How much time will it take?",
+      "options": [
+        "62 sec",
+        "54 sec",
+        "57 sec",
+        "50 sec"
+      ],
+      "answer": 1,
+      "explanation": "Speed = 36×5/18 = 10 m/s. Total distance = 240+300 = 540 m. Time = 54 sec.",
+      "id": 5
+    },
+    {
+      "subject": "Mathematics",
+      "question": "A shopkeeper marks an article at Rs 1350 (cost price Rs 1000) and gives a discount of 20%. Find his profit percentage.",
+      "options": [
+        "8%",
+        "18%",
+        "11%",
+        "12%"
+      ],
+      "answer": 0,
+      "explanation": "SP = 1350 × (100-20)/100 = Rs 1080. Profit% = ((1080-1000)/1000)×100 = 8%.",
+      "id": 6
+    },
+    {
+      "subject": "Mathematics",
+      "question": "A boat's speed in still water is 14 km/hr and the stream's speed is 3 km/hr. How far will it travel upstream in 2 hours?",
+      "options": [
+        "37 km",
+        "22 km",
+        "20 km",
+        "14 km"
+      ],
+      "answer": 1,
+      "explanation": "Upstream speed = 14 - 3 = 11 km/hr. Distance = 11 × 2 = 22 km.",
+      "id": 7
+    },
+    {
+      "subject": "Mathematics",
+      "question": "Find the difference between Compound Interest and Simple Interest on Rs 1600 at 5% per annum for 2 years.",
+      "options": [
+        "1 Rs",
+        "4 Rs",
+        "14 Rs",
+        "9 Rs"
+      ],
+      "answer": 1,
+      "explanation": "2-year CI - SI = P × (R/100)² = 1600 × (5/100)² = Rs 4.",
+      "id": 8
+    },
+    {
+      "subject": "Mathematics",
+      "question": "The HCF and LCM of two numbers are 18 and 216 respectively. If one number is 54, find the other number.",
+      "options": [
+        "73",
+        "72",
+        "80",
+        "82"
+      ],
+      "answer": 1,
+      "explanation": "Other number = (HCF × LCM) / First number = (18 × 216) / 54 = 72.",
+      "id": 9
+    },
+    {
+      "subject": "Mathematics",
+      "question": "If the price of sugar increases by 50%, by what percentage must a family reduce its consumption so that expenditure remains unchanged?",
+      "options": [
+        "33.33%",
+        "27.33%",
+        "31.33%",
+        "35.33%"
+      ],
+      "answer": 0,
+      "explanation": "Reduction % = [50 / (100 + 50)] × 100 = 33.33%.",
+      "id": 10
+    },
+    {
+      "subject": "History",
+      "question": "The Permanent Settlement of Bengal (1793) was introduced by:",
+      "options": [
+        "Lord Cornwallis",
+        "Lord Wellesley",
+        "Robert Clive",
+        "Lord Dalhousie"
+      ],
+      "answer": 0,
+      "explanation": "Lord Cornwallis introduced Permanent Settlement in 1793.",
+      "id": 11
+    },
+    {
+      "subject": "History",
+      "question": "Who presided over the First Buddhist Council held at Rajagriha?",
+      "options": [
+        "Vasumitra",
+        "Mahakassapa",
+        "Moggaliputta Tissa",
+        "Sabakami"
+      ],
+      "answer": 1,
+      "explanation": "Mahakassapa presided over the First Buddhist Council shortly after Buddha's Parinirvana.",
+      "id": 12
+    },
+    {
+      "subject": "History",
+      "question": "Who founded the 'Indian Home Rule League' in Pune in April 1916?",
+      "options": [
+        "Bipin Chandra Pal",
+        "Bal Gangadhar Tilak",
+        "Lala Lajpat Rai",
+        "Annie Besant"
+      ],
+      "answer": 1,
+      "explanation": "Tilak founded his Home Rule League in April 1916 (Annie Besant founded hers in September 1916).",
+      "id": 13
+    },
+    {
+      "subject": "History",
+      "question": "Who presided over the historic Lucknow Session (1916) of the Indian National Congress?",
+      "options": [
+        "Bal Gangadhar Tilak",
+        "Madan Mohan Malaviya",
+        "Ambica Charan Mazumdar",
+        "Annie Besant"
+      ],
+      "answer": 2,
+      "explanation": "Ambica Charan Mazumdar presided over the 1916 Lucknow Session which saw the Lucknow Pact.",
+      "id": 14
+    },
+    {
+      "subject": "History",
+      "question": "Which battle established Babur's Mughal Empire in India in 1526?",
+      "options": [
+        "Battle of Ghaghra",
+        "Battle of Chanderi",
+        "Battle of Khanwa",
+        "First Battle of Panipat"
+      ],
+      "answer": 3,
+      "explanation": "Babur defeated Ibrahim Lodi in the First Battle of Panipat on 21 April 1526.",
+      "id": 15
+    },
+    {
+      "subject": "History",
+      "question": "The 'Sepoy Mutiny' (First War of Independence, 1857) began in Bengal from which cantonment?",
+      "options": [
+        "Dum Dum",
+        "Murshidabad",
+        "Barrackpore (Mangal Pandey)",
+        "Midnapore"
+      ],
+      "answer": 2,
+      "explanation": "Mangal Pandey fired the first shot at Barrackpore on 29 March 1857 before the Meerut outbreak.",
+      "id": 16
+    },
+    {
+      "subject": "History",
+      "question": "Which Viceroy repealed the Vernacular Press Act in 1882?",
+      "options": [
+        "Lord Lytton",
+        "Lord Mayo",
+        "Lord Ripon",
+        "Lord Dufferin"
+      ],
+      "answer": 2,
+      "explanation": "Lord Ripon repealed the Vernacular Press Act in 1882 and introduced local self-government.",
+      "id": 17
+    },
+    {
+      "subject": "History",
+      "question": "The 'Third Battle of Panipat' (1761) was fought between the Marathas and:",
+      "options": [
+        "Nadir Shah",
+        "Ahmad Shah Abdali",
+        "Akbar",
+        "Babur"
+      ],
+      "answer": 1,
+      "explanation": "Ahmad Shah Abdali defeated the Marathas in 1761.",
+      "id": 18
+    },
+    {
+      "subject": "History",
+      "question": "Who led the 'Faraizi Movement' in Eastern Bengal?",
+      "options": [
+        "Karam Shah",
+        "Dudu Miyan",
+        "Titu Mir",
+        "Haji Shariatullah"
+      ],
+      "answer": 3,
+      "explanation": "Haji Shariatullah started the Faraizi Movement in 1818 in East Bengal.",
+      "id": 19
+    },
+    {
+      "subject": "History",
+      "question": "Who was the author of 'Aine-Akbari' and 'Akbarnama'?",
+      "options": [
+        "Faizi",
+        "Badauni",
+        "Abul Fazl",
+        "Birbal"
+      ],
+      "answer": 2,
+      "explanation": "Abul Fazl, one of Akbar's Navratnas, wrote Akbarnama (third volume is Ain-i-Akbari).",
+      "id": 20
+    },
+    {
+      "subject": "Geography",
+      "question": "Where is the 'National Geophysical Research Institute' (NGRI) located?",
+      "options": [
+        "Hyderabad",
+        "Dehradun",
+        "Pune",
+        "Kolkata"
+      ],
+      "answer": 0,
+      "explanation": "CSIR-NGRI is located in Hyderabad.",
+      "id": 21
+    },
+    {
+      "subject": "Geography",
+      "question": "Which soil is most suitable for cotton cultivation in India?",
+      "options": [
+        "Red Soil",
+        "Laterite Soil",
+        "Alluvial Soil",
+        "Black Soil (Regur)"
+      ],
+      "answer": 3,
+      "explanation": "Black Regur soil retains moisture well for cotton.",
+      "id": 22
+    },
+    {
+      "subject": "Geography",
+      "question": "Which state is the largest producer of Saffron in India?",
+      "options": [
+        "Jammu & Kashmir",
+        "Sikkim",
+        "Uttarakhand",
+        "Himachal Pradesh"
+      ],
+      "answer": 0,
+      "explanation": "Pampore in Jammu & Kashmir is famous for GI-tagged Kashmiri saffron.",
+      "id": 23
+    },
+    {
+      "subject": "Geography",
+      "question": "Which river is known as 'Dakshin Ganga'?",
+      "options": [
+        "Mahanadi",
+        "Godavari",
+        "Krishna",
+        "Kaveri"
+      ],
+      "answer": 1,
+      "explanation": "Godavari is the largest peninsular river.",
+      "id": 24
+    },
+    {
+      "subject": "Geography",
+      "question": "How many districts are currently in West Bengal?",
+      "options": [
+        "19",
+        "23",
+        "25",
+        "21"
+      ],
+      "answer": 1,
+      "explanation": "West Bengal currently has 23 administrative districts.",
+      "id": 25
+    },
+    {
+      "subject": "Geography",
+      "question": "Which city is situated on the confluence of Ganga, Yamuna, and mythical Saraswati?",
+      "options": [
+        "Kanpur",
+        "Prayagraj",
+        "Haridwar",
+        "Varanasi"
+      ],
+      "answer": 1,
+      "explanation": "Triveni Sangam is located at Prayagraj (Allahabad).",
+      "id": 26
+    },
+    {
+      "subject": "Geography",
+      "question": "Chilika Lake, India's largest brackish water lagoon, is in:",
+      "options": [
+        "Odisha",
+        "West Bengal",
+        "Andhra Pradesh",
+        "Kerala"
+      ],
+      "answer": 0,
+      "explanation": "Chilika Lake is in Odisha.",
+      "id": 27
+    },
+    {
+      "subject": "Geography",
+      "question": "The 'Sundarbans' is famous for which type of forest?",
+      "options": [
+        "Deciduous Forest",
+        "Thorn Forest",
+        "Mangrove Forest",
+        "Alpine Forest"
+      ],
+      "answer": 2,
+      "explanation": "Sundarbans is the world's largest contiguous tidal mangrove forest.",
+      "id": 28
+    },
+    {
+      "subject": "Geography",
+      "question": "Which tunnel is the world's longest highway tunnel above 10,000 feet (Himachal Pradesh)?",
+      "options": [
+        "Sela Tunnel",
+        "Chenani-Nashri Tunnel",
+        "Atal Tunnel (Rohtang)",
+        "Jawahar Tunnel"
+      ],
+      "answer": 2,
+      "explanation": "Atal Tunnel (9.02 km) connects Manali to Lahaul-Spiti under Rohtang Pass.",
+      "id": 29
+    },
+    {
+      "subject": "Geography",
+      "question": "Which planet rotates from East to West (clockwise) unlike most planets?",
+      "options": [
+        "Mercury and Saturn",
+        "Mars and Jupiter",
+        "Venus and Uranus",
+        "Earth and Neptune"
+      ],
+      "answer": 2,
+      "explanation": "Venus and Uranus have retrograde (clockwise) rotation.",
+      "id": 30
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Who is the ex-officio Chairman of the Rajya Sabha?",
+      "options": [
+        "The Speaker",
+        "The President of India",
+        "The Prime Minister",
+        "The Vice President of India"
+      ],
+      "answer": 3,
+      "explanation": "Under Article 64, Vice President is ex-officio Chairman.",
+      "id": 31
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "The 'Anti-Defection Law' is contained in which Schedule of the Indian Constitution?",
+      "options": [
+        "Ninth Schedule",
+        "Tenth Schedule",
+        "Eleventh Schedule",
+        "Eighth Schedule"
+      ],
+      "answer": 1,
+      "explanation": "Added by the 52nd Amendment Act, 1985, the Tenth Schedule deals with anti-defection.",
+      "id": 32
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "In India, the 'Monetary Policy Committee' (MPC) is chaired by:",
+      "options": [
+        "Governor of RBI",
+        "Union Finance Minister",
+        "Finance Secretary",
+        "Chief Economic Advisor"
+      ],
+      "answer": 0,
+      "explanation": "The RBI Governor is the ex-officio Chairperson of the 6-member Monetary Policy Committee.",
+      "id": 33
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Which Article empowers Parliament to legislate on a State List subject in the national interest?",
+      "options": [
+        "Article 312",
+        "Article 256",
+        "Article 252",
+        "Article 249"
+      ],
+      "answer": 3,
+      "explanation": "Under Article 249, Rajya Sabha can pass a 2/3rd majority resolution empowering Parliament to legislate on State List items.",
+      "id": 34
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "How many Railway Zones are currently in Indian Railways (including Metro Railway Kolkata)?",
+      "options": [
+        "14",
+        "16",
+        "19 (18 + South Coast)",
+        "17"
+      ],
+      "answer": 2,
+      "explanation": "Indian Railways operates with 18/19 zones including Metro Railway Kolkata and South Coast Railway.",
+      "id": 35
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Who appoints the Chairman of a State Public Service Commission (SPSC)?",
+      "options": [
+        "The Chief Justice of High Court",
+        "The Governor of the State",
+        "The Chief Minister",
+        "The President of India"
+      ],
+      "answer": 1,
+      "explanation": "The Governor appoints SPSC members/chairman, though only the President can remove them.",
+      "id": 36
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "In which year did India officially adopt the decimal coinage system (1 Rupee = 100 Paise)?",
+      "options": [
+        "1962",
+        "1950",
+        "1955",
+        "1957"
+      ],
+      "answer": 3,
+      "explanation": "India shifted to decimal currency on 1 April 1957.",
+      "id": 37
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "What does 'FIR' stand for in policing?",
+      "options": [
+        "Formal Inquiry Record",
+        "Final Investigation Report",
+        "First Information Report",
+        "First Incident Register"
+      ],
+      "answer": 2,
+      "explanation": "An FIR is a written document prepared by police upon receiving information about a cognizable offence.",
+      "id": 38
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "The Panchayati Raj system was constitutionalized by which Amendment?",
+      "options": [
+        "86th Amendment",
+        "73rd Amendment",
+        "42nd Amendment",
+        "74th Amendment"
+      ],
+      "answer": 1,
+      "explanation": "73rd Amendment Act, 1992.",
+      "id": 39
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Who was the Chairman of the 'States Reorganisation Commission' (1953)?",
+      "options": [
+        "Fazl Ali",
+        "H.N. Kunzru",
+        "Sardar Patel",
+        "K.M. Panikkar"
+      ],
+      "answer": 0,
+      "explanation": "Justice Fazl Ali chaired the States Reorganisation Commission (with Panikkar and Kunzru).",
+      "id": 40
+    },
+    {
+      "subject": "General Science",
+      "question": "Which metal is stored under kerosene oil to prevent vigorous reaction with air and moisture?",
+      "options": [
+        "Calcium",
+        "Aluminium",
+        "Magnesium",
+        "Sodium"
+      ],
+      "answer": 3,
+      "explanation": "Sodium and Potassium are highly reactive alkali metals stored under kerosene.",
+      "id": 41
+    },
+    {
+      "subject": "General Science",
+      "question": "What is the commercial unit of electrical energy consumed in households?",
+      "options": [
+        "Watt",
+        "Volt-ampere",
+        "Joule",
+        "Kilowatt-hour (kWh)"
+      ],
+      "answer": 3,
+      "explanation": "1 unit of electricity = 1 kWh = 3.6 × 10^6 Joules.",
+      "id": 42
+    },
+    {
+      "subject": "General Science",
+      "question": "Which disease is caused by a protozoan parasite (Leishmania donovani)?",
+      "options": [
+        "Typhoid",
+        "Tuberculosis",
+        "Cholera",
+        "Kala-azar"
+      ],
+      "answer": 3,
+      "explanation": "Kala-azar (visceral leishmaniasis) is transmitted by sandflies carrying Leishmania.",
+      "id": 43
+    },
+    {
+      "subject": "General Science",
+      "question": "What is the phenomenon of splitting white light into seven colours through a prism called?",
+      "options": [
+        "Diffraction",
+        "Dispersion",
+        "Polarisation",
+        "Interference"
+      ],
+      "answer": 1,
+      "explanation": "Dispersion occurs because different wavelengths refract by different angles through a prism.",
+      "id": 44
+    },
+    {
+      "subject": "General Science",
+      "question": "Which blood cells are responsible for immunity and fighting infections?",
+      "options": [
+        "Leukocytes (WBC)",
+        "Plasma",
+        "Erythrocytes (RBC)",
+        "Thrombocytes (Platelets)"
+      ],
+      "answer": 0,
+      "explanation": "White Blood Cells (Leukocytes) defend the body against pathogens.",
+      "id": 45
+    },
+    {
+      "subject": "General Science",
+      "question": "Which planet is known as the 'Red Planet' due to iron oxide on its surface?",
+      "options": [
+        "Venus",
+        "Mars",
+        "Saturn",
+        "Jupiter"
+      ],
+      "answer": 1,
+      "explanation": "Iron oxide dust gives Mars its reddish appearance.",
+      "id": 46
+    },
+    {
+      "subject": "General Science",
+      "question": "Which blood vessel has the thickest muscular wall to pump blood at high pressure?",
+      "options": [
+        "Capillary",
+        "Artery (Aorta)",
+        "Vein",
+        "Venule"
+      ],
+      "answer": 1,
+      "explanation": "Arteries carry blood under high pressure from the heart and have thick elastic walls.",
+      "id": 47
+    },
+    {
+      "subject": "General Science",
+      "question": "Which synthetic fibre is commonly known as 'Artificial Silk'?",
+      "options": [
+        "Polyester",
+        "Acrylic",
+        "Rayon",
+        "Nylon"
+      ],
+      "answer": 2,
+      "explanation": "Rayon is regenerated cellulose fibre with properties resembling natural silk.",
+      "id": 48
+    },
+    {
+      "subject": "General Science",
+      "question": "What is the focal length of a plane mirror?",
+      "options": [
+        "1 m",
+        "Zero",
+        "100 cm",
+        "Infinity"
+      ],
+      "answer": 3,
+      "explanation": "A plane mirror has infinite radius of curvature and infinite focal length.",
+      "id": 49
+    },
+    {
+      "subject": "General Science",
+      "question": "What is the normal blood pressure of a healthy adult human?",
+      "options": [
+        "150/100 mmHg",
+        "100/60 mmHg",
+        "120/80 mmHg",
+        "140/90 mmHg"
+      ],
+      "answer": 2,
+      "explanation": "Normal human systolic/diastolic blood pressure is 120/80 mmHg.",
+      "id": 50
+    }
+  ]
+}
