@@ -6,6 +6,9 @@ let selectedExamLabel = "All Exams Mixed (PSC • SSC • Rail • Police)";
 let currentIdx = 0;
 let userAnswers = [];
 let timerSeconds = 0;
+let remainingSeconds = 3600;
+let totalLimitSeconds = 3600;
+let activeExamMeta = { marksPerQ: 1.0, negativeMark: 0.25, timeLimitMins: 60, patternNote: "75 MCQs • 60 Mins • +1 / -0.25 Negative Marking" };
 let timerInterval = null;
 let lastResultSummary = null;
 let currentHighScore = null;
@@ -71,8 +74,8 @@ window.saveHighScoreWinner = async function () {
   const key = _getLeaderboardKey();
   const payload = {
     name,
-    score: lastResultSummary.correct,
-    total: lastResultSummary.total,
+    score: lastResultSummary.netScore,
+    total: lastResultSummary.maxMarks,
     percent: lastResultSummary.percent,
     timeSeconds: timerSeconds,
     timeStr: lastResultSummary.timeStr,
@@ -111,12 +114,27 @@ function _syncSelectedExam() {
   const sel = document.getElementById("examTypeSelect");
   selectedExamKey = (sel && sel.value) || "all";
   if (quizData.exams && quizData.exams[selectedExamKey]) {
-    activeQuestions = quizData.exams[selectedExamKey].questions || [];
-    selectedExamLabel = quizData.exams[selectedExamKey].label || selectedExamKey.toUpperCase();
+    const ex = quizData.exams[selectedExamKey];
+    activeQuestions = ex.questions || [];
+    selectedExamLabel = ex.label || selectedExamKey.toUpperCase();
+    activeExamMeta = {
+      marksPerQ: typeof ex.marks_per_q === "number" ? ex.marks_per_q : 1.0,
+      negativeMark: typeof ex.negative_mark === "number" ? ex.negative_mark : 0.25,
+      timeLimitMins: typeof ex.time_limit_minutes === "number" ? ex.time_limit_minutes : 60,
+      patternNote: ex.pattern_note || `${activeQuestions.length} MCQs • +${ex.marks_per_q || 1} / -${ex.negative_mark || 0.25} Negative Marking`
+    };
   } else {
     activeQuestions = quizData.questions || [];
     selectedExamLabel = quizData.exam_level || "PSC / SSC / Railway / Police";
+    activeExamMeta = {
+      marksPerQ: 1.0,
+      negativeMark: 0.25,
+      timeLimitMins: 45,
+      patternNote: `${activeQuestions.length} MCQs • 45 Mins • +1 / -0.25 Negative Marking`
+    };
   }
+  const noteEl = document.getElementById("quizPatternNote");
+  if (noteEl) noteEl.textContent = activeExamMeta.patternNote;
 }
 
 window.onExamTypeChange = function () {
@@ -193,6 +211,8 @@ function startDailyQuiz() {
   currentIdx = 0;
   userAnswers = new Array(activeQuestions.length).fill(null);
   timerSeconds = 0;
+  totalLimitSeconds = (activeExamMeta.timeLimitMins || 60) * 60;
+  remainingSeconds = totalLimitSeconds;
   lastResultSummary = null;
 
   document.getElementById("quizIntroBar").classList.add("hidden");
@@ -205,7 +225,13 @@ function startDailyQuiz() {
   updateTimerDisplay();
   timerInterval = setInterval(() => {
     timerSeconds++;
+    remainingSeconds--;
     updateTimerDisplay();
+    if (remainingSeconds <= 0) {
+      clearInterval(timerInterval);
+      timerInterval = null;
+      submitDailyQuiz();
+    }
   }, 1000);
 
   renderPalette();
@@ -213,10 +239,14 @@ function startDailyQuiz() {
 }
 
 function updateTimerDisplay() {
-  const mins = String(Math.floor(timerSeconds / 60)).padStart(2, "0");
-  const secs = String(timerSeconds % 60).padStart(2, "0");
+  const showSec = Math.max(0, remainingSeconds);
+  const mins = String(Math.floor(showSec / 60)).padStart(2, "0");
+  const secs = String(showSec % 60).padStart(2, "0");
   const el = document.getElementById("quizTimerDisplay");
-  if (el) el.textContent = `${mins}:${secs}`;
+  if (el) {
+    el.textContent = `${mins}:${secs} left`;
+    el.parentElement.classList.toggle("text-red-600", showSec <= 300);
+  }
 }
 
 function renderPalette() {
@@ -347,19 +377,29 @@ function submitDailyQuiz() {
     }
   });
 
-  const percent = Math.round((correct / total) * 100);
+  const mPerQ = activeExamMeta.marksPerQ || 1.0;
+  const negM = activeExamMeta.negativeMark || 0.25;
+  const maxMarks = +(total * mPerQ).toFixed(2);
+  const posMarks = +(correct * mPerQ).toFixed(2);
+  const penaltyMarks = +(wrong * negM).toFixed(2);
+  const netScore = +Math.max(0, posMarks - penaltyMarks).toFixed(2);
+
+  const percent = maxMarks > 0 ? Math.round((netScore / maxMarks) * 100) : 0;
   const mins = String(Math.floor(timerSeconds / 60)).padStart(2, "0");
   const secs = String(timerSeconds % 60).padStart(2, "0");
   const timeStr = `${mins}:${secs}`;
 
-  let gradeMsg = "Keep practicing daily to boost your score!";
+  let gradeMsg = "Keep practicing daily to improve speed & accuracy!";
   if (percent >= 80) gradeMsg = "Outstanding! Exam-ready performance!";
   else if (percent >= 60) gradeMsg = "Very Good! Keep up the consistent preparation.";
-  else if (percent >= 40) gradeMsg = "Good start! Review the explanations below to improve.";
+  else if (percent >= 40) gradeMsg = "Good start! Watch negative marking & review explanations below.";
 
   lastResultSummary = {
     correct,
     total,
+    netScore,
+    maxMarks,
+    penaltyMarks,
     percent,
     wrong,
     skipped,
@@ -372,9 +412,9 @@ function submitDailyQuiz() {
   document.getElementById("quizResultScreen").classList.remove("hidden");
   document.getElementById("quizHeaderActions").classList.remove("hidden");
 
-  document.getElementById("resScore").textContent = `${correct} / ${total}`;
+  document.getElementById("resScore").textContent = `${netScore} / ${maxMarks}`;
   document.getElementById("resPercent").textContent = `${percent}%`;
-  document.getElementById("resWrongSkipped").textContent = `${wrong} / ${skipped}`;
+  document.getElementById("resWrongSkipped").textContent = `${wrong} (-${penaltyMarks})`;
   document.getElementById("resTimeTaken").textContent = timeStr;
   document.getElementById("resultPerformanceMsg").textContent = gradeMsg;
 
@@ -398,13 +438,13 @@ function submitDailyQuiz() {
 
   // Show High Score Name Popup if player beat or set the record
   document.getElementById("quizIntroBar").classList.remove("hidden");
-  if (_isNewHighScore(correct, timerSeconds)) {
+  if (_isNewHighScore(netScore, timerSeconds)) {
     const modal = document.getElementById("highScoreModal");
     const desc = document.getElementById("highScoreModalDesc");
     if (desc) {
       desc.textContent = currentHighScore
-        ? `You beat ${currentHighScore.name}'s record (${currentHighScore.score}/${total}) with ${correct}/${total} (${percent}%)! Enter your name:`
-        : `You set the first record of ${correct}/${total} (${percent}%)! Enter your name to display on the quiz section:`;
+        ? `You beat ${currentHighScore.name}'s record (${currentHighScore.score}/${maxMarks}) with Net Score ${netScore}/${maxMarks} (${percent}%)! Enter your name:`
+        : `You set the first record of Net Score ${netScore}/${maxMarks} (${percent}%)! Enter your name to display on the quiz section:`;
     }
     if (modal) modal.classList.remove("hidden");
   }
@@ -454,6 +494,8 @@ function _getShareText() {
   const r = lastResultSummary;
   const icons = {
     "Mathematics": "📐",
+    "Reasoning": "🧠",
+    "English": "📖",
     "History": "🏛️",
     "Geography": "🌍",
     "GK & Polity": "⚖️",
@@ -469,18 +511,18 @@ function _getShareText() {
     .map(([subj, st]) => `${icons[subj] || "📌"} ${subj}: ${st.correct}/${st.total}`)
     .join("\n");
 
-  return `🎯 My Daily 50-MCQ Govt Exam Quiz Result (${r.date})
+  return `🎯 My Daily Official-Pattern Mock Test Result (${r.date})
 📌 Exam Syllabus: ${selectedExamLabel}
 ${rankBadge}
 
-✅ Total Score: ${r.correct}/${r.total} (${r.percent}%)
-❌ Wrong: ${r.wrong} | ⏭️ Skipped: ${r.skipped}
+✅ Net Score: ${r.netScore}/${r.maxMarks} (${r.percent}%)
+✔️ Correct: ${r.correct} | ❌ Wrong: ${r.wrong} (-${r.penaltyMarks} neg.) | ⏭️ Skipped: ${r.skipped}
 ⏱️ Time Taken: ${r.timeStr}
 
-📊 Subject-Wise Marks:
+📊 Subject-Wise Breakdown:
 ${subjLines}
 
-🚀 Preparing for PSC, Railway, Police or SSC? Join today's free 50-MCQ Mock Test & see if you can beat my score!`;
+🚀 Preparing for WBPSC, SSC CGL, Railway RRB or Police? Join today's free official-pattern Mock Test & beat my score!`;
 }
 
 function shareQuizOnFacebook() {
