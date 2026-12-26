@@ -2,26 +2,28 @@
 layout: default
 ---
 
-<!-- Hero Section with Live Search -->
-<section class="bg-gradient-to-r from-slate-900 via-emerald-950 to-teal-900 text-white py-12 px-4 shadow-inner border-b border-emerald-800/40">
-  <div class="max-w-5xl mx-auto text-center">
-    <div class="inline-flex items-center gap-2 bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 rounded-full px-3.5 py-1 text-xs font-semibold mb-4 backdrop-blur-sm">
+<!-- Hero Section with Modern Glassmorphism & Live Search -->
+<section class="relative overflow-hidden bg-gradient-to-br from-slate-950 via-emerald-950 to-slate-900 text-white py-14 px-4 shadow-xl border-b border-emerald-500/20">
+  <div class="absolute -top-24 -left-24 w-96 h-96 bg-emerald-500/20 rounded-full blur-3xl pointer-events-none"></div>
+  <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-cyan-500/15 rounded-full blur-3xl pointer-events-none"></div>
+  <div class="max-w-5xl mx-auto text-center relative z-10">
+    <div class="inline-flex items-center gap-2 bg-white/10 text-emerald-200 border border-white/20 rounded-full px-4 py-1.5 text-xs font-semibold mb-5 backdrop-blur-md shadow-lg">
       <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-      <span>Daily All India Govt Job Alerts • Updated Live</span>
+      <span>Daily All India Govt Job Alerts • Official-Pattern Mock Tests</span>
     </div>
     
-    <h1 class="text-2xl sm:text-3xl md:text-5xl font-extrabold tracking-tight mb-4 font-display leading-tight">
-      All India Government Job Updates &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-200">Sarkari Recruitment</span>
+    <h1 class="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight mb-4 font-display leading-tight">
+      All India Government Job Updates &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-cyan-300">Sarkari Recruitment</span>
     </h1>
     
-    <p class="text-slate-300 text-sm sm:text-base max-w-3xl mx-auto mb-8 leading-relaxed">
+    <p class="text-slate-300/90 text-sm sm:text-base max-w-3xl mx-auto mb-8 leading-relaxed">
       Daily notifications for Central Govt (UPSC, SSC), Indian Railways (RRB), Banking (IBPS/SBI), Defence &amp; Armed Forces, and State Govt recruitments with official PDF downloads &amp; direct apply portals.
     </p>
 
-    <!-- Search Input -->
+    <!-- Frosted Glass Search Input -->
     <div class="max-w-2xl mx-auto relative">
-      <input type="text" id="liveSearchInput" placeholder="Search by Job Role, Department, State, or Qualification (e.g. SSC, Railway, UPSC, 10th Pass)..." class="w-full pl-12 pr-4 py-3.5 rounded-2xl text-slate-900 text-sm font-medium shadow-2xl border-2 border-emerald-500/50 focus:outline-none focus:ring-4 focus:ring-emerald-400/30 bg-white">
-      <i class="fas fa-search absolute left-4.5 top-4 text-emerald-600 text-base"></i>
+      <input type="text" id="liveSearchInput" placeholder="Search by Job Role, Department, State, or Qualification (e.g. SSC, Railway, UPSC, 10th Pass)..." class="w-full pl-12 pr-4 py-4 rounded-2xl text-slate-900 text-sm font-medium shadow-2xl border border-white/60 focus:outline-none focus:ring-4 focus:ring-emerald-400/40 bg-white/90 backdrop-blur-xl">
+      <i class="fas fa-search absolute left-4.5 top-4.5 text-emerald-600 text-base"></i>
     </div>
   </div>
 </section>
@@ -70,7 +72,7 @@ layout: default
     <!-- Left Column: Job Cards Grid -->
     <div class="lg:col-span-2 space-y-4" id="jobListingsContainer">
       {% for post in site.posts %}
-      <article class="job-card bg-white rounded-2xl p-5 shadow-sm hover:shadow-md border border-slate-200 transition-all group hover:border-emerald-300" 
+      <article class="job-card glass-card glass-card-hover rounded-3xl p-5 sm:p-6 group" 
                data-title="{{ post.title | downcase }}" 
                data-category="{{ post.category | downcase }} {{ post.tags | join: ' ' | downcase }}"
                data-department="{{ post.department | downcase }}"
@@ -102,7 +104,7 @@ layout: default
         </h2>
 
         <!-- Quick Info Badges -->
-        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs text-slate-600 my-3 bg-slate-50 p-3 rounded-xl border border-slate-100">
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs text-slate-600 my-3 glass-subcard p-3 rounded-2xl">
           <div>
             <span class="block text-[11px] text-slate-400 font-medium">Total Vacancies:</span>
             <span class="font-bold text-slate-800">{{ post.vacancies | default: 'Refer Notice' }}</span>
@@ -168,7 +170,7 @@ layout: default
       </div>
 
       <!-- Verified National Portals Links -->
-      <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200">
+      <div class="glass-card rounded-3xl p-5">
         <h3 class="font-bold text-slate-800 text-sm mb-3 pb-2 border-b border-slate-100 flex items-center gap-1.5 font-display">
           <i class="fas fa-shield-alt text-emerald-600 text-xs"></i> Official Recruitment Portals
         </h3>
@@ -183,7 +185,7 @@ layout: default
       </div>
 
       <!-- Quick Jobs by Qualification -->
-      <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200">
+      <div class="glass-card rounded-3xl p-5">
         <h3 class="font-bold text-slate-800 text-sm mb-3 pb-2 border-b border-slate-100 flex items-center gap-1.5 font-display">
           <i class="fas fa-graduation-cap text-emerald-600 text-xs"></i> Jobs by Qualification
         </h3>
