@@ -187,9 +187,9 @@ def run_pipeline():
     except Exception as q_err:
         print(f"[Runner] Daily Quiz generation error: {q_err}")
 
-    # Generate & publish 1 daily 9:16 Trending News Reel (Indian heavy male voice)
+    # Generate & publish 1 daily 9:16 informative Reel covering all jobs listed today
     try:
-        auto_generate_and_publish_daily_reel(all_notices, today_str)
+        auto_generate_and_publish_daily_reel(all_notices, today_str, force=(new_posts_count > 0))
     except Exception as r_err:
         print(f"[Runner] Daily Reel error: {r_err}")
 
