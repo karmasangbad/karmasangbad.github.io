@@ -1,0 +1,6056 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-29",
+  "display_date": "29 Dec 2026",
+  "title": "Daily Official-Pattern Mock Test (29 Dec 2026)",
+  "exam_level": "WBPSC • SSC CGL • RRB NTPC • WB Police (With Negative Marking & Timer)",
+  "total_questions": 75,
+  "subjects": [
+    "Mathematics",
+    "Reasoning",
+    "English",
+    "History",
+    "Geography",
+    "GK & Polity",
+    "General Science"
+  ],
+  "exams": {
+    "all": {
+      "label": "All Exams Mixed (75 MCQs)",
+      "pattern_note": "75 MCQs • 60 Mins • +1 / -0.25 Negative Marking",
+      "time_limit_minutes": 60,
+      "marks_per_q": 1.0,
+      "negative_mark": 0.25,
+      "total_questions": 75,
+      "max_marks": 75.0,
+      "questions": [
+        {
+          "subject": "General Science",
+          "question": "Which polymer is used in making non-stick cookware coatings?",
+          "options": [
+            "PVC",
+            "Nylon-6,6",
+            "Bakelite",
+            "Teflon (PTFE)"
+          ],
+          "answer": 3,
+          "explanation": "Polytetrafluoroethylene (Teflon) is used for non-stick cookware.",
+          "id": 1
+        },
+        {
+          "subject": "Geography",
+          "question": "Which soil is most suitable for cotton cultivation in India?",
+          "options": [
+            "Red Soil",
+            "Alluvial Soil",
+            "Laterite Soil",
+            "Black Soil (Regur)"
+          ],
+          "answer": 3,
+          "explanation": "Black Regur soil retains moisture well for cotton.",
+          "id": 2
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which body replaced the Planning Commission in India in 2015?",
+          "options": [
+            "NABARD",
+            "NITI Aayog",
+            "SEBI",
+            "Finance Commission"
+          ],
+          "answer": 1,
+          "explanation": "NITI Aayog was formed on 1 January 2015.",
+          "id": 3
+        },
+        {
+          "subject": "General Science",
+          "question": "Which blood vessel carries oxygenated blood from lungs to heart?",
+          "options": [
+            "Pulmonary Artery",
+            "Aorta",
+            "Vena Cava",
+            "Pulmonary Vein"
+          ],
+          "answer": 3,
+          "explanation": "Pulmonary veins carry oxygenated blood to the left atrium.",
+          "id": 4
+        },
+        {
+          "subject": "Geography",
+          "question": "Which is the largest river island in the world, located in Assam?",
+          "options": [
+            "Sagar",
+            "Majuli",
+            "Diu",
+            "Umananda"
+          ],
+          "answer": 1,
+          "explanation": "Majuli on the Brahmaputra is the world's largest river island.",
+          "id": 5
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the chemical formula of Baking Soda?",
+          "options": [
+            "NaHCO3",
+            "NaOH",
+            "CaOCl2",
+            "Na2CO3"
+          ],
+          "answer": 0,
+          "explanation": "Sodium Bicarbonate (NaHCO3).",
+          "id": 6
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Article empowers the President to declare a National Emergency?",
+          "options": [
+            "Article 352",
+            "Article 356",
+            "Article 360",
+            "Article 370"
+          ],
+          "answer": 0,
+          "explanation": "Article 352 deals with National Emergency.",
+          "id": 7
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Amendment lowered the voting age from 21 to 18 years?",
+          "options": [
+            "61st Amendment",
+            "44th Amendment",
+            "73rd Amendment",
+            "42nd Amendment"
+          ],
+          "answer": 0,
+          "explanation": "The 61st Amendment Act, 1988 lowered voting age to 18.",
+          "id": 8
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which colour on the Indian National Flag stands for courage and sacrifice?",
+          "options": [
+            "Navy Blue",
+            "Saffron (Kesari)",
+            "Green",
+            "White"
+          ],
+          "answer": 1,
+          "explanation": "Saffron represents strength, courage, and sacrifice.",
+          "id": 9
+        },
+        {
+          "subject": "General Science",
+          "question": "Which acid is present in human stomach (gastric juice) to aid digestion?",
+          "options": [
+            "Acetic Acid",
+            "Nitric Acid",
+            "Sulphuric Acid",
+            "Hydrochloric Acid (HCl)"
+          ],
+          "answer": 3,
+          "explanation": "HCl kills bacteria and activates pepsinogen in the stomach.",
+          "id": 10
+        },
+        {
+          "subject": "History",
+          "question": "The Permanent Settlement of Bengal (1793) was introduced by:",
+          "options": [
+            "Lord Dalhousie",
+            "Lord Wellesley",
+            "Lord Cornwallis",
+            "Robert Clive"
+          ],
+          "answer": 2,
+          "explanation": "Lord Cornwallis introduced Permanent Settlement in 1793.",
+          "id": 11
+        },
+        {
+          "subject": "Geography",
+          "question": "Hirakud Dam is built across which river?",
+          "options": [
+            "Krishna",
+            "Narmada",
+            "Godavari",
+            "Mahanadi"
+          ],
+          "answer": 3,
+          "explanation": "Hirakud Dam in Odisha is across the Mahanadi River.",
+          "id": 12
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the unit of Electrical Resistance?",
+          "options": [
+            "Ampere",
+            "Farad",
+            "Ohm",
+            "Volt"
+          ],
+          "answer": 2,
+          "explanation": "Electrical resistance is measured in Ohms.",
+          "id": 13
+        },
+        {
+          "subject": "Geography",
+          "question": "Which state has the longest coastline in India?",
+          "options": [
+            "Maharashtra",
+            "Andhra Pradesh",
+            "Tamil Nadu",
+            "Gujarat"
+          ],
+          "answer": 3,
+          "explanation": "Gujarat has the longest coastline (~1,600 km).",
+          "id": 14
+        },
+        {
+          "subject": "General Science",
+          "question": "Brass is an alloy of:",
+          "options": [
+            "Copper and Tin",
+            "Copper and Zinc",
+            "Lead and Tin",
+            "Iron and Carbon"
+          ],
+          "answer": 1,
+          "explanation": "Brass is made of Copper and Zinc.",
+          "id": 15
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Who is known as the 'Father of the Indian Constitution'?",
+          "options": [
+            "Dr. Rajendra Prasad",
+            "Jawaharlal Nehru",
+            "Dr. B.R. Ambedkar",
+            "B.N. Rau"
+          ],
+          "answer": 2,
+          "explanation": "Dr. B.R. Ambedkar chaired the Drafting Committee.",
+          "id": 16
+        },
+        {
+          "subject": "General Science",
+          "question": "Which lens is used to correct Myopia (short-sightedness)?",
+          "options": [
+            "Bifocal Lens",
+            "Cylindrical Lens",
+            "Convex Lens",
+            "Concave Lens"
+          ],
+          "answer": 3,
+          "explanation": "A diverging concave lens corrects myopia.",
+          "id": 17
+        },
+        {
+          "subject": "Geography",
+          "question": "Which line demarcates the boundary between India and China (Eastern Sector)?",
+          "options": [
+            "Durand Line",
+            "Radcliffe Line",
+            "Line of Control",
+            "McMahon Line"
+          ],
+          "answer": 3,
+          "explanation": "The McMahon Line (1914) demarcates Arunachal Pradesh/India and Tibet/China.",
+          "id": 18
+        },
+        {
+          "subject": "Geography",
+          "question": "Indian Standard Time (IST) is based on which longitude?",
+          "options": [
+            "80°00' E",
+            "90°00' E",
+            "82°30' E",
+            "75°30' E"
+          ],
+          "answer": 2,
+          "explanation": "IST is based on 82.5° E longitude.",
+          "id": 19
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "When was the first passenger train in India run (between Bombay and Thane)?",
+          "options": [
+            "16 April 1853",
+            "1 January 1851",
+            "26 January 1857",
+            "15 August 1854"
+          ],
+          "answer": 0,
+          "explanation": "The first passenger train ran 34 km from Bori Bunder (Bombay) to Thane on 16 April 1853.",
+          "id": 20
+        },
+        {
+          "subject": "General Science",
+          "question": "Which mirror is used as a rear-view mirror in vehicles?",
+          "options": [
+            "Plane Mirror",
+            "Convex Mirror",
+            "Parabolic Mirror",
+            "Concave Mirror"
+          ],
+          "answer": 1,
+          "explanation": "Convex mirrors give a wider field of view.",
+          "id": 21
+        },
+        {
+          "subject": "History",
+          "question": "Which Gupta ruler is known as the 'Napoleon of India'?",
+          "options": [
+            "Skandagupta",
+            "Samudragupta",
+            "Chandragupta II",
+            "Chandragupta I"
+          ],
+          "answer": 1,
+          "explanation": "V.A. Smith called Samudragupta the 'Napoleon of India'.",
+          "id": 22
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the SI unit of Electric Current?",
+          "options": [
+            "Volt",
+            "Ampere",
+            "Ohm",
+            "Watt"
+          ],
+          "answer": 1,
+          "explanation": "Ampere (A) is the SI unit of electric current.",
+          "id": 23
+        },
+        {
+          "subject": "Geography",
+          "question": "Which wind system brings the majority of rainfall to India?",
+          "options": [
+            "South-West Monsoon",
+            "Western Disturbances",
+            "North-East Monsoon",
+            "Trade Winds"
+          ],
+          "answer": 0,
+          "explanation": "South-West Monsoon brings ~75% of India's annual rainfall.",
+          "id": 24
+        },
+        {
+          "subject": "History",
+          "question": "Who founded the 'Brahmo Samaj' in 1828?",
+          "options": [
+            "Swami Vivekananda",
+            "Dayananda Saraswati",
+            "Ishwar Chandra Vidyasagar",
+            "Raja Ram Mohan Roy"
+          ],
+          "answer": 3,
+          "explanation": "Raja Ram Mohan Roy founded the Brahmo Samaj in Calcutta in 1828.",
+          "id": 25
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "The 'Anti-Defection Law' is contained in which Schedule of the Indian Constitution?",
+          "options": [
+            "Eighth Schedule",
+            "Eleventh Schedule",
+            "Tenth Schedule",
+            "Ninth Schedule"
+          ],
+          "answer": 2,
+          "explanation": "Added by the 52nd Amendment Act, 1985, the Tenth Schedule deals with anti-defection.",
+          "id": 26
+        },
+        {
+          "subject": "Geography",
+          "question": "Chilika Lake, India's largest brackish water lagoon, is in:",
+          "options": [
+            "Kerala",
+            "West Bengal",
+            "Andhra Pradesh",
+            "Odisha"
+          ],
+          "answer": 3,
+          "explanation": "Chilika Lake is in Odisha.",
+          "id": 27
+        },
+        {
+          "subject": "Geography",
+          "question": "Which river is known as the 'Sorrow of Bengal'?",
+          "options": [
+            "Hooghly",
+            "Teesta",
+            "Damodar",
+            "Kosi"
+          ],
+          "answer": 2,
+          "explanation": "Damodar River was historically called Sorrow of Bengal.",
+          "id": 28
+        },
+        {
+          "subject": "History",
+          "question": "Who founded the 'Forward Bloc' in 1939?",
+          "options": [
+            "Bhagat Singh",
+            "Subhas Chandra Bose",
+            "Jawaharlal Nehru",
+            "Chittaranjan Das"
+          ],
+          "answer": 1,
+          "explanation": "Subhas Chandra Bose founded the All India Forward Bloc in 1939.",
+          "id": 29
+        },
+        {
+          "subject": "General Science",
+          "question": "Which organelle is called the 'Powerhouse of the Cell'?",
+          "options": [
+            "Golgi Body",
+            "Mitochondria",
+            "Ribosome",
+            "Nucleus"
+          ],
+          "answer": 1,
+          "explanation": "Mitochondria generate ATP.",
+          "id": 30
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Find the difference between Compound Interest and Simple Interest on Rs 3200 at 5% per annum for 2 years.",
+          "options": [
+            "14 Rs",
+            "8 Rs",
+            "23 Rs",
+            "4 Rs"
+          ],
+          "answer": 1,
+          "explanation": "2-year CI - SI = P × (R/100)² = 3200 × (5/100)² = Rs 8.",
+          "id": 31
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A 200 m long train running at 108 km/hr crosses a 220 m long bridge. How much time will it take?",
+          "options": [
+            "19 sec",
+            "14 sec",
+            "17 sec",
+            "20 sec"
+          ],
+          "answer": 1,
+          "explanation": "Speed = 30 m/s. Total distance = 420 m. Time = 14 sec.",
+          "id": 32
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A boat's speed in still water is 15 km/hr and the stream's speed is 3 km/hr. How far will it travel upstream in 4 hours?",
+          "options": [
+            "58 km",
+            "54 km",
+            "56 km",
+            "48 km"
+          ],
+          "answer": 3,
+          "explanation": "Upstream speed = 15 - 3 = 12 km/hr. Distance = 48 km.",
+          "id": 33
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Pipe A can fill a tank in 15 hours and Pipe B can empty it in 30 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+          "options": [
+            "45 hrs",
+            "30 hrs",
+            "25 hrs",
+            "24 hrs"
+          ],
+          "answer": 1,
+          "explanation": "Net rate = 1/15 - 1/30 = 1/30 per hour -> 30 hours.",
+          "id": 34
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Two successive discounts of 15% and 20% are equivalent to a single discount of:",
+          "options": [
+            "32%",
+            "36%",
+            "24%",
+            "38%"
+          ],
+          "answer": 0,
+          "explanation": "Equivalent discount = 15 + 20 - (15×20)/100 = 32%.",
+          "id": 35
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If x + (1/x) = 14, find the value of x² + (1/x²).",
+          "options": [
+            "194",
+            "188",
+            "195",
+            "197"
+          ],
+          "answer": 0,
+          "explanation": "x² + 1/x² = k² - 2 = 14² - 2 = 194.",
+          "id": 36
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A shopkeeper marks an article at Rs 750 (cost price Rs 600) and gives a discount of 10%. Find his profit percentage.",
+          "options": [
+            "24%",
+            "15%",
+            "12%",
+            "6%"
+          ],
+          "answer": 2,
+          "explanation": "SP = Rs 675. Profit% = ((675-600)/600)×100 = 12%.",
+          "id": 37
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The present ages of A and B are in the ratio 2:3. After 8 years, the sum of their ages will be 41 years. What is A's present age?",
+          "options": [
+            "20 yrs",
+            "16 yrs",
+            "18 yrs",
+            "10 yrs"
+          ],
+          "answer": 3,
+          "explanation": "(2x + 8) + (3x + 8) = 41 => A's age = 10 yrs.",
+          "id": 38
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The HCF and LCM of two numbers are 15 and 300 respectively. If one number is 60, find the other number.",
+          "options": [
+            "75",
+            "72",
+            "81",
+            "79"
+          ],
+          "answer": 0,
+          "explanation": "Other number = (15 × 300) / 60 = 75.",
+          "id": 39
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If the price of sugar increases by 20%, by what percentage must a family reduce its consumption so that expenditure remains unchanged?",
+          "options": [
+            "28.67%",
+            "16.67%",
+            "26.67%",
+            "12.67%"
+          ],
+          "answer": 1,
+          "explanation": "Reduction % = [20 / (100 + 20)] × 100 = 16.67%.",
+          "id": 40
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A car travels from A to B at 30 km/hr and returns from B to A at 60 km/hr. Find the average speed for the whole journey.",
+          "options": [
+            "43 km/hr",
+            "34 km/hr",
+            "37 km/hr",
+            "40 km/hr"
+          ],
+          "answer": 3,
+          "explanation": "Average Speed = (2 × 30 × 60) / (30 + 60) = 40 km/hr.",
+          "id": 41
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Find the difference between Compound Interest and Simple Interest on Rs 4800 at 5% per annum for 2 years.",
+          "options": [
+            "18 Rs",
+            "6 Rs",
+            "12 Rs",
+            "9 Rs"
+          ],
+          "answer": 2,
+          "explanation": "2-year CI - SI = P × (R/100)² = 4800 × (5/100)² = Rs 12.",
+          "id": 42
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A 150 m long train running at 72 km/hr crosses a 330 m long bridge. How much time will it take?",
+          "options": [
+            "36 sec",
+            "39 sec",
+            "24 sec",
+            "27 sec"
+          ],
+          "answer": 2,
+          "explanation": "Speed = 20 m/s. Total distance = 480 m. Time = 24 sec.",
+          "id": 43
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A boat's speed in still water is 18 km/hr and the stream's speed is 2 km/hr. How far will it travel upstream in 2 hours?",
+          "options": [
+            "32 km",
+            "40 km",
+            "34 km",
+            "28 km"
+          ],
+          "answer": 0,
+          "explanation": "Upstream speed = 18 - 2 = 16 km/hr. Distance = 32 km.",
+          "id": 44
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Pipe A can fill a tank in 10 hours and Pipe B can empty it in 20 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+          "options": [
+            "24 hrs",
+            "20 hrs",
+            "28 hrs",
+            "35 hrs"
+          ],
+          "answer": 1,
+          "explanation": "Net rate = 1/10 - 1/20 = 1/20 per hour -> 20 hours.",
+          "id": 45
+        },
+        {
+          "subject": "Reasoning",
+          "question": "If '+' means '×', '×' means '-', '-' means '÷', and '÷' means '+', then find: 8 + 4 × 6 - 2 ÷ 3",
+          "options": [
+            "32",
+            "28",
+            "30",
+            "35"
+          ],
+          "answer": 0,
+          "explanation": "8 × 4 - 6 ÷ 2 + 3 = 32 - 3 + 3 = 32.",
+          "id": 46
+        },
+        {
+          "subject": "Reasoning",
+          "question": "A is taller than B, C is shorter than A, D is taller than E but shorter than B. Who is the tallest?",
+          "options": [
+            "D",
+            "B",
+            "C",
+            "A"
+          ],
+          "answer": 3,
+          "explanation": "A > B > D > E and A > C, so A is definitely the tallest.",
+          "id": 47
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the missing term: AZ, BY, CX, DW, ?",
+          "options": [
+            "FU",
+            "EV",
+            "EU",
+            "EW"
+          ],
+          "answer": 1,
+          "explanation": "First letter +1 (A,B,C,D,E); Second letter -1 (Z,Y,X,W,V) -> EV.",
+          "id": 48
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Ravi walks 10 m North, turns right and walks 10 m, then turns right and walks 10 m. Which direction is he facing now?",
+          "options": [
+            "West",
+            "North",
+            "South",
+            "East"
+          ],
+          "answer": 2,
+          "explanation": "North -> Right (East) -> Right (South).",
+          "id": 49
+        },
+        {
+          "subject": "Reasoning",
+          "question": "If 'WATER' is coded as 'YCVGT', how is 'FIRE' coded in the same language?",
+          "options": [
+            "HKTG",
+            "GJTG",
+            "GJSF",
+            "HKUF"
+          ],
+          "answer": 0,
+          "explanation": "Each letter shifts by +2: F(+2)=H, I(+2)=K, R(+2)=T, E(+2)=G -> HKTG.",
+          "id": 50
+        },
+        {
+          "subject": "Reasoning",
+          "question": "If South-East becomes North, North-East becomes West, then West becomes:",
+          "options": [
+            "North-West",
+            "South-East",
+            "South-West",
+            "North-East"
+          ],
+          "answer": 1,
+          "explanation": "Each direction rotates 135° clockwise; West + 135° clockwise = South-East.",
+          "id": 51
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Which word CANNOT be formed using the letters of 'CONSTITUTION'?",
+          "options": [
+            "STATION",
+            "COUNT",
+            "NOON",
+            "TUITION"
+          ],
+          "answer": 0,
+          "explanation": "'STATION' requires the letter 'A', which is not in 'CONSTITUTION'.",
+          "id": 52
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Complete the analogy: 8 : 64 :: 12 : ?",
+          "options": [
+            "156",
+            "144",
+            "120",
+            "132"
+          ],
+          "answer": 1,
+          "explanation": "Square relationship: 8² = 64, 12² = 144.",
+          "id": 53
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the odd one out: Mercury, Venus, Moon, Mars",
+          "options": [
+            "Moon",
+            "Mars",
+            "Mercury",
+            "Venus"
+          ],
+          "answer": 0,
+          "explanation": "Moon is a natural satellite; the others are planets.",
+          "id": 54
+        },
+        {
+          "subject": "Reasoning",
+          "question": "In a row of 40 students, Priya is 15th from the left end. What is her rank from the right end?",
+          "options": [
+            "26th",
+            "27th",
+            "25th",
+            "24th"
+          ],
+          "answer": 0,
+          "explanation": "Rank from right = Total - Rank from left + 1 = 40 - 15 + 1 = 26th.",
+          "id": 55
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the missing number: 3, 7, 15, 31, 63, ?",
+          "options": [
+            "129",
+            "128",
+            "125",
+            "127"
+          ],
+          "answer": 3,
+          "explanation": "Pattern: ×2 + 1. 63 × 2 + 1 = 127.",
+          "id": 56
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Statements: All pens are books. All books are papers. Conclusion: All pens are papers.",
+          "options": [
+            "Definitely False",
+            "Partially True",
+            "Definitely True",
+            "Cannot be determined"
+          ],
+          "answer": 2,
+          "explanation": "Since Pens ⊂ Books ⊂ Papers, All pens are definitely papers.",
+          "id": 57
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Pointing to a photograph, a man said, 'I have no brother or sister, but that man's father is my father's son.' Whose photograph was it?",
+          "options": [
+            "His father's",
+            "His own",
+            "His nephew's",
+            "His son's"
+          ],
+          "answer": 3,
+          "explanation": "'My father's son' (with no brother/sister) = the speaker himself. So that man's father = speaker -> his son.",
+          "id": 58
+        },
+        {
+          "subject": "Reasoning",
+          "question": "A clock shows 3:00. What is the angle between the hour hand and the minute hand?",
+          "options": [
+            "120°",
+            "90°",
+            "75°",
+            "60°"
+          ],
+          "answer": 1,
+          "explanation": "At 3:00, the hands are 3 divisions apart: 3 × 30° = 90°.",
+          "id": 59
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the odd one out: Triangle, Square, Rectangle, Cube",
+          "options": [
+            "Cube",
+            "Square",
+            "Triangle",
+            "Rectangle"
+          ],
+          "answer": 0,
+          "explanation": "Cube is a 3D solid figure; the others are 2D plane figures.",
+          "id": 60
+        },
+        {
+          "subject": "English",
+          "question": "One-word substitution for 'A place where birds are kept':",
+          "options": [
+            "Apiary",
+            "Aviary",
+            "Aquarium",
+            "Sanctuary"
+          ],
+          "answer": 1,
+          "explanation": "Aviary = birds; Apiary = bees.",
+          "id": 61
+        },
+        {
+          "subject": "English",
+          "question": "What is the meaning of the idiom 'A blessing in disguise'?",
+          "options": [
+            "An unexpected danger",
+            "A religious ceremony",
+            "A hidden curse",
+            "A good thing that seemed bad at first"
+          ],
+          "answer": 3,
+          "explanation": "It refers to an apparent misfortune that eventually has good results.",
+          "id": 62
+        },
+        {
+          "subject": "English",
+          "question": "Meaning of the idiom 'Break a leg':",
+          "options": [
+            "Good luck",
+            "Run away",
+            "Give up",
+            "Get injured"
+          ],
+          "answer": 0,
+          "explanation": "'Break a leg' is a theatrical idiom meaning 'Good luck'.",
+          "id": 63
+        },
+        {
+          "subject": "English",
+          "question": "One-word substitution for 'Murder of a king':",
+          "options": [
+            "Patricide",
+            "Regicide",
+            "Homicide",
+            "Fratricide"
+          ],
+          "answer": 1,
+          "explanation": "Regicide = killing of a king; Patricide = father; Fratricide = brother.",
+          "id": 64
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correctly spelt word:",
+          "options": [
+            "Acomodate",
+            "Acommodate",
+            "Accommodate",
+            "Accomodate"
+          ],
+          "answer": 2,
+          "explanation": "'Accommodate' has double 'c' and double 'm'.",
+          "id": 65
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct synonym of 'PRUDENT':",
+          "options": [
+            "Reckless",
+            "Hasty",
+            "Foolish",
+            "Wise"
+          ],
+          "answer": 3,
+          "explanation": "'Prudent' means acting with or showing care and thought for the future.",
+          "id": 66
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct antonym of 'BENEVOLENT':",
+          "options": [
+            "Generous",
+            "Compassionate",
+            "Malevolent",
+            "Kind"
+          ],
+          "answer": 2,
+          "explanation": "'Benevolent' means well-meaning and kindly; 'Malevolent' means wishing evil to others.",
+          "id": 67
+        },
+        {
+          "subject": "English",
+          "question": "One-word substitution for 'Murder of a king':",
+          "options": [
+            "Patricide",
+            "Regicide",
+            "Fratricide",
+            "Homicide"
+          ],
+          "answer": 1,
+          "explanation": "Regicide = killing of a king; Patricide = father; Fratricide = brother.",
+          "id": 68
+        },
+        {
+          "subject": "English",
+          "question": "One-word substitution for 'A speech delivered without previous preparation':",
+          "options": [
+            "Maiden",
+            "Epilogue",
+            "Monologue",
+            "Extempore"
+          ],
+          "answer": 3,
+          "explanation": "An extempore speech is spoken or done without preparation.",
+          "id": 69
+        },
+        {
+          "subject": "English",
+          "question": "Fill in the blank: Neither Ram nor his friends _____ present today.",
+          "options": [
+            "were",
+            "was",
+            "is",
+            "has"
+          ],
+          "answer": 0,
+          "explanation": "With 'Neither...nor', the verb agrees with the nearer subject ('friends' -> plural 'were').",
+          "id": 70
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct antonym of 'OPTIMISTIC':",
+          "options": [
+            "Cheerful",
+            "Hopeful",
+            "Confident",
+            "Pessimistic"
+          ],
+          "answer": 3,
+          "explanation": "'Pessimistic' is the direct opposite of 'Optimistic'.",
+          "id": 71
+        },
+        {
+          "subject": "English",
+          "question": "One-word substitution for 'A person who knows many languages':",
+          "options": [
+            "Orator",
+            "Lexicographer",
+            "Polyglot",
+            "Linguist"
+          ],
+          "answer": 2,
+          "explanation": "A polyglot is someone who speaks or uses several languages.",
+          "id": 72
+        },
+        {
+          "subject": "English",
+          "question": "Fill in the blank: He is senior _____ me by two years.",
+          "options": [
+            "with",
+            "than",
+            "from",
+            "to"
+          ],
+          "answer": 3,
+          "explanation": "Latin comparatives like senior, junior, superior, inferior take 'to', not 'than'.",
+          "id": 73
+        },
+        {
+          "subject": "English",
+          "question": "Fill in the blank: She is afraid _____ spiders.",
+          "options": [
+            "with",
+            "at",
+            "of",
+            "from"
+          ],
+          "answer": 2,
+          "explanation": "The adjective 'afraid' is always followed by the preposition 'of'.",
+          "id": 74
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correctly spelt word:",
+          "options": [
+            "Accomodate",
+            "Acommodate",
+            "Acomodate",
+            "Accommodate"
+          ],
+          "answer": 3,
+          "explanation": "'Accommodate' has double 'c' and double 'm'.",
+          "id": 75
+        }
+      ]
+    },
+    "psc": {
+      "label": "WBPSC Clerkship / Prelims Pattern",
+      "pattern_note": "75 MCQs • 65 Mins • +1 / -0.25 Negative Marking (GS 30 + Math 23 + Eng 22)",
+      "time_limit_minutes": 65,
+      "marks_per_q": 1.0,
+      "negative_mark": 0.25,
+      "total_questions": 75,
+      "max_marks": 75.0,
+      "questions": [
+        {
+          "subject": "GK & Polity",
+          "question": "The 'Anti-Defection Law' is contained in which Schedule of the Indian Constitution?",
+          "options": [
+            "Ninth Schedule",
+            "Eleventh Schedule",
+            "Eighth Schedule",
+            "Tenth Schedule"
+          ],
+          "answer": 3,
+          "explanation": "Added by the 52nd Amendment Act, 1985, the Tenth Schedule deals with anti-defection.",
+          "id": 1
+        },
+        {
+          "subject": "Geography",
+          "question": "Which wind system brings the majority of rainfall to India?",
+          "options": [
+            "Western Disturbances",
+            "North-East Monsoon",
+            "Trade Winds",
+            "South-West Monsoon"
+          ],
+          "answer": 3,
+          "explanation": "South-West Monsoon brings ~75% of India's annual rainfall.",
+          "id": 2
+        },
+        {
+          "subject": "History",
+          "question": "Who was the founder of the 'Tattwabodhini Sabha' in 1839?",
+          "options": [
+            "Keshab Chandra Sen",
+            "Debendranath Tagore",
+            "Akshay Kumar Datta",
+            "Raja Ram Mohan Roy"
+          ],
+          "answer": 1,
+          "explanation": "Debendranath Tagore established Tattwabodhini Sabha in Calcutta in 1839.",
+          "id": 3
+        },
+        {
+          "subject": "Geography",
+          "question": "Which ocean current is a cold current?",
+          "options": [
+            "Humboldt (Peru) Current",
+            "Kuroshio Current",
+            "Agulhas Current",
+            "Gulf Stream"
+          ],
+          "answer": 0,
+          "explanation": "The Humboldt (Peru) Current flows northward along South America's west coast and is cold.",
+          "id": 4
+        },
+        {
+          "subject": "History",
+          "question": "The 'Quit India Movement' was launched in which year?",
+          "options": [
+            "1920",
+            "1930",
+            "1942",
+            "1945"
+          ],
+          "answer": 2,
+          "explanation": "Mahatma Gandhi launched the Quit India Movement on 8 August 1942.",
+          "id": 5
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Right to Education (Article 21A) covers children aged:",
+          "options": [
+            "6 to 14 years",
+            "6 to 18 years",
+            "3 to 14 years",
+            "5 to 12 years"
+          ],
+          "answer": 0,
+          "explanation": "Added by the 86th Amendment Act, 2002.",
+          "id": 6
+        },
+        {
+          "subject": "History",
+          "question": "Who wrote the famous book 'Anandamath'?",
+          "options": [
+            "Bankim Chandra Chattopadhyay",
+            "Rabindranath Tagore",
+            "Sarat Chandra Chattopadhyay",
+            "Dinabandhu Mitra"
+          ],
+          "answer": 0,
+          "explanation": "Bankim Chandra Chattopadhyay wrote Anandamath (1882).",
+          "id": 7
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Who was the Chairman of the 'States Reorganisation Commission' (1953)?",
+          "options": [
+            "H.N. Kunzru",
+            "K.M. Panikkar",
+            "Sardar Patel",
+            "Fazl Ali"
+          ],
+          "answer": 3,
+          "explanation": "Justice Fazl Ali chaired the States Reorganisation Commission (with Panikkar and Kunzru).",
+          "id": 8
+        },
+        {
+          "subject": "History",
+          "question": "Which Act introduced the principle of indirect election in British India for the first time?",
+          "options": [
+            "Government of India Act, 1919",
+            "Indian Councils Act, 1892",
+            "Indian Councils Act, 1909",
+            "Charter Act, 1853"
+          ],
+          "answer": 1,
+          "explanation": "The Indian Councils Act, 1892 introduced indirect elections and allowed budget discussion.",
+          "id": 9
+        },
+        {
+          "subject": "Geography",
+          "question": "Which river originates from the Khamarpat hill of Chota Nagpur Plateau in Jharkhand?",
+          "options": [
+            "Rupnarayan",
+            "Damodar",
+            "Subarnarekha",
+            "Mayurakshi"
+          ],
+          "answer": 1,
+          "explanation": "The Damodar River originates in Latehar district of the Chota Nagpur Plateau.",
+          "id": 10
+        },
+        {
+          "subject": "Geography",
+          "question": "Which soil is most suitable for cotton cultivation in India?",
+          "options": [
+            "Red Soil",
+            "Alluvial Soil",
+            "Black Soil (Regur)",
+            "Laterite Soil"
+          ],
+          "answer": 2,
+          "explanation": "Black Regur soil retains moisture well for cotton.",
+          "id": 11
+        },
+        {
+          "subject": "General Science",
+          "question": "Which organelle is called the 'Powerhouse of the Cell'?",
+          "options": [
+            "Golgi Body",
+            "Ribosome",
+            "Nucleus",
+            "Mitochondria"
+          ],
+          "answer": 3,
+          "explanation": "Mitochondria generate ATP.",
+          "id": 12
+        },
+        {
+          "subject": "Geography",
+          "question": "Which river is known as 'Dakshin Ganga'?",
+          "options": [
+            "Godavari",
+            "Kaveri",
+            "Krishna",
+            "Mahanadi"
+          ],
+          "answer": 0,
+          "explanation": "Godavari is the largest peninsular river.",
+          "id": 13
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Finance Commission recommended raising states' share in central taxes from 32% to 42%?",
+          "options": [
+            "14th Finance Commission",
+            "13th Finance Commission",
+            "12th Finance Commission",
+            "15th Finance Commission"
+          ],
+          "answer": 0,
+          "explanation": "The 14th Finance Commission chaired by Y.V. Reddy increased vertical devolution to 42%.",
+          "id": 14
+        },
+        {
+          "subject": "General Science",
+          "question": "Which lens is used to correct Myopia (short-sightedness)?",
+          "options": [
+            "Convex Lens",
+            "Bifocal Lens",
+            "Cylindrical Lens",
+            "Concave Lens"
+          ],
+          "answer": 3,
+          "explanation": "A diverging concave lens corrects myopia.",
+          "id": 15
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the phenomenon of splitting white light into seven colours through a prism called?",
+          "options": [
+            "Interference",
+            "Polarisation",
+            "Dispersion",
+            "Diffraction"
+          ],
+          "answer": 2,
+          "explanation": "Dispersion occurs because different wavelengths refract by different angles through a prism.",
+          "id": 16
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Indian state was the first to implement the Panchayati Raj system in 1959?",
+          "options": [
+            "Rajasthan (Nagaur)",
+            "Andhra Pradesh",
+            "Gujarat",
+            "West Bengal"
+          ],
+          "answer": 0,
+          "explanation": "Rajasthan (Nagaur district) inaugurated Panchayati Raj on 2 October 1959.",
+          "id": 17
+        },
+        {
+          "subject": "Geography",
+          "question": "Which river is known as the 'Sorrow of Bengal'?",
+          "options": [
+            "Damodar",
+            "Hooghly",
+            "Teesta",
+            "Kosi"
+          ],
+          "answer": 0,
+          "explanation": "Damodar River was historically called Sorrow of Bengal.",
+          "id": 18
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Who is known as the 'Father of the Indian Constitution'?",
+          "options": [
+            "Dr. B.R. Ambedkar",
+            "Jawaharlal Nehru",
+            "B.N. Rau",
+            "Dr. Rajendra Prasad"
+          ],
+          "answer": 0,
+          "explanation": "Dr. B.R. Ambedkar chaired the Drafting Committee.",
+          "id": 19
+        },
+        {
+          "subject": "General Science",
+          "question": "Which blood cells are responsible for immunity and fighting infections?",
+          "options": [
+            "Erythrocytes (RBC)",
+            "Thrombocytes (Platelets)",
+            "Plasma",
+            "Leukocytes (WBC)"
+          ],
+          "answer": 3,
+          "explanation": "White Blood Cells (Leukocytes) defend the body against pathogens.",
+          "id": 20
+        },
+        {
+          "subject": "History",
+          "question": "In which year was the 'Anushilan Samiti' founded in Calcutta by Pramathanath Mitra?",
+          "options": [
+            "1902",
+            "1911",
+            "1907",
+            "1905"
+          ],
+          "answer": 0,
+          "explanation": "Anushilan Samiti was founded on 24 March 1902 in Calcutta.",
+          "id": 21
+        },
+        {
+          "subject": "History",
+          "question": "Which ruler of Bengal shifted the capital from Dhaka to Murshidabad?",
+          "options": [
+            "Siraj-ud-Daulah",
+            "Shuja-ud-Din",
+            "Murshid Quli Khan",
+            "Alivardi Khan"
+          ],
+          "answer": 2,
+          "explanation": "Murshid Quli Khan shifted the Diwani and capital from Dhaka to Murshidabad in 1704.",
+          "id": 22
+        },
+        {
+          "subject": "Geography",
+          "question": "The 'Ten Degree Channel' separates:",
+          "options": [
+            "Minicoy and Lakshadweep",
+            "India and Sri Lanka",
+            "South Andaman and Little Andaman",
+            "Little Andaman and Car Nicobar"
+          ],
+          "answer": 3,
+          "explanation": "The Ten Degree Channel separates the Andaman Islands from the Nicobar Islands.",
+          "id": 23
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Amendment lowered the voting age from 21 to 18 years?",
+          "options": [
+            "73rd Amendment",
+            "42nd Amendment",
+            "61st Amendment",
+            "44th Amendment"
+          ],
+          "answer": 2,
+          "explanation": "The 61st Amendment Act, 1988 lowered voting age to 18.",
+          "id": 24
+        },
+        {
+          "subject": "History",
+          "question": "The 'Communal Award' of August 1932 was announced by which British Prime Minister?",
+          "options": [
+            "Ramsay MacDonald",
+            "Winston Churchill",
+            "Stanley Baldwin",
+            "Clement Attlee"
+          ],
+          "answer": 0,
+          "explanation": "British PM Ramsay MacDonald announced the Communal Award on 16 August 1932.",
+          "id": 25
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the unit of Electrical Resistance?",
+          "options": [
+            "Ohm",
+            "Ampere",
+            "Farad",
+            "Volt"
+          ],
+          "answer": 0,
+          "explanation": "Electrical resistance is measured in Ohms.",
+          "id": 26
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the chemical formula of Baking Soda?",
+          "options": [
+            "NaHCO3",
+            "Na2CO3",
+            "NaOH",
+            "CaOCl2"
+          ],
+          "answer": 0,
+          "explanation": "Sodium Bicarbonate (NaHCO3).",
+          "id": 27
+        },
+        {
+          "subject": "General Science",
+          "question": "Which gas is evolved when an acid reacts with a metal carbonate?",
+          "options": [
+            "Nitrogen",
+            "Carbon Dioxide",
+            "Oxygen",
+            "Hydrogen"
+          ],
+          "answer": 1,
+          "explanation": "Acid + Metal Carbonate -> Salt + Water + Carbon Dioxide (CO2).",
+          "id": 28
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the functional unit of the human kidney?",
+          "options": [
+            "Nephron",
+            "Neuron",
+            "Alveolus",
+            "Glomerulus"
+          ],
+          "answer": 0,
+          "explanation": "Each human kidney contains about 1 million nephrons that filter blood to form urine.",
+          "id": 29
+        },
+        {
+          "subject": "General Science",
+          "question": "Which hormone regulates the blood sugar level in the human body?",
+          "options": [
+            "Thyroxine",
+            "Estrogen",
+            "Insulin",
+            "Adrenaline"
+          ],
+          "answer": 2,
+          "explanation": "Insulin secreted by pancreatic beta cells lowers blood glucose levels.",
+          "id": 30
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Find the difference between Compound Interest and Simple Interest on Rs 200 at 20% per annum for 2 years.",
+          "options": [
+            "13 Rs",
+            "23 Rs",
+            "6 Rs",
+            "8 Rs"
+          ],
+          "answer": 3,
+          "explanation": "2-year CI - SI = P × (R/100)² = 200 × (20/100)² = Rs 8.",
+          "id": 31
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A 240 m long train running at 108 km/hr crosses a 510 m long bridge. How much time will it take?",
+          "options": [
+            "25 sec",
+            "37 sec",
+            "28 sec",
+            "15 sec"
+          ],
+          "answer": 0,
+          "explanation": "Speed = 30 m/s. Total distance = 750 m. Time = 25 sec.",
+          "id": 32
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A boat's speed in still water is 22 km/hr and the stream's speed is 4 km/hr. How far will it travel upstream in 3 hours?",
+          "options": [
+            "66 km",
+            "54 km",
+            "60 km",
+            "49 km"
+          ],
+          "answer": 1,
+          "explanation": "Upstream speed = 22 - 4 = 18 km/hr. Distance = 54 km.",
+          "id": 33
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Pipe A can fill a tank in 12 hours and Pipe B can empty it in 24 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+          "options": [
+            "39 hrs",
+            "24 hrs",
+            "26 hrs",
+            "36 hrs"
+          ],
+          "answer": 1,
+          "explanation": "Net rate = 1/12 - 1/24 = 1/24 per hour -> 24 hours.",
+          "id": 34
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Two successive discounts of 10% and 15% are equivalent to a single discount of:",
+          "options": [
+            "29.5%",
+            "20.5%",
+            "15.5%",
+            "23.5%"
+          ],
+          "answer": 3,
+          "explanation": "Equivalent discount = 10 + 15 - (10×15)/100 = 23.5%.",
+          "id": 35
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If x + (1/x) = 11, find the value of x² + (1/x²).",
+          "options": [
+            "119",
+            "111",
+            "120",
+            "123"
+          ],
+          "answer": 0,
+          "explanation": "x² + 1/x² = k² - 2 = 11² - 2 = 119.",
+          "id": 36
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A shopkeeper marks an article at Rs 1200 (cost price Rs 800) and gives a discount of 20%. Find his profit percentage.",
+          "options": [
+            "20%",
+            "18%",
+            "17%",
+            "24%"
+          ],
+          "answer": 0,
+          "explanation": "SP = Rs 960. Profit% = ((960-800)/800)×100 = 20%.",
+          "id": 37
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The present ages of A and B are in the ratio 2:3. After 4 years, the sum of their ages will be 43 years. What is A's present age?",
+          "options": [
+            "14 yrs",
+            "11 yrs",
+            "24 yrs",
+            "16 yrs"
+          ],
+          "answer": 0,
+          "explanation": "(2x + 4) + (3x + 4) = 43 => A's age = 14 yrs.",
+          "id": 38
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The HCF and LCM of two numbers are 12 and 144 respectively. If one number is 36, find the other number.",
+          "options": [
+            "48",
+            "56",
+            "49",
+            "38"
+          ],
+          "answer": 0,
+          "explanation": "Other number = (12 × 144) / 36 = 48.",
+          "id": 39
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If the price of sugar increases by 50%, by what percentage must a family reduce its consumption so that expenditure remains unchanged?",
+          "options": [
+            "31.33%",
+            "48.33%",
+            "30.33%",
+            "33.33%"
+          ],
+          "answer": 3,
+          "explanation": "Reduction % = [50 / (100 + 50)] × 100 = 33.33%.",
+          "id": 40
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A car travels from A to B at 20 km/hr and returns from B to A at 30 km/hr. Find the average speed for the whole journey.",
+          "options": [
+            "14 km/hr",
+            "24 km/hr",
+            "19 km/hr",
+            "25 km/hr"
+          ],
+          "answer": 1,
+          "explanation": "Average Speed = (2 × 20 × 30) / (20 + 30) = 24 km/hr.",
+          "id": 41
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Find the difference between Compound Interest and Simple Interest on Rs 1500 at 10% per annum for 2 years.",
+          "options": [
+            "9 Rs",
+            "15 Rs",
+            "14 Rs",
+            "5 Rs"
+          ],
+          "answer": 1,
+          "explanation": "2-year CI - SI = P × (R/100)² = 1500 × (10/100)² = Rs 15.",
+          "id": 42
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A 200 m long train running at 108 km/hr crosses a 160 m long bridge. How much time will it take?",
+          "options": [
+            "11 sec",
+            "6 sec",
+            "12 sec",
+            "17 sec"
+          ],
+          "answer": 2,
+          "explanation": "Speed = 30 m/s. Total distance = 360 m. Time = 12 sec.",
+          "id": 43
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A boat's speed in still water is 20 km/hr and the stream's speed is 2 km/hr. How far will it travel upstream in 4 hours?",
+          "options": [
+            "72 km",
+            "78 km",
+            "77 km",
+            "68 km"
+          ],
+          "answer": 0,
+          "explanation": "Upstream speed = 20 - 2 = 18 km/hr. Distance = 72 km.",
+          "id": 44
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Pipe A can fill a tank in 10 hours and Pipe B can empty it in 15 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+          "options": [
+            "29 hrs",
+            "30 hrs",
+            "32 hrs",
+            "35 hrs"
+          ],
+          "answer": 1,
+          "explanation": "Net rate = 1/10 - 1/15 = 1/30 per hour -> 30 hours.",
+          "id": 45
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Two successive discounts of 25% and 20% are equivalent to a single discount of:",
+          "options": [
+            "46%",
+            "40%",
+            "37%",
+            "45%"
+          ],
+          "answer": 1,
+          "explanation": "Equivalent discount = 25 + 20 - (25×20)/100 = 40%.",
+          "id": 46
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If x + (1/x) = 17, find the value of x² + (1/x²).",
+          "options": [
+            "287",
+            "299",
+            "285",
+            "284"
+          ],
+          "answer": 0,
+          "explanation": "x² + 1/x² = k² - 2 = 17² - 2 = 287.",
+          "id": 47
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A shopkeeper marks an article at Rs 560 (cost price Rs 400) and gives a discount of 25%. Find his profit percentage.",
+          "options": [
+            "15%",
+            "5%",
+            "20%",
+            "1%"
+          ],
+          "answer": 1,
+          "explanation": "SP = Rs 420. Profit% = ((420-400)/400)×100 = 5%.",
+          "id": 48
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The present ages of A and B are in the ratio 3:5. After 6 years, the sum of their ages will be 68 years. What is A's present age?",
+          "options": [
+            "22 yrs",
+            "31 yrs",
+            "21 yrs",
+            "24 yrs"
+          ],
+          "answer": 2,
+          "explanation": "(3x + 6) + (5x + 6) = 68 => A's age = 21 yrs.",
+          "id": 49
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The HCF and LCM of two numbers are 9 and 315 respectively. If one number is 45, find the other number.",
+          "options": [
+            "62",
+            "67",
+            "75",
+            "63"
+          ],
+          "answer": 3,
+          "explanation": "Other number = (9 × 315) / 45 = 63.",
+          "id": 50
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If the price of sugar increases by 60%, by what percentage must a family reduce its consumption so that expenditure remains unchanged?",
+          "options": [
+            "45.5%",
+            "31.5%",
+            "37.5%",
+            "40.5%"
+          ],
+          "answer": 2,
+          "explanation": "Reduction % = [60 / (100 + 60)] × 100 = 37.5%.",
+          "id": 51
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A car travels from A to B at 20 km/hr and returns from B to A at 30 km/hr. Find the average speed for the whole journey.",
+          "options": [
+            "19 km/hr",
+            "36 km/hr",
+            "24 km/hr",
+            "23 km/hr"
+          ],
+          "answer": 2,
+          "explanation": "Average Speed = (2 × 20 × 30) / (20 + 30) = 24 km/hr.",
+          "id": 52
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Find the difference between Compound Interest and Simple Interest on Rs 500 at 10% per annum for 2 years.",
+          "options": [
+            "11 Rs",
+            "17 Rs",
+            "5 Rs",
+            "7 Rs"
+          ],
+          "answer": 2,
+          "explanation": "2-year CI - SI = P × (R/100)² = 500 × (10/100)² = Rs 5.",
+          "id": 53
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct antonym of 'BENEVOLENT':",
+          "options": [
+            "Malevolent",
+            "Compassionate",
+            "Kind",
+            "Generous"
+          ],
+          "answer": 0,
+          "explanation": "'Benevolent' means well-meaning and kindly; 'Malevolent' means wishing evil to others.",
+          "id": 54
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct antonym of 'TRANSPARENT':",
+          "options": [
+            "Opaque",
+            "Lucid",
+            "Visible",
+            "Clear"
+          ],
+          "answer": 0,
+          "explanation": "'Opaque' means not able to be seen through, opposite of transparent.",
+          "id": 55
+        },
+        {
+          "subject": "English",
+          "question": "One-word substitution for 'One who cannot be corrected':",
+          "options": [
+            "Incorrigible",
+            "Infallible",
+            "Inevitable",
+            "Invincible"
+          ],
+          "answer": 0,
+          "explanation": "'Incorrigible' means not able to be corrected or reformed.",
+          "id": 56
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct synonym of 'PRUDENT':",
+          "options": [
+            "Hasty",
+            "Reckless",
+            "Wise",
+            "Foolish"
+          ],
+          "answer": 2,
+          "explanation": "'Prudent' means acting with or showing care and thought for the future.",
+          "id": 57
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct antonym of 'OPTIMISTIC':",
+          "options": [
+            "Cheerful",
+            "Hopeful",
+            "Confident",
+            "Pessimistic"
+          ],
+          "answer": 3,
+          "explanation": "'Pessimistic' is the direct opposite of 'Optimistic'.",
+          "id": 58
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct antonym of 'GENUINE':",
+          "options": [
+            "Authentic",
+            "Sincere",
+            "Real",
+            "Counterfeit"
+          ],
+          "answer": 3,
+          "explanation": "'Counterfeit' means fake or imitation, opposite of genuine.",
+          "id": 59
+        },
+        {
+          "subject": "English",
+          "question": "One-word substitution for 'A person who knows many languages':",
+          "options": [
+            "Lexicographer",
+            "Linguist",
+            "Orator",
+            "Polyglot"
+          ],
+          "answer": 3,
+          "explanation": "A polyglot is someone who speaks or uses several languages.",
+          "id": 60
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct antonym of 'BENEVOLENT':",
+          "options": [
+            "Compassionate",
+            "Kind",
+            "Generous",
+            "Malevolent"
+          ],
+          "answer": 3,
+          "explanation": "'Benevolent' means well-meaning and kindly; 'Malevolent' means wishing evil to others.",
+          "id": 61
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correctly spelt word:",
+          "options": [
+            "Embarasment",
+            "Embarrasment",
+            "Embarassment",
+            "Embarrassment"
+          ],
+          "answer": 3,
+          "explanation": "'Embarrassment' has double 'r' and double 's'.",
+          "id": 62
+        },
+        {
+          "subject": "English",
+          "question": "Fill in the blank: She is afraid _____ spiders.",
+          "options": [
+            "at",
+            "with",
+            "from",
+            "of"
+          ],
+          "answer": 3,
+          "explanation": "The adjective 'afraid' is always followed by the preposition 'of'.",
+          "id": 63
+        },
+        {
+          "subject": "English",
+          "question": "Meaning of the idiom 'Once in a blue moon':",
+          "options": [
+            "Very rarely",
+            "Every month",
+            "Never",
+            "Frequently"
+          ],
+          "answer": 0,
+          "explanation": "'Once in a blue moon' means something that happens very rarely.",
+          "id": 64
+        },
+        {
+          "subject": "English",
+          "question": "Fill in the blank: He is senior _____ me by two years.",
+          "options": [
+            "than",
+            "with",
+            "from",
+            "to"
+          ],
+          "answer": 3,
+          "explanation": "Latin comparatives like senior, junior, superior, inferior take 'to', not 'than'.",
+          "id": 65
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct synonym of 'PRUDENT':",
+          "options": [
+            "Hasty",
+            "Wise",
+            "Reckless",
+            "Foolish"
+          ],
+          "answer": 1,
+          "explanation": "'Prudent' means acting with or showing care and thought for the future.",
+          "id": 66
+        },
+        {
+          "subject": "English",
+          "question": "Meaning of the idiom 'Break a leg':",
+          "options": [
+            "Run away",
+            "Get injured",
+            "Give up",
+            "Good luck"
+          ],
+          "answer": 3,
+          "explanation": "'Break a leg' is a theatrical idiom meaning 'Good luck'.",
+          "id": 67
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct synonym of 'ABUNDANT':",
+          "options": [
+            "Meagre",
+            "Scarce",
+            "Rare",
+            "Plentiful"
+          ],
+          "answer": 3,
+          "explanation": "'Abundant' means existing or available in large quantities; 'Plentiful' is its synonym.",
+          "id": 68
+        },
+        {
+          "subject": "English",
+          "question": "Fill in the blank: If I _____ a bird, I would fly in the sky.",
+          "options": [
+            "am",
+            "will be",
+            "were",
+            "was"
+          ],
+          "answer": 2,
+          "explanation": "Subjunctive mood for hypothetical conditions uses 'were' with singular subjects.",
+          "id": 69
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct synonym of 'CANDID':",
+          "options": [
+            "Deceitful",
+            "Frank",
+            "Cautious",
+            "Secretive"
+          ],
+          "answer": 1,
+          "explanation": "'Candid' means truthful and straightforward; 'Frank'.",
+          "id": 70
+        },
+        {
+          "subject": "English",
+          "question": "Fill in the blank: Neither Ram nor his friends _____ present today.",
+          "options": [
+            "is",
+            "was",
+            "were",
+            "has"
+          ],
+          "answer": 2,
+          "explanation": "With 'Neither...nor', the verb agrees with the nearer subject ('friends' -> plural 'were').",
+          "id": 71
+        },
+        {
+          "subject": "English",
+          "question": "What is the meaning of the idiom 'A blessing in disguise'?",
+          "options": [
+            "A hidden curse",
+            "A good thing that seemed bad at first",
+            "A religious ceremony",
+            "An unexpected danger"
+          ],
+          "answer": 1,
+          "explanation": "It refers to an apparent misfortune that eventually has good results.",
+          "id": 72
+        },
+        {
+          "subject": "English",
+          "question": "Meaning of the idiom 'To burn the midnight oil':",
+          "options": [
+            "To waste money",
+            "To wake up early",
+            "To start a fire",
+            "To work or study late into the night"
+          ],
+          "answer": 3,
+          "explanation": "It means working or studying late into the night.",
+          "id": 73
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct antonym of 'TRANSPARENT':",
+          "options": [
+            "Visible",
+            "Clear",
+            "Opaque",
+            "Lucid"
+          ],
+          "answer": 2,
+          "explanation": "'Opaque' means not able to be seen through, opposite of transparent.",
+          "id": 74
+        },
+        {
+          "subject": "English",
+          "question": "One-word substitution for 'One who cannot be corrected':",
+          "options": [
+            "Inevitable",
+            "Infallible",
+            "Invincible",
+            "Incorrigible"
+          ],
+          "answer": 3,
+          "explanation": "'Incorrigible' means not able to be corrected or reformed.",
+          "id": 75
+        }
+      ]
+    },
+    "ssc": {
+      "label": "SSC CGL / CHSL Tier-1 Pattern",
+      "pattern_note": "75 MCQs • 45 Mins • +2 / -0.50 Negative Marking (Reas 19 + GA 19 + Math 19 + Eng 18)",
+      "time_limit_minutes": 45,
+      "marks_per_q": 2.0,
+      "negative_mark": 0.5,
+      "total_questions": 75,
+      "max_marks": 150.0,
+      "questions": [
+        {
+          "subject": "History",
+          "question": "Who was the author of 'Aine-Akbari' and 'Akbarnama'?",
+          "options": [
+            "Birbal",
+            "Faizi",
+            "Badauni",
+            "Abul Fazl"
+          ],
+          "answer": 3,
+          "explanation": "Abul Fazl, one of Akbar's Navratnas, wrote Akbarnama (third volume is Ain-i-Akbari).",
+          "id": 1
+        },
+        {
+          "subject": "History",
+          "question": "The Permanent Settlement of Bengal (1793) was introduced by:",
+          "options": [
+            "Lord Dalhousie",
+            "Lord Cornwallis",
+            "Robert Clive",
+            "Lord Wellesley"
+          ],
+          "answer": 1,
+          "explanation": "Lord Cornwallis introduced Permanent Settlement in 1793.",
+          "id": 2
+        },
+        {
+          "subject": "General Science",
+          "question": "Bronze is an alloy of:",
+          "options": [
+            "Copper and Zinc",
+            "Copper and Tin",
+            "Iron and Chromium",
+            "Tin and Lead"
+          ],
+          "answer": 1,
+          "explanation": "Bronze is an alloy of Copper and Tin.",
+          "id": 3
+        },
+        {
+          "subject": "Geography",
+          "question": "Which pass connects Sikkim with Tibet (China)?",
+          "options": [
+            "Rohtang Pass",
+            "Shipki La",
+            "Nathu La",
+            "Zoji La"
+          ],
+          "answer": 2,
+          "explanation": "Nathu La connects Sikkim with Tibet.",
+          "id": 4
+        },
+        {
+          "subject": "General Science",
+          "question": "Which gland is known as the 'Master Gland'?",
+          "options": [
+            "Pancreas",
+            "Pituitary Gland",
+            "Adrenal Gland",
+            "Thyroid Gland"
+          ],
+          "answer": 1,
+          "explanation": "Pituitary gland regulates other endocrine glands.",
+          "id": 5
+        },
+        {
+          "subject": "History",
+          "question": "The 'Third Battle of Panipat' (1761) was fought between the Marathas and:",
+          "options": [
+            "Ahmad Shah Abdali",
+            "Akbar",
+            "Nadir Shah",
+            "Babur"
+          ],
+          "answer": 0,
+          "explanation": "Ahmad Shah Abdali defeated the Marathas in 1761.",
+          "id": 6
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the unit of Electrical Resistance?",
+          "options": [
+            "Ampere",
+            "Ohm",
+            "Farad",
+            "Volt"
+          ],
+          "answer": 1,
+          "explanation": "Electrical resistance is measured in Ohms.",
+          "id": 7
+        },
+        {
+          "subject": "General Science",
+          "question": "Which lens is used to correct Myopia (short-sightedness)?",
+          "options": [
+            "Cylindrical Lens",
+            "Bifocal Lens",
+            "Concave Lens",
+            "Convex Lens"
+          ],
+          "answer": 2,
+          "explanation": "A diverging concave lens corrects myopia.",
+          "id": 8
+        },
+        {
+          "subject": "Geography",
+          "question": "Which river forms the famous 'Dhuandhar Falls' near Jabalpur?",
+          "options": [
+            "Tapti",
+            "Betwa",
+            "Chambal",
+            "Narmada"
+          ],
+          "answer": 3,
+          "explanation": "The Narmada River plunges over marble rocks at Bhedaghat to form Dhuandhar Falls.",
+          "id": 9
+        },
+        {
+          "subject": "History",
+          "question": "Who was the first woman President of the Indian National Congress?",
+          "options": [
+            "Vijaya Lakshmi Pandit",
+            "Sucheta Kripalani",
+            "Annie Besant",
+            "Sarojini Naidu"
+          ],
+          "answer": 2,
+          "explanation": "Annie Besant became President of INC in 1917.",
+          "id": 10
+        },
+        {
+          "subject": "History",
+          "question": "Who authored the 'Arthashastra'?",
+          "options": [
+            "Kalhana",
+            "Patanjali",
+            "Kautilya (Chanakya)",
+            "Megasthenes"
+          ],
+          "answer": 2,
+          "explanation": "Kautilya authored the Arthashastra.",
+          "id": 11
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "In India, 'Money Bill' can only be introduced in:",
+          "options": [
+            "Lok Sabha",
+            "Joint Sitting",
+            "Rajya Sabha",
+            "Either House"
+          ],
+          "answer": 0,
+          "explanation": "Under Article 109/110, Money Bills originate only in Lok Sabha.",
+          "id": 12
+        },
+        {
+          "subject": "Geography",
+          "question": "Indian Standard Time (IST) is based on which longitude?",
+          "options": [
+            "82°30' E",
+            "90°00' E",
+            "80°00' E",
+            "75°30' E"
+          ],
+          "answer": 0,
+          "explanation": "IST is based on 82.5° E longitude.",
+          "id": 13
+        },
+        {
+          "subject": "Geography",
+          "question": "Which soil is most suitable for cotton cultivation in India?",
+          "options": [
+            "Alluvial Soil",
+            "Laterite Soil",
+            "Black Soil (Regur)",
+            "Red Soil"
+          ],
+          "answer": 2,
+          "explanation": "Black Regur soil retains moisture well for cotton.",
+          "id": 14
+        },
+        {
+          "subject": "History",
+          "question": "Who was the founder of the 'Vijayanagara Empire' in 1336?",
+          "options": [
+            "Krishnadevaraya",
+            "Harihara and Bukka",
+            "Narasimha Saluva",
+            "Deva Raya II"
+          ],
+          "answer": 1,
+          "explanation": "Harihara I and Bukka Raya I founded the Vijayanagara Empire in 1336.",
+          "id": 15
+        },
+        {
+          "subject": "History",
+          "question": "The 'Gandhi-Irwin Pact' was signed in which year?",
+          "options": [
+            "1929",
+            "1932",
+            "1931",
+            "1930"
+          ],
+          "answer": 2,
+          "explanation": "Signed on 5 March 1931 before the Second Round Table Conference.",
+          "id": 16
+        },
+        {
+          "subject": "General Science",
+          "question": "Brass is an alloy of:",
+          "options": [
+            "Iron and Carbon",
+            "Lead and Tin",
+            "Copper and Tin",
+            "Copper and Zinc"
+          ],
+          "answer": 3,
+          "explanation": "Brass is made of Copper and Zinc.",
+          "id": 17
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Who was the first Chief Election Commissioner of India?",
+          "options": [
+            "S.P. Sen Verma",
+            "T.N. Seshan",
+            "K.V.K. Sundaram",
+            "Sukumar Sen"
+          ],
+          "answer": 3,
+          "explanation": "Sukumar Sen served as the first Chief Election Commissioner of India (1950-1958).",
+          "id": 18
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Article deals with 'Abolition of Untouchability'?",
+          "options": [
+            "Article 14",
+            "Article 17",
+            "Article 19",
+            "Article 21"
+          ],
+          "answer": 1,
+          "explanation": "Article 17 abolishes untouchability.",
+          "id": 19
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Find the difference between Compound Interest and Simple Interest on Rs 200 at 20% per annum for 2 years.",
+          "options": [
+            "13 Rs",
+            "14 Rs",
+            "8 Rs",
+            "9 Rs"
+          ],
+          "answer": 2,
+          "explanation": "2-year CI - SI = P × (R/100)² = 200 × (20/100)² = Rs 8.",
+          "id": 20
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A 300 m long train running at 90 km/hr crosses a 75 m long bridge. How much time will it take?",
+          "options": [
+            "15 sec",
+            "27 sec",
+            "21 sec",
+            "19 sec"
+          ],
+          "answer": 0,
+          "explanation": "Speed = 25 m/s. Total distance = 375 m. Time = 15 sec.",
+          "id": 21
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A boat's speed in still water is 18 km/hr and the stream's speed is 4 km/hr. How far will it travel upstream in 5 hours?",
+          "options": [
+            "85 km",
+            "70 km",
+            "64 km",
+            "82 km"
+          ],
+          "answer": 1,
+          "explanation": "Upstream speed = 18 - 4 = 14 km/hr. Distance = 70 km.",
+          "id": 22
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Pipe A can fill a tank in 15 hours and Pipe B can empty it in 30 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+          "options": [
+            "32 hrs",
+            "31 hrs",
+            "30 hrs",
+            "24 hrs"
+          ],
+          "answer": 2,
+          "explanation": "Net rate = 1/15 - 1/30 = 1/30 per hour -> 30 hours.",
+          "id": 23
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Two successive discounts of 15% and 20% are equivalent to a single discount of:",
+          "options": [
+            "32%",
+            "28%",
+            "35%",
+            "33%"
+          ],
+          "answer": 0,
+          "explanation": "Equivalent discount = 15 + 20 - (15×20)/100 = 32%.",
+          "id": 24
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If x + (1/x) = 11, find the value of x² + (1/x²).",
+          "options": [
+            "123",
+            "119",
+            "125",
+            "121"
+          ],
+          "answer": 1,
+          "explanation": "x² + 1/x² = k² - 2 = 11² - 2 = 119.",
+          "id": 25
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A shopkeeper marks an article at Rs 1120 (cost price Rs 800) and gives a discount of 10%. Find his profit percentage.",
+          "options": [
+            "16%",
+            "26%",
+            "22%",
+            "30%"
+          ],
+          "answer": 1,
+          "explanation": "SP = Rs 1008. Profit% = ((1008-800)/800)×100 = 26%.",
+          "id": 26
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The present ages of A and B are in the ratio 2:3. After 6 years, the sum of their ages will be 42 years. What is A's present age?",
+          "options": [
+            "12 yrs",
+            "9 yrs",
+            "11 yrs",
+            "4 yrs"
+          ],
+          "answer": 0,
+          "explanation": "(2x + 6) + (3x + 6) = 42 => A's age = 12 yrs.",
+          "id": 27
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The HCF and LCM of two numbers are 9 and 315 respectively. If one number is 45, find the other number.",
+          "options": [
+            "69",
+            "63",
+            "57",
+            "61"
+          ],
+          "answer": 1,
+          "explanation": "Other number = (9 × 315) / 45 = 63.",
+          "id": 28
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If the price of sugar increases by 20%, by what percentage must a family reduce its consumption so that expenditure remains unchanged?",
+          "options": [
+            "11.67%",
+            "31.67%",
+            "22.67%",
+            "16.67%"
+          ],
+          "answer": 3,
+          "explanation": "Reduction % = [20 / (100 + 20)] × 100 = 16.67%.",
+          "id": 29
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A car travels from A to B at 30 km/hr and returns from B to A at 60 km/hr. Find the average speed for the whole journey.",
+          "options": [
+            "52 km/hr",
+            "42 km/hr",
+            "43 km/hr",
+            "40 km/hr"
+          ],
+          "answer": 3,
+          "explanation": "Average Speed = (2 × 30 × 60) / (30 + 60) = 40 km/hr.",
+          "id": 30
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Find the difference between Compound Interest and Simple Interest on Rs 3200 at 5% per annum for 2 years.",
+          "options": [
+            "8 Rs",
+            "9 Rs",
+            "5 Rs",
+            "11 Rs"
+          ],
+          "answer": 0,
+          "explanation": "2-year CI - SI = P × (R/100)² = 3200 × (5/100)² = Rs 8.",
+          "id": 31
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A 200 m long train running at 36 km/hr crosses a 20 m long bridge. How much time will it take?",
+          "options": [
+            "22 sec",
+            "25 sec",
+            "23 sec",
+            "12 sec"
+          ],
+          "answer": 0,
+          "explanation": "Speed = 10 m/s. Total distance = 220 m. Time = 22 sec.",
+          "id": 32
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A boat's speed in still water is 22 km/hr and the stream's speed is 4 km/hr. How far will it travel upstream in 3 hours?",
+          "options": [
+            "56 km",
+            "54 km",
+            "49 km",
+            "66 km"
+          ],
+          "answer": 1,
+          "explanation": "Upstream speed = 22 - 4 = 18 km/hr. Distance = 54 km.",
+          "id": 33
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Pipe A can fill a tank in 12 hours and Pipe B can empty it in 24 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+          "options": [
+            "24 hrs",
+            "16 hrs",
+            "19 hrs",
+            "20 hrs"
+          ],
+          "answer": 0,
+          "explanation": "Net rate = 1/12 - 1/24 = 1/24 per hour -> 24 hours.",
+          "id": 34
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Two successive discounts of 15% and 20% are equivalent to a single discount of:",
+          "options": [
+            "37%",
+            "40%",
+            "32%",
+            "47%"
+          ],
+          "answer": 2,
+          "explanation": "Equivalent discount = 15 + 20 - (15×20)/100 = 32%.",
+          "id": 35
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If x + (1/x) = 18, find the value of x² + (1/x²).",
+          "options": [
+            "322",
+            "325",
+            "320",
+            "324"
+          ],
+          "answer": 0,
+          "explanation": "x² + 1/x² = k² - 2 = 18² - 2 = 322.",
+          "id": 36
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A shopkeeper marks an article at Rs 1500 (cost price Rs 1000) and gives a discount of 20%. Find his profit percentage.",
+          "options": [
+            "18%",
+            "20%",
+            "21%",
+            "32%"
+          ],
+          "answer": 1,
+          "explanation": "SP = Rs 1200. Profit% = ((1200-1000)/1000)×100 = 20%.",
+          "id": 37
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The present ages of A and B are in the ratio 3:4. After 6 years, the sum of their ages will be 61 years. What is A's present age?",
+          "options": [
+            "24 yrs",
+            "25 yrs",
+            "22 yrs",
+            "21 yrs"
+          ],
+          "answer": 3,
+          "explanation": "(3x + 6) + (4x + 6) = 61 => A's age = 21 yrs.",
+          "id": 38
+        },
+        {
+          "subject": "Reasoning",
+          "question": "If 'WATER' is coded as 'YCVGT', how is 'FIRE' coded in the same language?",
+          "options": [
+            "HKTG",
+            "HKUF",
+            "GJSF",
+            "GJTG"
+          ],
+          "answer": 0,
+          "explanation": "Each letter shifts by +2: F(+2)=H, I(+2)=K, R(+2)=T, E(+2)=G -> HKTG.",
+          "id": 39
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Statements: All pens are books. All books are papers. Conclusion: All pens are papers.",
+          "options": [
+            "Definitely False",
+            "Partially True",
+            "Definitely True",
+            "Cannot be determined"
+          ],
+          "answer": 2,
+          "explanation": "Since Pens ⊂ Books ⊂ Papers, All pens are definitely papers.",
+          "id": 40
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the missing term: AZ, BY, CX, DW, ?",
+          "options": [
+            "FU",
+            "EV",
+            "EU",
+            "EW"
+          ],
+          "answer": 1,
+          "explanation": "First letter +1 (A,B,C,D,E); Second letter -1 (Z,Y,X,W,V) -> EV.",
+          "id": 41
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Pointing to a photograph, a man said, 'I have no brother or sister, but that man's father is my father's son.' Whose photograph was it?",
+          "options": [
+            "His own",
+            "His son's",
+            "His father's",
+            "His nephew's"
+          ],
+          "answer": 1,
+          "explanation": "'My father's son' (with no brother/sister) = the speaker himself. So that man's father = speaker -> his son.",
+          "id": 42
+        },
+        {
+          "subject": "Reasoning",
+          "question": "A clock shows 3:00. What is the angle between the hour hand and the minute hand?",
+          "options": [
+            "120°",
+            "75°",
+            "90°",
+            "60°"
+          ],
+          "answer": 2,
+          "explanation": "At 3:00, the hands are 3 divisions apart: 3 × 30° = 90°.",
+          "id": 43
+        },
+        {
+          "subject": "Reasoning",
+          "question": "In a row of 40 students, Priya is 15th from the left end. What is her rank from the right end?",
+          "options": [
+            "24th",
+            "27th",
+            "26th",
+            "25th"
+          ],
+          "answer": 2,
+          "explanation": "Rank from right = Total - Rank from left + 1 = 40 - 15 + 1 = 26th.",
+          "id": 44
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Which word CANNOT be formed using the letters of 'CONSTITUTION'?",
+          "options": [
+            "STATION",
+            "TUITION",
+            "COUNT",
+            "NOON"
+          ],
+          "answer": 0,
+          "explanation": "'STATION' requires the letter 'A', which is not in 'CONSTITUTION'.",
+          "id": 45
+        },
+        {
+          "subject": "Reasoning",
+          "question": "If South-East becomes North, North-East becomes West, then West becomes:",
+          "options": [
+            "South-West",
+            "South-East",
+            "North-East",
+            "North-West"
+          ],
+          "answer": 1,
+          "explanation": "Each direction rotates 135° clockwise; West + 135° clockwise = South-East.",
+          "id": 46
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the missing number: 3, 7, 15, 31, 63, ?",
+          "options": [
+            "125",
+            "129",
+            "128",
+            "127"
+          ],
+          "answer": 3,
+          "explanation": "Pattern: ×2 + 1. 63 × 2 + 1 = 127.",
+          "id": 47
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Ravi walks 10 m North, turns right and walks 10 m, then turns right and walks 10 m. Which direction is he facing now?",
+          "options": [
+            "West",
+            "South",
+            "East",
+            "North"
+          ],
+          "answer": 1,
+          "explanation": "North -> Right (East) -> Right (South).",
+          "id": 48
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the odd one out: Mercury, Venus, Moon, Mars",
+          "options": [
+            "Venus",
+            "Mars",
+            "Mercury",
+            "Moon"
+          ],
+          "answer": 3,
+          "explanation": "Moon is a natural satellite; the others are planets.",
+          "id": 49
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Complete the analogy: 8 : 64 :: 12 : ?",
+          "options": [
+            "156",
+            "120",
+            "144",
+            "132"
+          ],
+          "answer": 2,
+          "explanation": "Square relationship: 8² = 64, 12² = 144.",
+          "id": 50
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the odd one out: Triangle, Square, Rectangle, Cube",
+          "options": [
+            "Square",
+            "Cube",
+            "Rectangle",
+            "Triangle"
+          ],
+          "answer": 1,
+          "explanation": "Cube is a 3D solid figure; the others are 2D plane figures.",
+          "id": 51
+        },
+        {
+          "subject": "Reasoning",
+          "question": "A is taller than B, C is shorter than A, D is taller than E but shorter than B. Who is the tallest?",
+          "options": [
+            "B",
+            "A",
+            "C",
+            "D"
+          ],
+          "answer": 1,
+          "explanation": "A > B > D > E and A > C, so A is definitely the tallest.",
+          "id": 52
+        },
+        {
+          "subject": "Reasoning",
+          "question": "If '+' means '×', '×' means '-', '-' means '÷', and '÷' means '+', then find: 8 + 4 × 6 - 2 ÷ 3",
+          "options": [
+            "30",
+            "32",
+            "35",
+            "28"
+          ],
+          "answer": 1,
+          "explanation": "8 × 4 - 6 ÷ 2 + 3 = 32 - 3 + 3 = 32.",
+          "id": 53
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the missing number in the series: 5, 14, 32, 68, 140, ?",
+          "options": [
+            "276",
+            "286",
+            "284",
+            "287"
+          ],
+          "answer": 2,
+          "explanation": "Pattern: (Previous × 2) + 4. Next = 140 × 2 + 4 = 284.",
+          "id": 54
+        },
+        {
+          "subject": "Reasoning",
+          "question": "In a row of 47 students, A is 27th from the left end. What is A's position from the right end?",
+          "options": [
+            "21",
+            "18",
+            "11",
+            "22"
+          ],
+          "answer": 0,
+          "explanation": "Position from right = 47 - 27 + 1 = 21.",
+          "id": 55
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the next term in the series: 67, 84, 103, 124, ?",
+          "options": [
+            "153",
+            "147",
+            "150",
+            "146"
+          ],
+          "answer": 1,
+          "explanation": "Pattern: n² + 3 starting from n=8. Next = 12² + 3 = 147.",
+          "id": 56
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the missing number in the series: 5, 13, 29, 61, 125, ?",
+          "options": [
+            "250",
+            "253",
+            "247",
+            "268"
+          ],
+          "answer": 1,
+          "explanation": "Pattern: (Previous × 2) + 3. Next = 125 × 2 + 3 = 253.",
+          "id": 57
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct synonym of 'CANDID':",
+          "options": [
+            "Deceitful",
+            "Frank",
+            "Cautious",
+            "Secretive"
+          ],
+          "answer": 1,
+          "explanation": "'Candid' means truthful and straightforward; 'Frank'.",
+          "id": 58
+        },
+        {
+          "subject": "English",
+          "question": "One-word substitution for 'A speech delivered without previous preparation':",
+          "options": [
+            "Epilogue",
+            "Maiden",
+            "Monologue",
+            "Extempore"
+          ],
+          "answer": 3,
+          "explanation": "An extempore speech is spoken or done without preparation.",
+          "id": 59
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct antonym of 'TRANSPARENT':",
+          "options": [
+            "Visible",
+            "Opaque",
+            "Clear",
+            "Lucid"
+          ],
+          "answer": 1,
+          "explanation": "'Opaque' means not able to be seen through, opposite of transparent.",
+          "id": 60
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct synonym of 'ABUNDANT':",
+          "options": [
+            "Rare",
+            "Plentiful",
+            "Scarce",
+            "Meagre"
+          ],
+          "answer": 1,
+          "explanation": "'Abundant' means existing or available in large quantities; 'Plentiful' is its synonym.",
+          "id": 61
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correctly spelt word:",
+          "options": [
+            "Embarrassment",
+            "Embarrasment",
+            "Embarassment",
+            "Embarasment"
+          ],
+          "answer": 0,
+          "explanation": "'Embarrassment' has double 'r' and double 's'.",
+          "id": 62
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correctly spelt word:",
+          "options": [
+            "Accommodate",
+            "Acomodate",
+            "Acommodate",
+            "Accomodate"
+          ],
+          "answer": 0,
+          "explanation": "'Accommodate' has double 'c' and double 'm'.",
+          "id": 63
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correctly spelt word:",
+          "options": [
+            "Embarrassment",
+            "Embarrasment",
+            "Embarasment",
+            "Embarassment"
+          ],
+          "answer": 0,
+          "explanation": "'Embarrassment' has double 'r' and double 's'.",
+          "id": 64
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct synonym of 'ABUNDANT':",
+          "options": [
+            "Meagre",
+            "Scarce",
+            "Rare",
+            "Plentiful"
+          ],
+          "answer": 3,
+          "explanation": "'Abundant' means existing or available in large quantities; 'Plentiful' is its synonym.",
+          "id": 65
+        },
+        {
+          "subject": "English",
+          "question": "What is the meaning of the idiom 'A blessing in disguise'?",
+          "options": [
+            "A religious ceremony",
+            "A good thing that seemed bad at first",
+            "An unexpected danger",
+            "A hidden curse"
+          ],
+          "answer": 1,
+          "explanation": "It refers to an apparent misfortune that eventually has good results.",
+          "id": 66
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct antonym of 'TRANSPARENT':",
+          "options": [
+            "Lucid",
+            "Clear",
+            "Visible",
+            "Opaque"
+          ],
+          "answer": 3,
+          "explanation": "'Opaque' means not able to be seen through, opposite of transparent.",
+          "id": 67
+        },
+        {
+          "subject": "English",
+          "question": "Meaning of the idiom 'To burn the midnight oil':",
+          "options": [
+            "To start a fire",
+            "To work or study late into the night",
+            "To wake up early",
+            "To waste money"
+          ],
+          "answer": 1,
+          "explanation": "It means working or studying late into the night.",
+          "id": 68
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct synonym of 'MITIGATE':",
+          "options": [
+            "Provoke",
+            "Aggravate",
+            "Alleviate",
+            "Intensify"
+          ],
+          "answer": 2,
+          "explanation": "'Mitigate' means to make less severe or painful; 'Alleviate'.",
+          "id": 69
+        },
+        {
+          "subject": "English",
+          "question": "One-word substitution for 'One who cannot be corrected':",
+          "options": [
+            "Invincible",
+            "Infallible",
+            "Incorrigible",
+            "Inevitable"
+          ],
+          "answer": 2,
+          "explanation": "'Incorrigible' means not able to be corrected or reformed.",
+          "id": 70
+        },
+        {
+          "subject": "English",
+          "question": "Identify the passive voice of: 'The police caught the thief.'",
+          "options": [
+            "The thief was caught by the police.",
+            "The thief had been caught by the police.",
+            "The thief was being caught by the police.",
+            "The thief is caught by the police."
+          ],
+          "answer": 0,
+          "explanation": "Simple past active ('caught') converts to 'was/were + past participle' ('was caught').",
+          "id": 71
+        },
+        {
+          "subject": "English",
+          "question": "Fill in the blank: She is afraid _____ spiders.",
+          "options": [
+            "of",
+            "from",
+            "with",
+            "at"
+          ],
+          "answer": 0,
+          "explanation": "The adjective 'afraid' is always followed by the preposition 'of'.",
+          "id": 72
+        },
+        {
+          "subject": "English",
+          "question": "Fill in the blank: If I _____ a bird, I would fly in the sky.",
+          "options": [
+            "were",
+            "am",
+            "will be",
+            "was"
+          ],
+          "answer": 0,
+          "explanation": "Subjunctive mood for hypothetical conditions uses 'were' with singular subjects.",
+          "id": 73
+        },
+        {
+          "subject": "English",
+          "question": "One-word substitution for 'Murder of a king':",
+          "options": [
+            "Fratricide",
+            "Homicide",
+            "Patricide",
+            "Regicide"
+          ],
+          "answer": 3,
+          "explanation": "Regicide = killing of a king; Patricide = father; Fratricide = brother.",
+          "id": 74
+        },
+        {
+          "subject": "English",
+          "question": "One-word substitution for 'A place where birds are kept':",
+          "options": [
+            "Sanctuary",
+            "Aquarium",
+            "Apiary",
+            "Aviary"
+          ],
+          "answer": 3,
+          "explanation": "Aviary = birds; Apiary = bees.",
+          "id": 75
+        }
+      ]
+    },
+    "rail": {
+      "label": "Railway RRB NTPC CBT-1 Pattern",
+      "pattern_note": "75 MCQs • 65 Mins • +1 / -0.33 Negative Marking (GA 30 + Math 23 + Reas 22)",
+      "time_limit_minutes": 65,
+      "marks_per_q": 1.0,
+      "negative_mark": 0.33,
+      "total_questions": 75,
+      "max_marks": 75.0,
+      "questions": [
+        {
+          "subject": "GK & Polity",
+          "question": "Which Article empowers the President to declare a National Emergency?",
+          "options": [
+            "Article 370",
+            "Article 360",
+            "Article 356",
+            "Article 352"
+          ],
+          "answer": 3,
+          "explanation": "Article 352 deals with National Emergency.",
+          "id": 1
+        },
+        {
+          "subject": "General Science",
+          "question": "Which blood vessel carries oxygenated blood from lungs to heart?",
+          "options": [
+            "Pulmonary Artery",
+            "Pulmonary Vein",
+            "Aorta",
+            "Vena Cava"
+          ],
+          "answer": 1,
+          "explanation": "Pulmonary veins carry oxygenated blood to the left atrium.",
+          "id": 2
+        },
+        {
+          "subject": "History",
+          "question": "The 'Quit India Movement' was launched in which year?",
+          "options": [
+            "1942",
+            "1920",
+            "1945",
+            "1930"
+          ],
+          "answer": 0,
+          "explanation": "Mahatma Gandhi launched the Quit India Movement on 8 August 1942.",
+          "id": 3
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which railway line connects Jammu & Kashmir across the Chenab Rail Bridge (world's highest)?",
+          "options": [
+            "Darjeeling Himalayan Railway",
+            "Konkan Railway",
+            "USBRL (Udhampur-Srinagar-Baramulla)",
+            "Kalka-Shimla Railway"
+          ],
+          "answer": 2,
+          "explanation": "The Chenab Bridge (359 m above river) is part of the USBRL project.",
+          "id": 4
+        },
+        {
+          "subject": "Geography",
+          "question": "Indian Standard Time (IST) is based on which longitude?",
+          "options": [
+            "80°00' E",
+            "90°00' E",
+            "75°30' E",
+            "82°30' E"
+          ],
+          "answer": 3,
+          "explanation": "IST is based on 82.5° E longitude.",
+          "id": 5
+        },
+        {
+          "subject": "Geography",
+          "question": "Which is the highest peak in India (under Indian administration)?",
+          "options": [
+            "Kamet",
+            "Kanchenjunga",
+            "Nanda Devi",
+            "Anamudi"
+          ],
+          "answer": 1,
+          "explanation": "Kanchenjunga (8,586 m) in Sikkim.",
+          "id": 6
+        },
+        {
+          "subject": "General Science",
+          "question": "Brass is an alloy of:",
+          "options": [
+            "Lead and Tin",
+            "Copper and Tin",
+            "Copper and Zinc",
+            "Iron and Carbon"
+          ],
+          "answer": 2,
+          "explanation": "Brass is made of Copper and Zinc.",
+          "id": 7
+        },
+        {
+          "subject": "General Science",
+          "question": "Which mirror is used as a rear-view mirror in vehicles?",
+          "options": [
+            "Plane Mirror",
+            "Concave Mirror",
+            "Parabolic Mirror",
+            "Convex Mirror"
+          ],
+          "answer": 3,
+          "explanation": "Convex mirrors give a wider field of view.",
+          "id": 8
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which Amendment lowered the voting age from 21 to 18 years?",
+          "options": [
+            "42nd Amendment",
+            "73rd Amendment",
+            "61st Amendment",
+            "44th Amendment"
+          ],
+          "answer": 2,
+          "explanation": "The 61st Amendment Act, 1988 lowered voting age to 18.",
+          "id": 9
+        },
+        {
+          "subject": "Geography",
+          "question": "Hirakud Dam is built across which river?",
+          "options": [
+            "Krishna",
+            "Godavari",
+            "Narmada",
+            "Mahanadi"
+          ],
+          "answer": 3,
+          "explanation": "Hirakud Dam in Odisha is across the Mahanadi River.",
+          "id": 10
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Where is the Chittaranjan Locomotive Works (CLW) situated?",
+          "options": [
+            "Uttar Pradesh",
+            "Jharkhand",
+            "Tamil Nadu",
+            "West Bengal"
+          ],
+          "answer": 3,
+          "explanation": "Chittaranjan Locomotive Works is in Paschim Bardhaman, West Bengal.",
+          "id": 11
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the chemical formula of Baking Soda?",
+          "options": [
+            "NaHCO3",
+            "NaOH",
+            "CaOCl2",
+            "Na2CO3"
+          ],
+          "answer": 0,
+          "explanation": "Sodium Bicarbonate (NaHCO3).",
+          "id": 12
+        },
+        {
+          "subject": "General Science",
+          "question": "Which metal is the lightest metal on the periodic table?",
+          "options": [
+            "Magnesium",
+            "Lithium",
+            "Aluminium",
+            "Sodium"
+          ],
+          "answer": 1,
+          "explanation": "Lithium (atomic number 3) is the least dense solid metal.",
+          "id": 13
+        },
+        {
+          "subject": "General Science",
+          "question": "Which element has the atomic number 11 and symbol Na?",
+          "options": [
+            "Neon",
+            "Sodium",
+            "Magnesium",
+            "Potassium"
+          ],
+          "answer": 1,
+          "explanation": "Sodium (Natrium, Na) has atomic number 11.",
+          "id": 14
+        },
+        {
+          "subject": "Geography",
+          "question": "The Tropic of Cancer passes through how many Indian states?",
+          "options": [
+            "8",
+            "9",
+            "7",
+            "6"
+          ],
+          "answer": 0,
+          "explanation": "Tropic of Cancer passes through 8 Indian states.",
+          "id": 15
+        },
+        {
+          "subject": "Geography",
+          "question": "Which tunnel is the world's longest highway tunnel above 10,000 feet (Himachal Pradesh)?",
+          "options": [
+            "Atal Tunnel (Rohtang)",
+            "Sela Tunnel",
+            "Chenani-Nashri Tunnel",
+            "Jawahar Tunnel"
+          ],
+          "answer": 0,
+          "explanation": "Atal Tunnel (9.02 km) connects Manali to Lahaul-Spiti under Rohtang Pass.",
+          "id": 16
+        },
+        {
+          "subject": "General Science",
+          "question": "Which blood vessel has the thickest muscular wall to pump blood at high pressure?",
+          "options": [
+            "Capillary",
+            "Artery (Aorta)",
+            "Venule",
+            "Vein"
+          ],
+          "answer": 1,
+          "explanation": "Arteries carry blood under high pressure from the heart and have thick elastic walls.",
+          "id": 17
+        },
+        {
+          "subject": "General Science",
+          "question": "The SI unit of electrical capacitance is:",
+          "options": [
+            "Ohm",
+            "Henry",
+            "Farad",
+            "Volt"
+          ],
+          "answer": 2,
+          "explanation": "Capacitance is measured in Farads (F), named after Michael Faraday.",
+          "id": 18
+        },
+        {
+          "subject": "Geography",
+          "question": "Which state is known as the 'Sugar Bowl of India'?",
+          "options": [
+            "Bihar",
+            "Uttar Pradesh",
+            "Maharashtra",
+            "Punjab"
+          ],
+          "answer": 1,
+          "explanation": "Uttar Pradesh is traditionally called the Sugar Bowl of India for sugarcane production.",
+          "id": 19
+        },
+        {
+          "subject": "History",
+          "question": "Who founded the 'Brahmo Samaj' in 1828?",
+          "options": [
+            "Ishwar Chandra Vidyasagar",
+            "Raja Ram Mohan Roy",
+            "Swami Vivekananda",
+            "Dayananda Saraswati"
+          ],
+          "answer": 1,
+          "explanation": "Raja Ram Mohan Roy founded the Brahmo Samaj in Calcutta in 1828.",
+          "id": 20
+        },
+        {
+          "subject": "History",
+          "question": "Which Gupta ruler is known as the 'Napoleon of India'?",
+          "options": [
+            "Chandragupta I",
+            "Skandagupta",
+            "Chandragupta II",
+            "Samudragupta"
+          ],
+          "answer": 3,
+          "explanation": "V.A. Smith called Samudragupta the 'Napoleon of India'.",
+          "id": 21
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the unit of Electrical Resistance?",
+          "options": [
+            "Farad",
+            "Volt",
+            "Ohm",
+            "Ampere"
+          ],
+          "answer": 2,
+          "explanation": "Electrical resistance is measured in Ohms.",
+          "id": 22
+        },
+        {
+          "subject": "Geography",
+          "question": "Which river flows through the Rift Valley between the Vindhya and Satpura ranges?",
+          "options": [
+            "Narmada",
+            "Godavari",
+            "Kaveri",
+            "Krishna"
+          ],
+          "answer": 0,
+          "explanation": "The Narmada flows westward in a rift valley between Vindhyas and Satpuras.",
+          "id": 23
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "How many Railway Zones are currently in Indian Railways (including Metro Railway Kolkata)?",
+          "options": [
+            "14",
+            "17",
+            "16",
+            "19 (18 + South Coast)"
+          ],
+          "answer": 3,
+          "explanation": "Indian Railways operates with 18/19 zones including Metro Railway Kolkata and South Coast Railway.",
+          "id": 24
+        },
+        {
+          "subject": "General Science",
+          "question": "Which organelle is called the 'Powerhouse of the Cell'?",
+          "options": [
+            "Mitochondria",
+            "Nucleus",
+            "Ribosome",
+            "Golgi Body"
+          ],
+          "answer": 0,
+          "explanation": "Mitochondria generate ATP.",
+          "id": 25
+        },
+        {
+          "subject": "Geography",
+          "question": "Which state has the longest coastline in India?",
+          "options": [
+            "Gujarat",
+            "Maharashtra",
+            "Tamil Nadu",
+            "Andhra Pradesh"
+          ],
+          "answer": 0,
+          "explanation": "Gujarat has the longest coastline (~1,600 km).",
+          "id": 26
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the working principle of a washing machine's spin-dryer?",
+          "options": [
+            "Centrifugation",
+            "Diffusion",
+            "Reverse Osmosis",
+            "Dialysis"
+          ],
+          "answer": 0,
+          "explanation": "High-speed rotation uses centrifugal force to separate water from clothes.",
+          "id": 27
+        },
+        {
+          "subject": "General Science",
+          "question": "Which vitamin is essential for blood clotting?",
+          "options": [
+            "Vitamin D",
+            "Vitamin K",
+            "Vitamin C",
+            "Vitamin A"
+          ],
+          "answer": 1,
+          "explanation": "Vitamin K helps produce prothrombin for clotting.",
+          "id": 28
+        },
+        {
+          "subject": "General Science",
+          "question": "Which lens is used to correct Myopia (short-sightedness)?",
+          "options": [
+            "Cylindrical Lens",
+            "Convex Lens",
+            "Concave Lens",
+            "Bifocal Lens"
+          ],
+          "answer": 2,
+          "explanation": "A diverging concave lens corrects myopia.",
+          "id": 29
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the focal length of a plane mirror?",
+          "options": [
+            "100 cm",
+            "Zero",
+            "1 m",
+            "Infinity"
+          ],
+          "answer": 3,
+          "explanation": "A plane mirror has infinite radius of curvature and infinite focal length.",
+          "id": 30
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Find the difference between Compound Interest and Simple Interest on Rs 2500 at 10% per annum for 2 years.",
+          "options": [
+            "31 Rs",
+            "37 Rs",
+            "25 Rs",
+            "28 Rs"
+          ],
+          "answer": 2,
+          "explanation": "2-year CI - SI = P × (R/100)² = 2500 × (10/100)² = Rs 25.",
+          "id": 31
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A 300 m long train running at 72 km/hr crosses a -20 m long bridge. How much time will it take?",
+          "options": [
+            "29 sec",
+            "18 sec",
+            "8 sec",
+            "14 sec"
+          ],
+          "answer": 3,
+          "explanation": "Speed = 20 m/s. Total distance = 280 m. Time = 14 sec.",
+          "id": 32
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A boat's speed in still water is 20 km/hr and the stream's speed is 2 km/hr. How far will it travel upstream in 2 hours?",
+          "options": [
+            "36 km",
+            "32 km",
+            "48 km",
+            "34 km"
+          ],
+          "answer": 0,
+          "explanation": "Upstream speed = 20 - 2 = 18 km/hr. Distance = 36 km.",
+          "id": 33
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Pipe A can fill a tank in 20 hours and Pipe B can empty it in 30 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+          "options": [
+            "58 hrs",
+            "70 hrs",
+            "60 hrs",
+            "63 hrs"
+          ],
+          "answer": 2,
+          "explanation": "Net rate = 1/20 - 1/30 = 1/60 per hour -> 60 hours.",
+          "id": 34
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Two successive discounts of 10% and 15% are equivalent to a single discount of:",
+          "options": [
+            "27.5%",
+            "33.5%",
+            "23.5%",
+            "25.5%"
+          ],
+          "answer": 2,
+          "explanation": "Equivalent discount = 10 + 15 - (10×15)/100 = 23.5%.",
+          "id": 35
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If x + (1/x) = 12, find the value of x² + (1/x²).",
+          "options": [
+            "142",
+            "140",
+            "134",
+            "139"
+          ],
+          "answer": 0,
+          "explanation": "x² + 1/x² = k² - 2 = 12² - 2 = 142.",
+          "id": 36
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A shopkeeper marks an article at Rs 750 (cost price Rs 500) and gives a discount of 10%. Find his profit percentage.",
+          "options": [
+            "39%",
+            "32%",
+            "35%",
+            "25%"
+          ],
+          "answer": 2,
+          "explanation": "SP = Rs 675. Profit% = ((675-500)/500)×100 = 35%.",
+          "id": 37
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The present ages of A and B are in the ratio 3:5. After 5 years, the sum of their ages will be 66 years. What is A's present age?",
+          "options": [
+            "24 yrs",
+            "21 yrs",
+            "11 yrs",
+            "20 yrs"
+          ],
+          "answer": 1,
+          "explanation": "(3x + 5) + (5x + 5) = 66 => A's age = 21 yrs.",
+          "id": 38
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The HCF and LCM of two numbers are 21 and 126 respectively. If one number is 42, find the other number.",
+          "options": [
+            "63",
+            "65",
+            "59",
+            "64"
+          ],
+          "answer": 0,
+          "explanation": "Other number = (21 × 126) / 42 = 63.",
+          "id": 39
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If the price of sugar increases by 50%, by what percentage must a family reduce its consumption so that expenditure remains unchanged?",
+          "options": [
+            "35.33%",
+            "37.33%",
+            "30.33%",
+            "33.33%"
+          ],
+          "answer": 3,
+          "explanation": "Reduction % = [50 / (100 + 50)] × 100 = 33.33%.",
+          "id": 40
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A car travels from A to B at 20 km/hr and returns from B to A at 30 km/hr. Find the average speed for the whole journey.",
+          "options": [
+            "28 km/hr",
+            "24 km/hr",
+            "20 km/hr",
+            "18 km/hr"
+          ],
+          "answer": 1,
+          "explanation": "Average Speed = (2 × 20 × 30) / (20 + 30) = 24 km/hr.",
+          "id": 41
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Find the difference between Compound Interest and Simple Interest on Rs 400 at 10% per annum for 2 years.",
+          "options": [
+            "16 Rs",
+            "5 Rs",
+            "10 Rs",
+            "4 Rs"
+          ],
+          "answer": 3,
+          "explanation": "2-year CI - SI = P × (R/100)² = 400 × (10/100)² = Rs 4.",
+          "id": 42
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A 150 m long train running at 90 km/hr crosses a 225 m long bridge. How much time will it take?",
+          "options": [
+            "7 sec",
+            "5 sec",
+            "15 sec",
+            "10 sec"
+          ],
+          "answer": 2,
+          "explanation": "Speed = 25 m/s. Total distance = 375 m. Time = 15 sec.",
+          "id": 43
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A boat's speed in still water is 14 km/hr and the stream's speed is 3 km/hr. How far will it travel upstream in 2 hours?",
+          "options": [
+            "30 km",
+            "12 km",
+            "23 km",
+            "22 km"
+          ],
+          "answer": 3,
+          "explanation": "Upstream speed = 14 - 3 = 11 km/hr. Distance = 22 km.",
+          "id": 44
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Pipe A can fill a tank in 10 hours and Pipe B can empty it in 15 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+          "options": [
+            "42 hrs",
+            "40 hrs",
+            "34 hrs",
+            "30 hrs"
+          ],
+          "answer": 3,
+          "explanation": "Net rate = 1/10 - 1/15 = 1/30 per hour -> 30 hours.",
+          "id": 45
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Two successive discounts of 15% and 20% are equivalent to a single discount of:",
+          "options": [
+            "36%",
+            "24%",
+            "28%",
+            "32%"
+          ],
+          "answer": 3,
+          "explanation": "Equivalent discount = 15 + 20 - (15×20)/100 = 32%.",
+          "id": 46
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If x + (1/x) = 14, find the value of x² + (1/x²).",
+          "options": [
+            "191",
+            "200",
+            "194",
+            "197"
+          ],
+          "answer": 2,
+          "explanation": "x² + 1/x² = k² - 2 = 14² - 2 = 194.",
+          "id": 47
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A shopkeeper marks an article at Rs 800 (cost price Rs 500) and gives a discount of 25%. Find his profit percentage.",
+          "options": [
+            "30%",
+            "20%",
+            "10%",
+            "22%"
+          ],
+          "answer": 1,
+          "explanation": "SP = Rs 600. Profit% = ((600-500)/500)×100 = 20%.",
+          "id": 48
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The present ages of A and B are in the ratio 4:5. After 8 years, the sum of their ages will be 52 years. What is A's present age?",
+          "options": [
+            "10 yrs",
+            "8 yrs",
+            "18 yrs",
+            "16 yrs"
+          ],
+          "answer": 3,
+          "explanation": "(4x + 8) + (5x + 8) = 52 => A's age = 16 yrs.",
+          "id": 49
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The HCF and LCM of two numbers are 21 and 735 respectively. If one number is 105, find the other number.",
+          "options": [
+            "149",
+            "148",
+            "147",
+            "139"
+          ],
+          "answer": 2,
+          "explanation": "Other number = (21 × 735) / 105 = 147.",
+          "id": 50
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If the price of sugar increases by 50%, by what percentage must a family reduce its consumption so that expenditure remains unchanged?",
+          "options": [
+            "36.33%",
+            "32.33%",
+            "38.33%",
+            "33.33%"
+          ],
+          "answer": 3,
+          "explanation": "Reduction % = [50 / (100 + 50)] × 100 = 33.33%.",
+          "id": 51
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A car travels from A to B at 30 km/hr and returns from B to A at 60 km/hr. Find the average speed for the whole journey.",
+          "options": [
+            "40 km/hr",
+            "32 km/hr",
+            "48 km/hr",
+            "37 km/hr"
+          ],
+          "answer": 0,
+          "explanation": "Average Speed = (2 × 30 × 60) / (30 + 60) = 40 km/hr.",
+          "id": 52
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Find the difference between Compound Interest and Simple Interest on Rs 10000 at 5% per annum for 2 years.",
+          "options": [
+            "23 Rs",
+            "40 Rs",
+            "28 Rs",
+            "25 Rs"
+          ],
+          "answer": 3,
+          "explanation": "2-year CI - SI = P × (R/100)² = 10000 × (5/100)² = Rs 25.",
+          "id": 53
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Statements: All pens are books. All books are papers. Conclusion: All pens are papers.",
+          "options": [
+            "Definitely False",
+            "Cannot be determined",
+            "Definitely True",
+            "Partially True"
+          ],
+          "answer": 2,
+          "explanation": "Since Pens ⊂ Books ⊂ Papers, All pens are definitely papers.",
+          "id": 54
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the odd one out: Mercury, Venus, Moon, Mars",
+          "options": [
+            "Venus",
+            "Mars",
+            "Mercury",
+            "Moon"
+          ],
+          "answer": 3,
+          "explanation": "Moon is a natural satellite; the others are planets.",
+          "id": 55
+        },
+        {
+          "subject": "Reasoning",
+          "question": "If '+' means '×', '×' means '-', '-' means '÷', and '÷' means '+', then find: 8 + 4 × 6 - 2 ÷ 3",
+          "options": [
+            "28",
+            "32",
+            "30",
+            "35"
+          ],
+          "answer": 1,
+          "explanation": "8 × 4 - 6 ÷ 2 + 3 = 32 - 3 + 3 = 32.",
+          "id": 56
+        },
+        {
+          "subject": "Reasoning",
+          "question": "In a row of 40 students, Priya is 15th from the left end. What is her rank from the right end?",
+          "options": [
+            "26th",
+            "24th",
+            "27th",
+            "25th"
+          ],
+          "answer": 0,
+          "explanation": "Rank from right = Total - Rank from left + 1 = 40 - 15 + 1 = 26th.",
+          "id": 57
+        },
+        {
+          "subject": "Reasoning",
+          "question": "If South-East becomes North, North-East becomes West, then West becomes:",
+          "options": [
+            "South-West",
+            "South-East",
+            "North-East",
+            "North-West"
+          ],
+          "answer": 1,
+          "explanation": "Each direction rotates 135° clockwise; West + 135° clockwise = South-East.",
+          "id": 58
+        },
+        {
+          "subject": "Reasoning",
+          "question": "A clock shows 3:00. What is the angle between the hour hand and the minute hand?",
+          "options": [
+            "60°",
+            "75°",
+            "120°",
+            "90°"
+          ],
+          "answer": 3,
+          "explanation": "At 3:00, the hands are 3 divisions apart: 3 × 30° = 90°.",
+          "id": 59
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Pointing to a photograph, a man said, 'I have no brother or sister, but that man's father is my father's son.' Whose photograph was it?",
+          "options": [
+            "His nephew's",
+            "His father's",
+            "His own",
+            "His son's"
+          ],
+          "answer": 3,
+          "explanation": "'My father's son' (with no brother/sister) = the speaker himself. So that man's father = speaker -> his son.",
+          "id": 60
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the missing term: AZ, BY, CX, DW, ?",
+          "options": [
+            "EV",
+            "EW",
+            "EU",
+            "FU"
+          ],
+          "answer": 0,
+          "explanation": "First letter +1 (A,B,C,D,E); Second letter -1 (Z,Y,X,W,V) -> EV.",
+          "id": 61
+        },
+        {
+          "subject": "Reasoning",
+          "question": "If 'WATER' is coded as 'YCVGT', how is 'FIRE' coded in the same language?",
+          "options": [
+            "GJTG",
+            "GJSF",
+            "HKTG",
+            "HKUF"
+          ],
+          "answer": 2,
+          "explanation": "Each letter shifts by +2: F(+2)=H, I(+2)=K, R(+2)=T, E(+2)=G -> HKTG.",
+          "id": 62
+        },
+        {
+          "subject": "Reasoning",
+          "question": "A is taller than B, C is shorter than A, D is taller than E but shorter than B. Who is the tallest?",
+          "options": [
+            "B",
+            "D",
+            "A",
+            "C"
+          ],
+          "answer": 2,
+          "explanation": "A > B > D > E and A > C, so A is definitely the tallest.",
+          "id": 63
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Complete the analogy: 8 : 64 :: 12 : ?",
+          "options": [
+            "156",
+            "120",
+            "132",
+            "144"
+          ],
+          "answer": 3,
+          "explanation": "Square relationship: 8² = 64, 12² = 144.",
+          "id": 64
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the odd one out: Triangle, Square, Rectangle, Cube",
+          "options": [
+            "Triangle",
+            "Cube",
+            "Square",
+            "Rectangle"
+          ],
+          "answer": 1,
+          "explanation": "Cube is a 3D solid figure; the others are 2D plane figures.",
+          "id": 65
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the missing number: 3, 7, 15, 31, 63, ?",
+          "options": [
+            "127",
+            "125",
+            "129",
+            "128"
+          ],
+          "answer": 0,
+          "explanation": "Pattern: ×2 + 1. 63 × 2 + 1 = 127.",
+          "id": 66
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Which word CANNOT be formed using the letters of 'CONSTITUTION'?",
+          "options": [
+            "STATION",
+            "NOON",
+            "COUNT",
+            "TUITION"
+          ],
+          "answer": 0,
+          "explanation": "'STATION' requires the letter 'A', which is not in 'CONSTITUTION'.",
+          "id": 67
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Ravi walks 10 m North, turns right and walks 10 m, then turns right and walks 10 m. Which direction is he facing now?",
+          "options": [
+            "West",
+            "East",
+            "South",
+            "North"
+          ],
+          "answer": 2,
+          "explanation": "North -> Right (East) -> Right (South).",
+          "id": 68
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the next term in the series: 51, 66, 83, 102, ?",
+          "options": [
+            "122",
+            "131",
+            "123",
+            "125"
+          ],
+          "answer": 2,
+          "explanation": "Pattern: n² + 2 starting from n=7. Next = 11² + 2 = 123.",
+          "id": 69
+        },
+        {
+          "subject": "Reasoning",
+          "question": "In a row of 58 students, A is 14th from the left end. What is A's position from the right end?",
+          "options": [
+            "40",
+            "55",
+            "46",
+            "45"
+          ],
+          "answer": 3,
+          "explanation": "Position from right = 58 - 14 + 1 = 45.",
+          "id": 70
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the missing number in the series: 6, 13, 27, 55, 111, ?",
+          "options": [
+            "221",
+            "227",
+            "222",
+            "223"
+          ],
+          "answer": 3,
+          "explanation": "Pattern: (Previous × 2) + 1. Next = 111 × 2 + 1 = 223.",
+          "id": 71
+        },
+        {
+          "subject": "Reasoning",
+          "question": "In a row of 62 students, A is 19th from the left end. What is A's position from the right end?",
+          "options": [
+            "43",
+            "42",
+            "44",
+            "54"
+          ],
+          "answer": 2,
+          "explanation": "Position from right = 62 - 19 + 1 = 44.",
+          "id": 72
+        },
+        {
+          "subject": "Reasoning",
+          "question": "In a certain code language, every letter is shifted forward by +3 in the alphabet. How will 'BANK' be written?",
+          "options": [
+            "EDQN",
+            "DCPM",
+            "FERO",
+            "EDQP"
+          ],
+          "answer": 0,
+          "explanation": "Shifting each letter of BANK by +3 gives EDQN.",
+          "id": 73
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the missing number in the series: 4, 13, 31, 67, 139, ?",
+          "options": [
+            "281",
+            "278",
+            "283",
+            "289"
+          ],
+          "answer": 2,
+          "explanation": "Pattern: (Previous × 2) + 5. Next = 139 × 2 + 5 = 283.",
+          "id": 74
+        },
+        {
+          "subject": "Reasoning",
+          "question": "In a row of 57 students, A is 25th from the left end. What is A's position from the right end?",
+          "options": [
+            "32",
+            "38",
+            "23",
+            "33"
+          ],
+          "answer": 3,
+          "explanation": "Position from right = 57 - 25 + 1 = 33.",
+          "id": 75
+        }
+      ]
+    },
+    "police": {
+      "label": "WB Police Constable Official Pattern",
+      "pattern_note": "85 MCQs • 60 Mins • +1 / -0.25 Negative Marking (GK 25 + Math 25 + Reas 25 + Eng 10)",
+      "time_limit_minutes": 60,
+      "marks_per_q": 1.0,
+      "negative_mark": 0.25,
+      "total_questions": 85,
+      "max_marks": 85.0,
+      "questions": [
+        {
+          "subject": "GK & Polity",
+          "question": "Which Article empowers the President to declare a National Emergency?",
+          "options": [
+            "Article 370",
+            "Article 352",
+            "Article 360",
+            "Article 356"
+          ],
+          "answer": 1,
+          "explanation": "Article 352 deals with National Emergency.",
+          "id": 1
+        },
+        {
+          "subject": "History",
+          "question": "In which year did the Battle of Plassey take place?",
+          "options": [
+            "1757",
+            "1857",
+            "1773",
+            "1764"
+          ],
+          "answer": 0,
+          "explanation": "The Battle of Plassey was fought on 23 June 1757.",
+          "id": 2
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the SI unit of Electric Current?",
+          "options": [
+            "Watt",
+            "Ohm",
+            "Ampere",
+            "Volt"
+          ],
+          "answer": 2,
+          "explanation": "Ampere (A) is the SI unit of electric current.",
+          "id": 3
+        },
+        {
+          "subject": "General Science",
+          "question": "Which organ produces Insulin?",
+          "options": [
+            "Pancreas",
+            "Spleen",
+            "Liver",
+            "Kidney"
+          ],
+          "answer": 0,
+          "explanation": "Beta cells in the pancreas produce insulin.",
+          "id": 4
+        },
+        {
+          "subject": "Geography",
+          "question": "Indian Standard Time (IST) is based on which longitude?",
+          "options": [
+            "82°30' E",
+            "90°00' E",
+            "75°30' E",
+            "80°00' E"
+          ],
+          "answer": 0,
+          "explanation": "IST is based on 82.5° E longitude.",
+          "id": 5
+        },
+        {
+          "subject": "General Science",
+          "question": "Which gland is known as the 'Master Gland'?",
+          "options": [
+            "Adrenal Gland",
+            "Pituitary Gland",
+            "Thyroid Gland",
+            "Pancreas"
+          ],
+          "answer": 1,
+          "explanation": "Pituitary gland regulates other endocrine glands.",
+          "id": 6
+        },
+        {
+          "subject": "History",
+          "question": "Who founded the 'Indian National Army' (Azad Hind Fauj) first in Singapore in 1942?",
+          "options": [
+            "Subhas Chandra Bose",
+            "Rash Behari Bose",
+            "Shah Nawaz Khan",
+            "Mohan Singh (later led by Subhas Bose)"
+          ],
+          "answer": 3,
+          "explanation": "Captain Mohan Singh formed the first INA in 1942; Subhas Chandra Bose reorganized it in 1943.",
+          "id": 7
+        },
+        {
+          "subject": "General Science",
+          "question": "What is the normal blood pressure of a healthy adult human?",
+          "options": [
+            "150/100 mmHg",
+            "140/90 mmHg",
+            "100/60 mmHg",
+            "120/80 mmHg"
+          ],
+          "answer": 3,
+          "explanation": "Normal human systolic/diastolic blood pressure is 120/80 mmHg.",
+          "id": 8
+        },
+        {
+          "subject": "History",
+          "question": "Who wrote the patriotic song 'Karar Oi Louho Kopat'?",
+          "options": [
+            "Rabindranath Tagore",
+            "Dwijendralal Roy",
+            "Kazi Nazrul Islam",
+            "Atulprasad Sen"
+          ],
+          "answer": 2,
+          "explanation": "Rebel poet Kazi Nazrul Islam composed 'Karar Oi Louho Kopat' in 1922.",
+          "id": 9
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "The Panchayati Raj system was constitutionalized by which Amendment?",
+          "options": [
+            "86th Amendment",
+            "73rd Amendment",
+            "74th Amendment",
+            "42nd Amendment"
+          ],
+          "answer": 1,
+          "explanation": "73rd Amendment Act, 1992.",
+          "id": 10
+        },
+        {
+          "subject": "Geography",
+          "question": "How many districts are currently in West Bengal?",
+          "options": [
+            "23",
+            "25",
+            "21",
+            "19"
+          ],
+          "answer": 0,
+          "explanation": "West Bengal currently has 23 administrative districts.",
+          "id": 11
+        },
+        {
+          "subject": "Geography",
+          "question": "Which river is known as the 'Sorrow of Bengal'?",
+          "options": [
+            "Damodar",
+            "Hooghly",
+            "Kosi",
+            "Teesta"
+          ],
+          "answer": 0,
+          "explanation": "Damodar River was historically called Sorrow of Bengal.",
+          "id": 12
+        },
+        {
+          "subject": "Geography",
+          "question": "Chilika Lake, India's largest brackish water lagoon, is in:",
+          "options": [
+            "Andhra Pradesh",
+            "Odisha",
+            "West Bengal",
+            "Kerala"
+          ],
+          "answer": 1,
+          "explanation": "Chilika Lake is in Odisha.",
+          "id": 13
+        },
+        {
+          "subject": "General Science",
+          "question": "Which gas is released during respiration by humans and animals?",
+          "options": [
+            "Nitrogen",
+            "Carbon Dioxide",
+            "Oxygen",
+            "Hydrogen"
+          ],
+          "answer": 1,
+          "explanation": "Cellular respiration consumes oxygen and releases carbon dioxide (CO2).",
+          "id": 14
+        },
+        {
+          "subject": "Geography",
+          "question": "Which is the highest peak in West Bengal?",
+          "options": [
+            "Tiger Hill",
+            "Sandakphu (3,636 m)",
+            "Falut",
+            "Tonglu"
+          ],
+          "answer": 1,
+          "explanation": "Sandakphu on the Singalila Ridge in Darjeeling is West Bengal's highest peak.",
+          "id": 15
+        },
+        {
+          "subject": "History",
+          "question": "Where did Gautama Buddha deliver his first sermon?",
+          "options": [
+            "Lumbini",
+            "Bodh Gaya",
+            "Kushinagar",
+            "Sarnath"
+          ],
+          "answer": 3,
+          "explanation": "Buddha delivered his first sermon at Sarnath.",
+          "id": 16
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "In India, 'Money Bill' can only be introduced in:",
+          "options": [
+            "Rajya Sabha",
+            "Joint Sitting",
+            "Either House",
+            "Lok Sabha"
+          ],
+          "answer": 3,
+          "explanation": "Under Article 109/110, Money Bills originate only in Lok Sabha.",
+          "id": 17
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "What does 'FIR' stand for in policing?",
+          "options": [
+            "Final Investigation Report",
+            "First Incident Register",
+            "Formal Inquiry Record",
+            "First Information Report"
+          ],
+          "answer": 3,
+          "explanation": "An FIR is a written document prepared by police upon receiving information about a cognizable offence.",
+          "id": 18
+        },
+        {
+          "subject": "History",
+          "question": "Who wrote the famous book 'Anandamath'?",
+          "options": [
+            "Bankim Chandra Chattopadhyay",
+            "Dinabandhu Mitra",
+            "Sarat Chandra Chattopadhyay",
+            "Rabindranath Tagore"
+          ],
+          "answer": 0,
+          "explanation": "Bankim Chandra Chattopadhyay wrote Anandamath (1882).",
+          "id": 19
+        },
+        {
+          "subject": "History",
+          "question": "Who was the first martyr of the Indian freedom movement in Bengal hanged at age 18 in 1908?",
+          "options": [
+            "Khudiram Bose",
+            "Binoy Basu",
+            "Prafulla Chaki",
+            "Badal Gupta"
+          ],
+          "answer": 0,
+          "explanation": "Khudiram Bose was executed on 11 August 1908 in Muzaffarpur.",
+          "id": 20
+        },
+        {
+          "subject": "GK & Polity",
+          "question": "Which new criminal code replaced the Indian Penal Code (IPC) 1860 in India?",
+          "options": [
+            "None of these",
+            "Bharatiya Nyaya Sanhita (BNS), 2023",
+            "Bharatiya Sakshya Adhiniyam (BSA)",
+            "Bharatiya Nagarik Suraksha Sanhita (BNSS)"
+          ],
+          "answer": 1,
+          "explanation": "BNS 2023 replaced IPC; BNSS replaced CrPC; BSA replaced the Indian Evidence Act.",
+          "id": 21
+        },
+        {
+          "subject": "General Science",
+          "question": "Brass is an alloy of:",
+          "options": [
+            "Lead and Tin",
+            "Copper and Tin",
+            "Copper and Zinc",
+            "Iron and Carbon"
+          ],
+          "answer": 2,
+          "explanation": "Brass is made of Copper and Zinc.",
+          "id": 22
+        },
+        {
+          "subject": "History",
+          "question": "Which Gupta ruler is known as the 'Napoleon of India'?",
+          "options": [
+            "Skandagupta",
+            "Chandragupta II",
+            "Samudragupta",
+            "Chandragupta I"
+          ],
+          "answer": 2,
+          "explanation": "V.A. Smith called Samudragupta the 'Napoleon of India'.",
+          "id": 23
+        },
+        {
+          "subject": "General Science",
+          "question": "Which organelle is called the 'Powerhouse of the Cell'?",
+          "options": [
+            "Golgi Body",
+            "Mitochondria",
+            "Nucleus",
+            "Ribosome"
+          ],
+          "answer": 1,
+          "explanation": "Mitochondria generate ATP.",
+          "id": 24
+        },
+        {
+          "subject": "General Science",
+          "question": "Which vitamin deficiency causes Night Blindness?",
+          "options": [
+            "Vitamin C",
+            "Vitamin A",
+            "Vitamin B1",
+            "Vitamin D"
+          ],
+          "answer": 1,
+          "explanation": "Vitamin A (Retinol) deficiency leads to Nyctalopia (night blindness).",
+          "id": 25
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Find the difference between Compound Interest and Simple Interest on Rs 500 at 20% per annum for 2 years.",
+          "options": [
+            "18 Rs",
+            "19 Rs",
+            "30 Rs",
+            "20 Rs"
+          ],
+          "answer": 3,
+          "explanation": "2-year CI - SI = P × (R/100)² = 500 × (20/100)² = Rs 20.",
+          "id": 26
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A 300 m long train running at 90 km/hr crosses a 250 m long bridge. How much time will it take?",
+          "options": [
+            "22 sec",
+            "23 sec",
+            "16 sec",
+            "18 sec"
+          ],
+          "answer": 0,
+          "explanation": "Speed = 25 m/s. Total distance = 550 m. Time = 22 sec.",
+          "id": 27
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A boat's speed in still water is 20 km/hr and the stream's speed is 3 km/hr. How far will it travel upstream in 2 hours?",
+          "options": [
+            "31 km",
+            "34 km",
+            "44 km",
+            "24 km"
+          ],
+          "answer": 1,
+          "explanation": "Upstream speed = 20 - 3 = 17 km/hr. Distance = 34 km.",
+          "id": 28
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Pipe A can fill a tank in 10 hours and Pipe B can empty it in 20 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+          "options": [
+            "23 hrs",
+            "20 hrs",
+            "19 hrs",
+            "12 hrs"
+          ],
+          "answer": 1,
+          "explanation": "Net rate = 1/10 - 1/20 = 1/20 per hour -> 20 hours.",
+          "id": 29
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Two successive discounts of 20% and 30% are equivalent to a single discount of:",
+          "options": [
+            "44%",
+            "48%",
+            "46%",
+            "40%"
+          ],
+          "answer": 0,
+          "explanation": "Equivalent discount = 20 + 30 - (20×30)/100 = 44%.",
+          "id": 30
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If x + (1/x) = 17, find the value of x² + (1/x²).",
+          "options": [
+            "279",
+            "292",
+            "287",
+            "285"
+          ],
+          "answer": 2,
+          "explanation": "x² + 1/x² = k² - 2 = 17² - 2 = 287.",
+          "id": 31
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A shopkeeper marks an article at Rs 1350 (cost price Rs 1000) and gives a discount of 20%. Find his profit percentage.",
+          "options": [
+            "10%",
+            "8%",
+            "6%",
+            "12%"
+          ],
+          "answer": 1,
+          "explanation": "SP = Rs 1080. Profit% = ((1080-1000)/1000)×100 = 8%.",
+          "id": 32
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The present ages of A and B are in the ratio 3:5. After 4 years, the sum of their ages will be 48 years. What is A's present age?",
+          "options": [
+            "16 yrs",
+            "15 yrs",
+            "14 yrs",
+            "10 yrs"
+          ],
+          "answer": 1,
+          "explanation": "(3x + 4) + (5x + 4) = 48 => A's age = 15 yrs.",
+          "id": 33
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The HCF and LCM of two numbers are 12 and 420 respectively. If one number is 60, find the other number.",
+          "options": [
+            "80",
+            "84",
+            "81",
+            "94"
+          ],
+          "answer": 1,
+          "explanation": "Other number = (12 × 420) / 60 = 84.",
+          "id": 34
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If the price of sugar increases by 20%, by what percentage must a family reduce its consumption so that expenditure remains unchanged?",
+          "options": [
+            "17.67%",
+            "16.67%",
+            "22.67%",
+            "13.67%"
+          ],
+          "answer": 1,
+          "explanation": "Reduction % = [20 / (100 + 20)] × 100 = 16.67%.",
+          "id": 35
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A car travels from A to B at 20 km/hr and returns from B to A at 60 km/hr. Find the average speed for the whole journey.",
+          "options": [
+            "20 km/hr",
+            "24 km/hr",
+            "30 km/hr",
+            "28 km/hr"
+          ],
+          "answer": 2,
+          "explanation": "Average Speed = (2 × 20 × 60) / (20 + 60) = 30 km/hr.",
+          "id": 36
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Find the difference between Compound Interest and Simple Interest on Rs 400 at 10% per annum for 2 years.",
+          "options": [
+            "4 Rs",
+            "5 Rs",
+            "16 Rs",
+            "10 Rs"
+          ],
+          "answer": 0,
+          "explanation": "2-year CI - SI = P × (R/100)² = 400 × (10/100)² = Rs 4.",
+          "id": 37
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A 240 m long train running at 108 km/hr crosses a 120 m long bridge. How much time will it take?",
+          "options": [
+            "15 sec",
+            "18 sec",
+            "12 sec",
+            "13 sec"
+          ],
+          "answer": 2,
+          "explanation": "Speed = 30 m/s. Total distance = 360 m. Time = 12 sec.",
+          "id": 38
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A boat's speed in still water is 18 km/hr and the stream's speed is 3 km/hr. How far will it travel upstream in 5 hours?",
+          "options": [
+            "72 km",
+            "75 km",
+            "77 km",
+            "85 km"
+          ],
+          "answer": 1,
+          "explanation": "Upstream speed = 18 - 3 = 15 km/hr. Distance = 75 km.",
+          "id": 39
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Pipe A can fill a tank in 10 hours and Pipe B can empty it in 20 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+          "options": [
+            "20 hrs",
+            "26 hrs",
+            "32 hrs",
+            "18 hrs"
+          ],
+          "answer": 0,
+          "explanation": "Net rate = 1/10 - 1/20 = 1/20 per hour -> 20 hours.",
+          "id": 40
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Two successive discounts of 10% and 15% are equivalent to a single discount of:",
+          "options": [
+            "23.5%",
+            "17.5%",
+            "29.5%",
+            "20.5%"
+          ],
+          "answer": 0,
+          "explanation": "Equivalent discount = 10 + 15 - (10×15)/100 = 23.5%.",
+          "id": 41
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If x + (1/x) = 8, find the value of x² + (1/x²).",
+          "options": [
+            "65",
+            "62",
+            "54",
+            "72"
+          ],
+          "answer": 1,
+          "explanation": "x² + 1/x² = k² - 2 = 8² - 2 = 62.",
+          "id": 42
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A shopkeeper marks an article at Rs 1800 (cost price Rs 1200) and gives a discount of 10%. Find his profit percentage.",
+          "options": [
+            "27%",
+            "41%",
+            "35%",
+            "29%"
+          ],
+          "answer": 2,
+          "explanation": "SP = Rs 1620. Profit% = ((1620-1200)/1200)×100 = 35%.",
+          "id": 43
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The present ages of A and B are in the ratio 2:3. After 4 years, the sum of their ages will be 38 years. What is A's present age?",
+          "options": [
+            "12 yrs",
+            "2 yrs",
+            "7 yrs",
+            "4 yrs"
+          ],
+          "answer": 0,
+          "explanation": "(2x + 4) + (3x + 4) = 38 => A's age = 12 yrs.",
+          "id": 44
+        },
+        {
+          "subject": "Mathematics",
+          "question": "The HCF and LCM of two numbers are 15 and 180 respectively. If one number is 45, find the other number.",
+          "options": [
+            "60",
+            "75",
+            "70",
+            "55"
+          ],
+          "answer": 0,
+          "explanation": "Other number = (15 × 180) / 45 = 60.",
+          "id": 45
+        },
+        {
+          "subject": "Mathematics",
+          "question": "If the price of sugar increases by 50%, by what percentage must a family reduce its consumption so that expenditure remains unchanged?",
+          "options": [
+            "39.33%",
+            "33.33%",
+            "27.33%",
+            "23.33%"
+          ],
+          "answer": 1,
+          "explanation": "Reduction % = [50 / (100 + 50)] × 100 = 33.33%.",
+          "id": 46
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A car travels from A to B at 15 km/hr and returns from B to A at 30 km/hr. Find the average speed for the whole journey.",
+          "options": [
+            "32 km/hr",
+            "20 km/hr",
+            "35 km/hr",
+            "16 km/hr"
+          ],
+          "answer": 1,
+          "explanation": "Average Speed = (2 × 15 × 30) / (15 + 30) = 20 km/hr.",
+          "id": 47
+        },
+        {
+          "subject": "Mathematics",
+          "question": "Find the difference between Compound Interest and Simple Interest on Rs 300 at 20% per annum for 2 years.",
+          "options": [
+            "22 Rs",
+            "2 Rs",
+            "12 Rs",
+            "11 Rs"
+          ],
+          "answer": 2,
+          "explanation": "2-year CI - SI = P × (R/100)² = 300 × (20/100)² = Rs 12.",
+          "id": 48
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A 180 m long train running at 90 km/hr crosses a 395 m long bridge. How much time will it take?",
+          "options": [
+            "25 sec",
+            "23 sec",
+            "20 sec",
+            "22 sec"
+          ],
+          "answer": 1,
+          "explanation": "Speed = 25 m/s. Total distance = 575 m. Time = 23 sec.",
+          "id": 49
+        },
+        {
+          "subject": "Mathematics",
+          "question": "A boat's speed in still water is 18 km/hr and the stream's speed is 3 km/hr. How far will it travel upstream in 2 hours?",
+          "options": [
+            "30 km",
+            "45 km",
+            "31 km",
+            "40 km"
+          ],
+          "answer": 0,
+          "explanation": "Upstream speed = 18 - 3 = 15 km/hr. Distance = 30 km.",
+          "id": 50
+        },
+        {
+          "subject": "Reasoning",
+          "question": "If South-East becomes North, North-East becomes West, then West becomes:",
+          "options": [
+            "South-East",
+            "North-East",
+            "North-West",
+            "South-West"
+          ],
+          "answer": 0,
+          "explanation": "Each direction rotates 135° clockwise; West + 135° clockwise = South-East.",
+          "id": 51
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the odd one out: Mercury, Venus, Moon, Mars",
+          "options": [
+            "Moon",
+            "Mars",
+            "Venus",
+            "Mercury"
+          ],
+          "answer": 0,
+          "explanation": "Moon is a natural satellite; the others are planets.",
+          "id": 52
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Ravi walks 10 m North, turns right and walks 10 m, then turns right and walks 10 m. Which direction is he facing now?",
+          "options": [
+            "North",
+            "South",
+            "West",
+            "East"
+          ],
+          "answer": 1,
+          "explanation": "North -> Right (East) -> Right (South).",
+          "id": 53
+        },
+        {
+          "subject": "Reasoning",
+          "question": "A is taller than B, C is shorter than A, D is taller than E but shorter than B. Who is the tallest?",
+          "options": [
+            "B",
+            "A",
+            "D",
+            "C"
+          ],
+          "answer": 1,
+          "explanation": "A > B > D > E and A > C, so A is definitely the tallest.",
+          "id": 54
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Which word CANNOT be formed using the letters of 'CONSTITUTION'?",
+          "options": [
+            "COUNT",
+            "TUITION",
+            "STATION",
+            "NOON"
+          ],
+          "answer": 2,
+          "explanation": "'STATION' requires the letter 'A', which is not in 'CONSTITUTION'.",
+          "id": 55
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the odd one out: Triangle, Square, Rectangle, Cube",
+          "options": [
+            "Square",
+            "Rectangle",
+            "Cube",
+            "Triangle"
+          ],
+          "answer": 2,
+          "explanation": "Cube is a 3D solid figure; the others are 2D plane figures.",
+          "id": 56
+        },
+        {
+          "subject": "Reasoning",
+          "question": "A clock shows 3:00. What is the angle between the hour hand and the minute hand?",
+          "options": [
+            "75°",
+            "60°",
+            "120°",
+            "90°"
+          ],
+          "answer": 3,
+          "explanation": "At 3:00, the hands are 3 divisions apart: 3 × 30° = 90°.",
+          "id": 57
+        },
+        {
+          "subject": "Reasoning",
+          "question": "If '+' means '×', '×' means '-', '-' means '÷', and '÷' means '+', then find: 8 + 4 × 6 - 2 ÷ 3",
+          "options": [
+            "28",
+            "30",
+            "35",
+            "32"
+          ],
+          "answer": 3,
+          "explanation": "8 × 4 - 6 ÷ 2 + 3 = 32 - 3 + 3 = 32.",
+          "id": 58
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Statements: All pens are books. All books are papers. Conclusion: All pens are papers.",
+          "options": [
+            "Cannot be determined",
+            "Definitely False",
+            "Partially True",
+            "Definitely True"
+          ],
+          "answer": 3,
+          "explanation": "Since Pens ⊂ Books ⊂ Papers, All pens are definitely papers.",
+          "id": 59
+        },
+        {
+          "subject": "Reasoning",
+          "question": "In a row of 40 students, Priya is 15th from the left end. What is her rank from the right end?",
+          "options": [
+            "25th",
+            "26th",
+            "24th",
+            "27th"
+          ],
+          "answer": 1,
+          "explanation": "Rank from right = Total - Rank from left + 1 = 40 - 15 + 1 = 26th.",
+          "id": 60
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Pointing to a photograph, a man said, 'I have no brother or sister, but that man's father is my father's son.' Whose photograph was it?",
+          "options": [
+            "His own",
+            "His son's",
+            "His father's",
+            "His nephew's"
+          ],
+          "answer": 1,
+          "explanation": "'My father's son' (with no brother/sister) = the speaker himself. So that man's father = speaker -> his son.",
+          "id": 61
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the missing term: AZ, BY, CX, DW, ?",
+          "options": [
+            "EW",
+            "EV",
+            "FU",
+            "EU"
+          ],
+          "answer": 1,
+          "explanation": "First letter +1 (A,B,C,D,E); Second letter -1 (Z,Y,X,W,V) -> EV.",
+          "id": 62
+        },
+        {
+          "subject": "Reasoning",
+          "question": "If 'WATER' is coded as 'YCVGT', how is 'FIRE' coded in the same language?",
+          "options": [
+            "GJTG",
+            "HKUF",
+            "HKTG",
+            "GJSF"
+          ],
+          "answer": 2,
+          "explanation": "Each letter shifts by +2: F(+2)=H, I(+2)=K, R(+2)=T, E(+2)=G -> HKTG.",
+          "id": 63
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the missing number: 3, 7, 15, 31, 63, ?",
+          "options": [
+            "125",
+            "128",
+            "127",
+            "129"
+          ],
+          "answer": 2,
+          "explanation": "Pattern: ×2 + 1. 63 × 2 + 1 = 127.",
+          "id": 64
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Complete the analogy: 8 : 64 :: 12 : ?",
+          "options": [
+            "156",
+            "144",
+            "120",
+            "132"
+          ],
+          "answer": 1,
+          "explanation": "Square relationship: 8² = 64, 12² = 144.",
+          "id": 65
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the missing number in the series: 6, 15, 33, 69, 141, ?",
+          "options": [
+            "295",
+            "284",
+            "277",
+            "285"
+          ],
+          "answer": 3,
+          "explanation": "Pattern: (Previous × 2) + 3. Next = 141 × 2 + 3 = 285.",
+          "id": 66
+        },
+        {
+          "subject": "Reasoning",
+          "question": "In a row of 48 students, A is 13th from the left end. What is A's position from the right end?",
+          "options": [
+            "31",
+            "36",
+            "28",
+            "51"
+          ],
+          "answer": 1,
+          "explanation": "Position from right = 48 - 13 + 1 = 36.",
+          "id": 67
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the missing number in the series: 7, 15, 31, 63, 127, ?",
+          "options": [
+            "270",
+            "260",
+            "252",
+            "255"
+          ],
+          "answer": 3,
+          "explanation": "Pattern: (Previous × 2) + 1. Next = 127 × 2 + 1 = 255.",
+          "id": 68
+        },
+        {
+          "subject": "Reasoning",
+          "question": "In a row of 35 students, A is 26th from the left end. What is A's position from the right end?",
+          "options": [
+            "6",
+            "2",
+            "10",
+            "5"
+          ],
+          "answer": 2,
+          "explanation": "Position from right = 35 - 26 + 1 = 10.",
+          "id": 69
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the missing number in the series: 6, 17, 39, 83, 171, ?",
+          "options": [
+            "341",
+            "357",
+            "347",
+            "350"
+          ],
+          "answer": 2,
+          "explanation": "Pattern: (Previous × 2) + 5. Next = 171 × 2 + 5 = 347.",
+          "id": 70
+        },
+        {
+          "subject": "Reasoning",
+          "question": "Find the next term in the series: 50, 65, 82, 101, ?",
+          "options": [
+            "122",
+            "130",
+            "118",
+            "125"
+          ],
+          "answer": 0,
+          "explanation": "Pattern: n² + 1 starting from n=7. Next = 11² + 1 = 122.",
+          "id": 71
+        },
+        {
+          "subject": "Reasoning",
+          "question": "In a row of 48 students, A is 12th from the left end. What is A's position from the right end?",
+          "options": [
+            "40",
+            "43",
+            "29",
+            "37"
+          ],
+          "answer": 3,
+          "explanation": "Position from right = 48 - 12 + 1 = 37.",
+          "id": 72
+        },
+        {
+          "subject": "Reasoning",
+          "question": "In a row of 45 students, A is 14th from the left end. What is A's position from the right end?",
+          "options": [
+            "35",
+            "44",
+            "32",
+            "37"
+          ],
+          "answer": 2,
+          "explanation": "Position from right = 45 - 14 + 1 = 32.",
+          "id": 73
+        },
+        {
+          "subject": "Reasoning",
+          "question": "In a row of 53 students, A is 23th from the left end. What is A's position from the right end?",
+          "options": [
+            "31",
+            "39",
+            "34",
+            "46"
+          ],
+          "answer": 0,
+          "explanation": "Position from right = 53 - 23 + 1 = 31.",
+          "id": 74
+        },
+        {
+          "subject": "Reasoning",
+          "question": "In a row of 56 students, A is 22th from the left end. What is A's position from the right end?",
+          "options": [
+            "25",
+            "34",
+            "32",
+            "35"
+          ],
+          "answer": 3,
+          "explanation": "Position from right = 56 - 22 + 1 = 35.",
+          "id": 75
+        },
+        {
+          "subject": "English",
+          "question": "Meaning of the idiom 'Once in a blue moon':",
+          "options": [
+            "Very rarely",
+            "Every month",
+            "Frequently",
+            "Never"
+          ],
+          "answer": 0,
+          "explanation": "'Once in a blue moon' means something that happens very rarely.",
+          "id": 76
+        },
+        {
+          "subject": "English",
+          "question": "One-word substitution for 'A person who knows many languages':",
+          "options": [
+            "Linguist",
+            "Lexicographer",
+            "Polyglot",
+            "Orator"
+          ],
+          "answer": 2,
+          "explanation": "A polyglot is someone who speaks or uses several languages.",
+          "id": 77
+        },
+        {
+          "subject": "English",
+          "question": "Fill in the blank: He is senior _____ me by two years.",
+          "options": [
+            "from",
+            "to",
+            "with",
+            "than"
+          ],
+          "answer": 1,
+          "explanation": "Latin comparatives like senior, junior, superior, inferior take 'to', not 'than'.",
+          "id": 78
+        },
+        {
+          "subject": "English",
+          "question": "Fill in the blank: Neither Ram nor his friends _____ present today.",
+          "options": [
+            "was",
+            "is",
+            "were",
+            "has"
+          ],
+          "answer": 2,
+          "explanation": "With 'Neither...nor', the verb agrees with the nearer subject ('friends' -> plural 'were').",
+          "id": 79
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct antonym of 'OPTIMISTIC':",
+          "options": [
+            "Hopeful",
+            "Confident",
+            "Pessimistic",
+            "Cheerful"
+          ],
+          "answer": 2,
+          "explanation": "'Pessimistic' is the direct opposite of 'Optimistic'.",
+          "id": 80
+        },
+        {
+          "subject": "English",
+          "question": "One-word substitution for 'One who cannot be corrected':",
+          "options": [
+            "Invincible",
+            "Incorrigible",
+            "Inevitable",
+            "Infallible"
+          ],
+          "answer": 1,
+          "explanation": "'Incorrigible' means not able to be corrected or reformed.",
+          "id": 81
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct synonym of 'CANDID':",
+          "options": [
+            "Deceitful",
+            "Cautious",
+            "Secretive",
+            "Frank"
+          ],
+          "answer": 3,
+          "explanation": "'Candid' means truthful and straightforward; 'Frank'.",
+          "id": 82
+        },
+        {
+          "subject": "English",
+          "question": "One-word substitution for 'One who cannot be corrected':",
+          "options": [
+            "Inevitable",
+            "Invincible",
+            "Incorrigible",
+            "Infallible"
+          ],
+          "answer": 2,
+          "explanation": "'Incorrigible' means not able to be corrected or reformed.",
+          "id": 83
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct synonym of 'PRUDENT':",
+          "options": [
+            "Foolish",
+            "Reckless",
+            "Wise",
+            "Hasty"
+          ],
+          "answer": 2,
+          "explanation": "'Prudent' means acting with or showing care and thought for the future.",
+          "id": 84
+        },
+        {
+          "subject": "English",
+          "question": "Choose the correct antonym of 'TRANSPARENT':",
+          "options": [
+            "Clear",
+            "Visible",
+            "Lucid",
+            "Opaque"
+          ],
+          "answer": 3,
+          "explanation": "'Opaque' means not able to be seen through, opposite of transparent.",
+          "id": 85
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "subject": "General Science",
+      "question": "Which polymer is used in making non-stick cookware coatings?",
+      "options": [
+        "PVC",
+        "Nylon-6,6",
+        "Bakelite",
+        "Teflon (PTFE)"
+      ],
+      "answer": 3,
+      "explanation": "Polytetrafluoroethylene (Teflon) is used for non-stick cookware.",
+      "id": 1
+    },
+    {
+      "subject": "Geography",
+      "question": "Which soil is most suitable for cotton cultivation in India?",
+      "options": [
+        "Red Soil",
+        "Alluvial Soil",
+        "Laterite Soil",
+        "Black Soil (Regur)"
+      ],
+      "answer": 3,
+      "explanation": "Black Regur soil retains moisture well for cotton.",
+      "id": 2
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Which body replaced the Planning Commission in India in 2015?",
+      "options": [
+        "NABARD",
+        "NITI Aayog",
+        "SEBI",
+        "Finance Commission"
+      ],
+      "answer": 1,
+      "explanation": "NITI Aayog was formed on 1 January 2015.",
+      "id": 3
+    },
+    {
+      "subject": "General Science",
+      "question": "Which blood vessel carries oxygenated blood from lungs to heart?",
+      "options": [
+        "Pulmonary Artery",
+        "Aorta",
+        "Vena Cava",
+        "Pulmonary Vein"
+      ],
+      "answer": 3,
+      "explanation": "Pulmonary veins carry oxygenated blood to the left atrium.",
+      "id": 4
+    },
+    {
+      "subject": "Geography",
+      "question": "Which is the largest river island in the world, located in Assam?",
+      "options": [
+        "Sagar",
+        "Majuli",
+        "Diu",
+        "Umananda"
+      ],
+      "answer": 1,
+      "explanation": "Majuli on the Brahmaputra is the world's largest river island.",
+      "id": 5
+    },
+    {
+      "subject": "General Science",
+      "question": "What is the chemical formula of Baking Soda?",
+      "options": [
+        "NaHCO3",
+        "NaOH",
+        "CaOCl2",
+        "Na2CO3"
+      ],
+      "answer": 0,
+      "explanation": "Sodium Bicarbonate (NaHCO3).",
+      "id": 6
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Which Article empowers the President to declare a National Emergency?",
+      "options": [
+        "Article 352",
+        "Article 356",
+        "Article 360",
+        "Article 370"
+      ],
+      "answer": 0,
+      "explanation": "Article 352 deals with National Emergency.",
+      "id": 7
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Which Amendment lowered the voting age from 21 to 18 years?",
+      "options": [
+        "61st Amendment",
+        "44th Amendment",
+        "73rd Amendment",
+        "42nd Amendment"
+      ],
+      "answer": 0,
+      "explanation": "The 61st Amendment Act, 1988 lowered voting age to 18.",
+      "id": 8
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Which colour on the Indian National Flag stands for courage and sacrifice?",
+      "options": [
+        "Navy Blue",
+        "Saffron (Kesari)",
+        "Green",
+        "White"
+      ],
+      "answer": 1,
+      "explanation": "Saffron represents strength, courage, and sacrifice.",
+      "id": 9
+    },
+    {
+      "subject": "General Science",
+      "question": "Which acid is present in human stomach (gastric juice) to aid digestion?",
+      "options": [
+        "Acetic Acid",
+        "Nitric Acid",
+        "Sulphuric Acid",
+        "Hydrochloric Acid (HCl)"
+      ],
+      "answer": 3,
+      "explanation": "HCl kills bacteria and activates pepsinogen in the stomach.",
+      "id": 10
+    },
+    {
+      "subject": "History",
+      "question": "The Permanent Settlement of Bengal (1793) was introduced by:",
+      "options": [
+        "Lord Dalhousie",
+        "Lord Wellesley",
+        "Lord Cornwallis",
+        "Robert Clive"
+      ],
+      "answer": 2,
+      "explanation": "Lord Cornwallis introduced Permanent Settlement in 1793.",
+      "id": 11
+    },
+    {
+      "subject": "Geography",
+      "question": "Hirakud Dam is built across which river?",
+      "options": [
+        "Krishna",
+        "Narmada",
+        "Godavari",
+        "Mahanadi"
+      ],
+      "answer": 3,
+      "explanation": "Hirakud Dam in Odisha is across the Mahanadi River.",
+      "id": 12
+    },
+    {
+      "subject": "General Science",
+      "question": "What is the unit of Electrical Resistance?",
+      "options": [
+        "Ampere",
+        "Farad",
+        "Ohm",
+        "Volt"
+      ],
+      "answer": 2,
+      "explanation": "Electrical resistance is measured in Ohms.",
+      "id": 13
+    },
+    {
+      "subject": "Geography",
+      "question": "Which state has the longest coastline in India?",
+      "options": [
+        "Maharashtra",
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Gujarat"
+      ],
+      "answer": 3,
+      "explanation": "Gujarat has the longest coastline (~1,600 km).",
+      "id": 14
+    },
+    {
+      "subject": "General Science",
+      "question": "Brass is an alloy of:",
+      "options": [
+        "Copper and Tin",
+        "Copper and Zinc",
+        "Lead and Tin",
+        "Iron and Carbon"
+      ],
+      "answer": 1,
+      "explanation": "Brass is made of Copper and Zinc.",
+      "id": 15
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "Who is known as the 'Father of the Indian Constitution'?",
+      "options": [
+        "Dr. Rajendra Prasad",
+        "Jawaharlal Nehru",
+        "Dr. B.R. Ambedkar",
+        "B.N. Rau"
+      ],
+      "answer": 2,
+      "explanation": "Dr. B.R. Ambedkar chaired the Drafting Committee.",
+      "id": 16
+    },
+    {
+      "subject": "General Science",
+      "question": "Which lens is used to correct Myopia (short-sightedness)?",
+      "options": [
+        "Bifocal Lens",
+        "Cylindrical Lens",
+        "Convex Lens",
+        "Concave Lens"
+      ],
+      "answer": 3,
+      "explanation": "A diverging concave lens corrects myopia.",
+      "id": 17
+    },
+    {
+      "subject": "Geography",
+      "question": "Which line demarcates the boundary between India and China (Eastern Sector)?",
+      "options": [
+        "Durand Line",
+        "Radcliffe Line",
+        "Line of Control",
+        "McMahon Line"
+      ],
+      "answer": 3,
+      "explanation": "The McMahon Line (1914) demarcates Arunachal Pradesh/India and Tibet/China.",
+      "id": 18
+    },
+    {
+      "subject": "Geography",
+      "question": "Indian Standard Time (IST) is based on which longitude?",
+      "options": [
+        "80°00' E",
+        "90°00' E",
+        "82°30' E",
+        "75°30' E"
+      ],
+      "answer": 2,
+      "explanation": "IST is based on 82.5° E longitude.",
+      "id": 19
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "When was the first passenger train in India run (between Bombay and Thane)?",
+      "options": [
+        "16 April 1853",
+        "1 January 1851",
+        "26 January 1857",
+        "15 August 1854"
+      ],
+      "answer": 0,
+      "explanation": "The first passenger train ran 34 km from Bori Bunder (Bombay) to Thane on 16 April 1853.",
+      "id": 20
+    },
+    {
+      "subject": "General Science",
+      "question": "Which mirror is used as a rear-view mirror in vehicles?",
+      "options": [
+        "Plane Mirror",
+        "Convex Mirror",
+        "Parabolic Mirror",
+        "Concave Mirror"
+      ],
+      "answer": 1,
+      "explanation": "Convex mirrors give a wider field of view.",
+      "id": 21
+    },
+    {
+      "subject": "History",
+      "question": "Which Gupta ruler is known as the 'Napoleon of India'?",
+      "options": [
+        "Skandagupta",
+        "Samudragupta",
+        "Chandragupta II",
+        "Chandragupta I"
+      ],
+      "answer": 1,
+      "explanation": "V.A. Smith called Samudragupta the 'Napoleon of India'.",
+      "id": 22
+    },
+    {
+      "subject": "General Science",
+      "question": "What is the SI unit of Electric Current?",
+      "options": [
+        "Volt",
+        "Ampere",
+        "Ohm",
+        "Watt"
+      ],
+      "answer": 1,
+      "explanation": "Ampere (A) is the SI unit of electric current.",
+      "id": 23
+    },
+    {
+      "subject": "Geography",
+      "question": "Which wind system brings the majority of rainfall to India?",
+      "options": [
+        "South-West Monsoon",
+        "Western Disturbances",
+        "North-East Monsoon",
+        "Trade Winds"
+      ],
+      "answer": 0,
+      "explanation": "South-West Monsoon brings ~75% of India's annual rainfall.",
+      "id": 24
+    },
+    {
+      "subject": "History",
+      "question": "Who founded the 'Brahmo Samaj' in 1828?",
+      "options": [
+        "Swami Vivekananda",
+        "Dayananda Saraswati",
+        "Ishwar Chandra Vidyasagar",
+        "Raja Ram Mohan Roy"
+      ],
+      "answer": 3,
+      "explanation": "Raja Ram Mohan Roy founded the Brahmo Samaj in Calcutta in 1828.",
+      "id": 25
+    },
+    {
+      "subject": "GK & Polity",
+      "question": "The 'Anti-Defection Law' is contained in which Schedule of the Indian Constitution?",
+      "options": [
+        "Eighth Schedule",
+        "Eleventh Schedule",
+        "Tenth Schedule",
+        "Ninth Schedule"
+      ],
+      "answer": 2,
+      "explanation": "Added by the 52nd Amendment Act, 1985, the Tenth Schedule deals with anti-defection.",
+      "id": 26
+    },
+    {
+      "subject": "Geography",
+      "question": "Chilika Lake, India's largest brackish water lagoon, is in:",
+      "options": [
+        "Kerala",
+        "West Bengal",
+        "Andhra Pradesh",
+        "Odisha"
+      ],
+      "answer": 3,
+      "explanation": "Chilika Lake is in Odisha.",
+      "id": 27
+    },
+    {
+      "subject": "Geography",
+      "question": "Which river is known as the 'Sorrow of Bengal'?",
+      "options": [
+        "Hooghly",
+        "Teesta",
+        "Damodar",
+        "Kosi"
+      ],
+      "answer": 2,
+      "explanation": "Damodar River was historically called Sorrow of Bengal.",
+      "id": 28
+    },
+    {
+      "subject": "History",
+      "question": "Who founded the 'Forward Bloc' in 1939?",
+      "options": [
+        "Bhagat Singh",
+        "Subhas Chandra Bose",
+        "Jawaharlal Nehru",
+        "Chittaranjan Das"
+      ],
+      "answer": 1,
+      "explanation": "Subhas Chandra Bose founded the All India Forward Bloc in 1939.",
+      "id": 29
+    },
+    {
+      "subject": "General Science",
+      "question": "Which organelle is called the 'Powerhouse of the Cell'?",
+      "options": [
+        "Golgi Body",
+        "Mitochondria",
+        "Ribosome",
+        "Nucleus"
+      ],
+      "answer": 1,
+      "explanation": "Mitochondria generate ATP.",
+      "id": 30
+    },
+    {
+      "subject": "Mathematics",
+      "question": "Find the difference between Compound Interest and Simple Interest on Rs 3200 at 5% per annum for 2 years.",
+      "options": [
+        "14 Rs",
+        "8 Rs",
+        "23 Rs",
+        "4 Rs"
+      ],
+      "answer": 1,
+      "explanation": "2-year CI - SI = P × (R/100)² = 3200 × (5/100)² = Rs 8.",
+      "id": 31
+    },
+    {
+      "subject": "Mathematics",
+      "question": "A 200 m long train running at 108 km/hr crosses a 220 m long bridge. How much time will it take?",
+      "options": [
+        "19 sec",
+        "14 sec",
+        "17 sec",
+        "20 sec"
+      ],
+      "answer": 1,
+      "explanation": "Speed = 30 m/s. Total distance = 420 m. Time = 14 sec.",
+      "id": 32
+    },
+    {
+      "subject": "Mathematics",
+      "question": "A boat's speed in still water is 15 km/hr and the stream's speed is 3 km/hr. How far will it travel upstream in 4 hours?",
+      "options": [
+        "58 km",
+        "54 km",
+        "56 km",
+        "48 km"
+      ],
+      "answer": 3,
+      "explanation": "Upstream speed = 15 - 3 = 12 km/hr. Distance = 48 km.",
+      "id": 33
+    },
+    {
+      "subject": "Mathematics",
+      "question": "Pipe A can fill a tank in 15 hours and Pipe B can empty it in 30 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+      "options": [
+        "45 hrs",
+        "30 hrs",
+        "25 hrs",
+        "24 hrs"
+      ],
+      "answer": 1,
+      "explanation": "Net rate = 1/15 - 1/30 = 1/30 per hour -> 30 hours.",
+      "id": 34
+    },
+    {
+      "subject": "Mathematics",
+      "question": "Two successive discounts of 15% and 20% are equivalent to a single discount of:",
+      "options": [
+        "32%",
+        "36%",
+        "24%",
+        "38%"
+      ],
+      "answer": 0,
+      "explanation": "Equivalent discount = 15 + 20 - (15×20)/100 = 32%.",
+      "id": 35
+    },
+    {
+      "subject": "Mathematics",
+      "question": "If x + (1/x) = 14, find the value of x² + (1/x²).",
+      "options": [
+        "194",
+        "188",
+        "195",
+        "197"
+      ],
+      "answer": 0,
+      "explanation": "x² + 1/x² = k² - 2 = 14² - 2 = 194.",
+      "id": 36
+    },
+    {
+      "subject": "Mathematics",
+      "question": "A shopkeeper marks an article at Rs 750 (cost price Rs 600) and gives a discount of 10%. Find his profit percentage.",
+      "options": [
+        "24%",
+        "15%",
+        "12%",
+        "6%"
+      ],
+      "answer": 2,
+      "explanation": "SP = Rs 675. Profit% = ((675-600)/600)×100 = 12%.",
+      "id": 37
+    },
+    {
+      "subject": "Mathematics",
+      "question": "The present ages of A and B are in the ratio 2:3. After 8 years, the sum of their ages will be 41 years. What is A's present age?",
+      "options": [
+        "20 yrs",
+        "16 yrs",
+        "18 yrs",
+        "10 yrs"
+      ],
+      "answer": 3,
+      "explanation": "(2x + 8) + (3x + 8) = 41 => A's age = 10 yrs.",
+      "id": 38
+    },
+    {
+      "subject": "Mathematics",
+      "question": "The HCF and LCM of two numbers are 15 and 300 respectively. If one number is 60, find the other number.",
+      "options": [
+        "75",
+        "72",
+        "81",
+        "79"
+      ],
+      "answer": 0,
+      "explanation": "Other number = (15 × 300) / 60 = 75.",
+      "id": 39
+    },
+    {
+      "subject": "Mathematics",
+      "question": "If the price of sugar increases by 20%, by what percentage must a family reduce its consumption so that expenditure remains unchanged?",
+      "options": [
+        "28.67%",
+        "16.67%",
+        "26.67%",
+        "12.67%"
+      ],
+      "answer": 1,
+      "explanation": "Reduction % = [20 / (100 + 20)] × 100 = 16.67%.",
+      "id": 40
+    },
+    {
+      "subject": "Mathematics",
+      "question": "A car travels from A to B at 30 km/hr and returns from B to A at 60 km/hr. Find the average speed for the whole journey.",
+      "options": [
+        "43 km/hr",
+        "34 km/hr",
+        "37 km/hr",
+        "40 km/hr"
+      ],
+      "answer": 3,
+      "explanation": "Average Speed = (2 × 30 × 60) / (30 + 60) = 40 km/hr.",
+      "id": 41
+    },
+    {
+      "subject": "Mathematics",
+      "question": "Find the difference between Compound Interest and Simple Interest on Rs 4800 at 5% per annum for 2 years.",
+      "options": [
+        "18 Rs",
+        "6 Rs",
+        "12 Rs",
+        "9 Rs"
+      ],
+      "answer": 2,
+      "explanation": "2-year CI - SI = P × (R/100)² = 4800 × (5/100)² = Rs 12.",
+      "id": 42
+    },
+    {
+      "subject": "Mathematics",
+      "question": "A 150 m long train running at 72 km/hr crosses a 330 m long bridge. How much time will it take?",
+      "options": [
+        "36 sec",
+        "39 sec",
+        "24 sec",
+        "27 sec"
+      ],
+      "answer": 2,
+      "explanation": "Speed = 20 m/s. Total distance = 480 m. Time = 24 sec.",
+      "id": 43
+    },
+    {
+      "subject": "Mathematics",
+      "question": "A boat's speed in still water is 18 km/hr and the stream's speed is 2 km/hr. How far will it travel upstream in 2 hours?",
+      "options": [
+        "32 km",
+        "40 km",
+        "34 km",
+        "28 km"
+      ],
+      "answer": 0,
+      "explanation": "Upstream speed = 18 - 2 = 16 km/hr. Distance = 32 km.",
+      "id": 44
+    },
+    {
+      "subject": "Mathematics",
+      "question": "Pipe A can fill a tank in 10 hours and Pipe B can empty it in 20 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+      "options": [
+        "24 hrs",
+        "20 hrs",
+        "28 hrs",
+        "35 hrs"
+      ],
+      "answer": 1,
+      "explanation": "Net rate = 1/10 - 1/20 = 1/20 per hour -> 20 hours.",
+      "id": 45
+    },
+    {
+      "subject": "Reasoning",
+      "question": "If '+' means '×', '×' means '-', '-' means '÷', and '÷' means '+', then find: 8 + 4 × 6 - 2 ÷ 3",
+      "options": [
+        "32",
+        "28",
+        "30",
+        "35"
+      ],
+      "answer": 0,
+      "explanation": "8 × 4 - 6 ÷ 2 + 3 = 32 - 3 + 3 = 32.",
+      "id": 46
+    },
+    {
+      "subject": "Reasoning",
+      "question": "A is taller than B, C is shorter than A, D is taller than E but shorter than B. Who is the tallest?",
+      "options": [
+        "D",
+        "B",
+        "C",
+        "A"
+      ],
+      "answer": 3,
+      "explanation": "A > B > D > E and A > C, so A is definitely the tallest.",
+      "id": 47
+    },
+    {
+      "subject": "Reasoning",
+      "question": "Find the missing term: AZ, BY, CX, DW, ?",
+      "options": [
+        "FU",
+        "EV",
+        "EU",
+        "EW"
+      ],
+      "answer": 1,
+      "explanation": "First letter +1 (A,B,C,D,E); Second letter -1 (Z,Y,X,W,V) -> EV.",
+      "id": 48
+    },
+    {
+      "subject": "Reasoning",
+      "question": "Ravi walks 10 m North, turns right and walks 10 m, then turns right and walks 10 m. Which direction is he facing now?",
+      "options": [
+        "West",
+        "North",
+        "South",
+        "East"
+      ],
+      "answer": 2,
+      "explanation": "North -> Right (East) -> Right (South).",
+      "id": 49
+    },
+    {
+      "subject": "Reasoning",
+      "question": "If 'WATER' is coded as 'YCVGT', how is 'FIRE' coded in the same language?",
+      "options": [
+        "HKTG",
+        "GJTG",
+        "GJSF",
+        "HKUF"
+      ],
+      "answer": 0,
+      "explanation": "Each letter shifts by +2: F(+2)=H, I(+2)=K, R(+2)=T, E(+2)=G -> HKTG.",
+      "id": 50
+    },
+    {
+      "subject": "Reasoning",
+      "question": "If South-East becomes North, North-East becomes West, then West becomes:",
+      "options": [
+        "North-West",
+        "South-East",
+        "South-West",
+        "North-East"
+      ],
+      "answer": 1,
+      "explanation": "Each direction rotates 135° clockwise; West + 135° clockwise = South-East.",
+      "id": 51
+    },
+    {
+      "subject": "Reasoning",
+      "question": "Which word CANNOT be formed using the letters of 'CONSTITUTION'?",
+      "options": [
+        "STATION",
+        "COUNT",
+        "NOON",
+        "TUITION"
+      ],
+      "answer": 0,
+      "explanation": "'STATION' requires the letter 'A', which is not in 'CONSTITUTION'.",
+      "id": 52
+    },
+    {
+      "subject": "Reasoning",
+      "question": "Complete the analogy: 8 : 64 :: 12 : ?",
+      "options": [
+        "156",
+        "144",
+        "120",
+        "132"
+      ],
+      "answer": 1,
+      "explanation": "Square relationship: 8² = 64, 12² = 144.",
+      "id": 53
+    },
+    {
+      "subject": "Reasoning",
+      "question": "Find the odd one out: Mercury, Venus, Moon, Mars",
+      "options": [
+        "Moon",
+        "Mars",
+        "Mercury",
+        "Venus"
+      ],
+      "answer": 0,
+      "explanation": "Moon is a natural satellite; the others are planets.",
+      "id": 54
+    },
+    {
+      "subject": "Reasoning",
+      "question": "In a row of 40 students, Priya is 15th from the left end. What is her rank from the right end?",
+      "options": [
+        "26th",
+        "27th",
+        "25th",
+        "24th"
+      ],
+      "answer": 0,
+      "explanation": "Rank from right = Total - Rank from left + 1 = 40 - 15 + 1 = 26th.",
+      "id": 55
+    },
+    {
+      "subject": "Reasoning",
+      "question": "Find the missing number: 3, 7, 15, 31, 63, ?",
+      "options": [
+        "129",
+        "128",
+        "125",
+        "127"
+      ],
+      "answer": 3,
+      "explanation": "Pattern: ×2 + 1. 63 × 2 + 1 = 127.",
+      "id": 56
+    },
+    {
+      "subject": "Reasoning",
+      "question": "Statements: All pens are books. All books are papers. Conclusion: All pens are papers.",
+      "options": [
+        "Definitely False",
+        "Partially True",
+        "Definitely True",
+        "Cannot be determined"
+      ],
+      "answer": 2,
+      "explanation": "Since Pens ⊂ Books ⊂ Papers, All pens are definitely papers.",
+      "id": 57
+    },
+    {
+      "subject": "Reasoning",
+      "question": "Pointing to a photograph, a man said, 'I have no brother or sister, but that man's father is my father's son.' Whose photograph was it?",
+      "options": [
+        "His father's",
+        "His own",
+        "His nephew's",
+        "His son's"
+      ],
+      "answer": 3,
+      "explanation": "'My father's son' (with no brother/sister) = the speaker himself. So that man's father = speaker -> his son.",
+      "id": 58
+    },
+    {
+      "subject": "Reasoning",
+      "question": "A clock shows 3:00. What is the angle between the hour hand and the minute hand?",
+      "options": [
+        "120°",
+        "90°",
+        "75°",
+        "60°"
+      ],
+      "answer": 1,
+      "explanation": "At 3:00, the hands are 3 divisions apart: 3 × 30° = 90°.",
+      "id": 59
+    },
+    {
+      "subject": "Reasoning",
+      "question": "Find the odd one out: Triangle, Square, Rectangle, Cube",
+      "options": [
+        "Cube",
+        "Square",
+        "Triangle",
+        "Rectangle"
+      ],
+      "answer": 0,
+      "explanation": "Cube is a 3D solid figure; the others are 2D plane figures.",
+      "id": 60
+    },
+    {
+      "subject": "English",
+      "question": "One-word substitution for 'A place where birds are kept':",
+      "options": [
+        "Apiary",
+        "Aviary",
+        "Aquarium",
+        "Sanctuary"
+      ],
+      "answer": 1,
+      "explanation": "Aviary = birds; Apiary = bees.",
+      "id": 61
+    },
+    {
+      "subject": "English",
+      "question": "What is the meaning of the idiom 'A blessing in disguise'?",
+      "options": [
+        "An unexpected danger",
+        "A religious ceremony",
+        "A hidden curse",
+        "A good thing that seemed bad at first"
+      ],
+      "answer": 3,
+      "explanation": "It refers to an apparent misfortune that eventually has good results.",
+      "id": 62
+    },
+    {
+      "subject": "English",
+      "question": "Meaning of the idiom 'Break a leg':",
+      "options": [
+        "Good luck",
+        "Run away",
+        "Give up",
+        "Get injured"
+      ],
+      "answer": 0,
+      "explanation": "'Break a leg' is a theatrical idiom meaning 'Good luck'.",
+      "id": 63
+    },
+    {
+      "subject": "English",
+      "question": "One-word substitution for 'Murder of a king':",
+      "options": [
+        "Patricide",
+        "Regicide",
+        "Homicide",
+        "Fratricide"
+      ],
+      "answer": 1,
+      "explanation": "Regicide = killing of a king; Patricide = father; Fratricide = brother.",
+      "id": 64
+    },
+    {
+      "subject": "English",
+      "question": "Choose the correctly spelt word:",
+      "options": [
+        "Acomodate",
+        "Acommodate",
+        "Accommodate",
+        "Accomodate"
+      ],
+      "answer": 2,
+      "explanation": "'Accommodate' has double 'c' and double 'm'.",
+      "id": 65
+    },
+    {
+      "subject": "English",
+      "question": "Choose the correct synonym of 'PRUDENT':",
+      "options": [
+        "Reckless",
+        "Hasty",
+        "Foolish",
+        "Wise"
+      ],
+      "answer": 3,
+      "explanation": "'Prudent' means acting with or showing care and thought for the future.",
+      "id": 66
+    },
+    {
+      "subject": "English",
+      "question": "Choose the correct antonym of 'BENEVOLENT':",
+      "options": [
+        "Generous",
+        "Compassionate",
+        "Malevolent",
+        "Kind"
+      ],
+      "answer": 2,
+      "explanation": "'Benevolent' means well-meaning and kindly; 'Malevolent' means wishing evil to others.",
+      "id": 67
+    },
+    {
+      "subject": "English",
+      "question": "One-word substitution for 'Murder of a king':",
+      "options": [
+        "Patricide",
+        "Regicide",
+        "Fratricide",
+        "Homicide"
+      ],
+      "answer": 1,
+      "explanation": "Regicide = killing of a king; Patricide = father; Fratricide = brother.",
+      "id": 68
+    },
+    {
+      "subject": "English",
+      "question": "One-word substitution for 'A speech delivered without previous preparation':",
+      "options": [
+        "Maiden",
+        "Epilogue",
+        "Monologue",
+        "Extempore"
+      ],
+      "answer": 3,
+      "explanation": "An extempore speech is spoken or done without preparation.",
+      "id": 69
+    },
+    {
+      "subject": "English",
+      "question": "Fill in the blank: Neither Ram nor his friends _____ present today.",
+      "options": [
+        "were",
+        "was",
+        "is",
+        "has"
+      ],
+      "answer": 0,
+      "explanation": "With 'Neither...nor', the verb agrees with the nearer subject ('friends' -> plural 'were').",
+      "id": 70
+    },
+    {
+      "subject": "English",
+      "question": "Choose the correct antonym of 'OPTIMISTIC':",
+      "options": [
+        "Cheerful",
+        "Hopeful",
+        "Confident",
+        "Pessimistic"
+      ],
+      "answer": 3,
+      "explanation": "'Pessimistic' is the direct opposite of 'Optimistic'.",
+      "id": 71
+    },
+    {
+      "subject": "English",
+      "question": "One-word substitution for 'A person who knows many languages':",
+      "options": [
+        "Orator",
+        "Lexicographer",
+        "Polyglot",
+        "Linguist"
+      ],
+      "answer": 2,
+      "explanation": "A polyglot is someone who speaks or uses several languages.",
+      "id": 72
+    },
+    {
+      "subject": "English",
+      "question": "Fill in the blank: He is senior _____ me by two years.",
+      "options": [
+        "with",
+        "than",
+        "from",
+        "to"
+      ],
+      "answer": 3,
+      "explanation": "Latin comparatives like senior, junior, superior, inferior take 'to', not 'than'.",
+      "id": 73
+    },
+    {
+      "subject": "English",
+      "question": "Fill in the blank: She is afraid _____ spiders.",
+      "options": [
+        "with",
+        "at",
+        "of",
+        "from"
+      ],
+      "answer": 2,
+      "explanation": "The adjective 'afraid' is always followed by the preposition 'of'.",
+      "id": 74
+    },
+    {
+      "subject": "English",
+      "question": "Choose the correctly spelt word:",
+      "options": [
+        "Accomodate",
+        "Acommodate",
+        "Acomodate",
+        "Accommodate"
+      ],
+      "answer": 3,
+      "explanation": "'Accommodate' has double 'c' and double 'm'.",
+      "id": 75
+    }
+  ]
+}
