@@ -81,31 +81,31 @@ def generate_fb_banner(notice, slug):
       height: 1920px;
       overflow: hidden;
       font-family: 'Inter', 'Hind Siliguri', sans-serif;
-      background: linear-gradient(160deg, #061813 0%, #064e3b 48%, #0f172a 100%);
+      background: radial-gradient(circle at 18% 12%, #064e3b 0%, #040814 52%, #020617 100%);
       color: #ffffff;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      padding: 210px 75px 340px 75px;
+      padding: 200px 68px 320px 68px;
       position: relative;
     }}
     .bg-accent {{
       position: absolute;
       top: -120px;
-      right: -120px;
-      width: 620px;
-      height: 620px;
-      background: radial-gradient(circle, rgba(16, 185, 129, 0.28) 0%, rgba(0,0,0,0) 70%);
+      right: -140px;
+      width: 680px;
+      height: 680px;
+      background: radial-gradient(circle, rgba(16, 185, 129, 0.30) 0%, rgba(0,0,0,0) 70%);
       border-radius: 50%;
       pointer-events: none;
     }}
     .bg-accent-bottom {{
       position: absolute;
-      bottom: -160px;
-      left: -120px;
-      width: 680px;
-      height: 680px;
-      background: radial-gradient(circle, rgba(245, 158, 11, 0.16) 0%, rgba(0,0,0,0) 70%);
+      bottom: -140px;
+      left: -140px;
+      width: 720px;
+      height: 720px;
+      background: radial-gradient(circle, rgba(6, 182, 212, 0.22) 0%, rgba(0,0,0,0) 70%);
       border-radius: 50%;
       pointer-events: none;
     }}
@@ -115,6 +115,12 @@ def generate_fb_banner(notice, slug):
       align-items: center;
       gap: 16px;
       z-index: 10;
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(22px);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 12px 30px rgba(0, 0, 0, 0.35);
+      border-radius: 26px;
+      padding: 18px 26px;
     }}
     .brand-logo {{
       display: flex;
@@ -122,20 +128,20 @@ def generate_fb_banner(notice, slug):
       gap: 16px;
     }}
     .brand-icon {{
-      width: 64px;
-      height: 64px;
-      background: #10b981;
+      width: 60px;
+      height: 60px;
+      background: linear-gradient(135deg, #10b981 0%, #06b6d4 100%);
       border-radius: 18px;
       display: flex;
       align-items: center;
       justify-content: center;
       font-weight: 800;
-      font-size: 32px;
-      box-shadow: 0 6px 20px rgba(16, 185, 129, 0.45);
+      font-size: 30px;
+      box-shadow: 0 8px 24px rgba(16, 185, 129, 0.45);
     }}
     .brand-name {{
       font-family: 'Poppins', sans-serif;
-      font-size: 36px;
+      font-size: 34px;
       font-weight: 800;
       letter-spacing: -0.5px;
     }}
@@ -143,12 +149,12 @@ def generate_fb_banner(notice, slug):
       color: #34d399;
     }}
     .category-badge {{
-      background: rgba(16, 185, 129, 0.22);
-      border: 2px solid #10b981;
-      color: #6ee7b7;
-      padding: 10px 26px;
-      border-radius: 40px;
-      font-size: 22px;
+      background: rgba(16, 185, 129, 0.18);
+      border: 1.5px solid rgba(52, 211, 153, 0.55);
+      color: #a7f3d0;
+      padding: 10px 24px;
+      border-radius: 999px;
+      font-size: 20px;
       font-weight: 800;
       letter-spacing: 0.6px;
       text-transform: uppercase;
@@ -158,26 +164,33 @@ def generate_fb_banner(notice, slug):
       display: inline-flex;
       align-items: center;
       gap: 12px;
-      background: linear-gradient(90deg, #dc2626 0%, #ea580c 100%);
+      background: linear-gradient(90deg, rgba(239, 68, 68, 0.92) 0%, rgba(249, 115, 22, 0.92) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.25);
       color: #ffffff;
-      padding: 12px 28px;
-      border-radius: 14px;
-      font-size: 24px;
+      padding: 10px 26px;
+      border-radius: 999px;
+      font-size: 22px;
       font-weight: 800;
       letter-spacing: 0.8px;
       text-transform: uppercase;
-      margin-bottom: 24px;
-      box-shadow: 0 6px 24px rgba(220, 38, 38, 0.45);
+      margin-bottom: 20px;
+      box-shadow: 0 8px 24px rgba(239, 68, 68, 0.4);
     }}
     .main-content {{
-      margin: 20px 0;
+      margin: 16px 0;
       z-index: 10;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(24px);
+      border: 1.5px solid rgba(255, 255, 255, 0.14);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 20px 50px rgba(0, 0, 0, 0.45);
+      border-radius: 34px;
+      padding: 38px 36px;
     }}
     .dept-title {{
-      font-size: 28px;
-      color: #a7f3d0;
+      font-size: 26px;
+      color: #6ee7b7;
       font-weight: 700;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
       line-height: 1.35;
       word-wrap: break-word;
     }}
@@ -185,65 +198,74 @@ def generate_fb_banner(notice, slug):
       font-family: 'Poppins', 'Hind Siliguri', sans-serif;
       font-size: {title_font_size};
       font-weight: 800;
-      line-height: 1.28;
+      line-height: 1.25;
       color: #ffffff;
-      text-shadow: 0 3px 14px rgba(0,0,0,0.55);
-      margin-bottom: 36px;
+      text-shadow: 0 4px 18px rgba(0,0,0,0.6);
+      margin-bottom: 30px;
       word-wrap: break-word;
       overflow-wrap: break-word;
     }}
     .highlights-grid {{
       display: grid;
-      grid-template-columns: 1fr;
-      gap: 20px;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
     }}
     .card {{
-      background: rgba(255, 255, 255, 0.1);
-      backdrop-filter: blur(12px);
-      border: 1.5px solid rgba(255, 255, 255, 0.2);
-      border-radius: 20px;
-      padding: 22px 28px;
+      background: rgba(255, 255, 255, 0.07);
+      backdrop-filter: blur(16px);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
+      border-radius: 24px;
+      padding: 22px 24px;
+    }}
+    .card.full-span {{
+      grid-column: span 2;
+      background: linear-gradient(135deg, rgba(239, 68, 68, 0.16) 0%, rgba(255, 255, 255, 0.06) 100%);
+      border-color: rgba(248, 113, 113, 0.35);
     }}
     .card-label {{
-      font-size: 20px;
-      color: #cbd5e1;
-      margin-bottom: 6px;
-      font-weight: 600;
+      font-size: 18px;
+      color: #94a3b8;
+      margin-bottom: 8px;
+      font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.7px;
     }}
     .card-value {{
-      font-size: 30px;
+      font-size: 28px;
       font-weight: 800;
-      color: #fef08a;
+      color: #fde047;
       line-height: 1.3;
       word-wrap: break-word;
       overflow-wrap: break-word;
+      font-variant-numeric: tabular-nums;
     }}
     .footer {{
       display: flex;
       flex-direction: column;
-      gap: 18px;
-      padding-top: 26px;
-      border-top: 2px solid rgba(255, 255, 255, 0.18);
+      gap: 16px;
       z-index: 10;
     }}
     .cta-box {{
-      background: linear-gradient(90deg, #10b981 0%, #059669 100%);
-      color: #ffffff;
-      padding: 20px 30px;
-      border-radius: 18px;
-      font-size: 28px;
+      background: linear-gradient(90deg, #10b981 0%, #06b6d4 100%);
+      color: #041014;
+      padding: 22px 30px;
+      border-radius: 22px;
+      font-size: 27px;
       font-weight: 800;
       text-align: center;
-      box-shadow: 0 8px 25px rgba(16, 185, 129, 0.45);
+      box-shadow: 0 12px 32px rgba(16, 185, 129, 0.45);
     }}
     .website-url {{
-      font-size: 24px;
-      color: #a7f3d0;
+      font-size: 22px;
+      color: #cbd5e1;
       font-weight: 700;
       text-align: center;
       letter-spacing: 0.4px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 999px;
+      padding: 12px 24px;
     }}
   </style>
 </head>
@@ -273,7 +295,7 @@ def generate_fb_banner(notice, slug):
         <div class="card-label">🎓 Educational Qualification</div>
         <div class="card-value" style="color: #ffffff;">{qualification}</div>
       </div>
-      <div class="card">
+      <div class="card full-span">
         <div class="card-label">🗓️ Last Date / Current Status</div>
         <div class="card-value" style="color: #fca5a5;">{last_date}</div>
       </div>
@@ -282,7 +304,7 @@ def generate_fb_banner(notice, slug):
 
   <div class="footer">
     <div class="cta-box">👇 Full Details, PDF &amp; Apply Link in Caption!</div>
-    <div class="website-url">🌐 karmasangbad.github.io • Save &amp; Share with Friends</div>
+    <div class="website-url">🌐 karmasangbad.github.io • Free 75-MCQ Daily Mock Test</div>
   </div>
 </body>
 </html>
@@ -382,7 +404,7 @@ def auto_publish_job_to_fb(notice, article_url, slug):
 🔗 {article_url}
 
 💬 Tag a friend preparing for Govt Exams & Save this post so you don't miss the deadline!
-📝 Practice today's Daily 50-MCQ Mock Test (PSC / SSC / Rail / Police) free on our website!
+📝 Practice today's Daily 75-MCQ Mock Test (WBPSC / SSC / Rail / Police) free on our website!
 
 #GovtJobs #SarkariNaukri #AllIndiaJobs #JobAlert #CentralGovtJobs #RailwayJobs #BankJobs #SSC #UPSC #Recruitment2026
 """
