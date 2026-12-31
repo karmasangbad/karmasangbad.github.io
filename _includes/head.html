@@ -24,6 +24,38 @@
 
   <!-- Twitter Card Meta Tags -->
   <meta name="twitter:card" content="summary_large_image">
+  {% if page.banner_image %}
+  <meta name="twitter:image" content="{{ site.url }}{{ site.baseurl }}{{ page.banner_image }}">
+  {% elsif page.slug %}
+  <meta name="twitter:image" content="{{ site.url }}{{ site.baseurl }}/assets/banners/fb_{{ page.slug }}.png">
+  {% endif %}
+
+  {% if page.layout != 'post' %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "KarmaSangbad",
+    "url": "{{ site.url }}/",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "{{ site.url }}/?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "KarmaSangbad",
+    "url": "{{ site.url }}/",
+    "sameAs": [
+      "{{ site.author.facebook }}"
+    ]
+  }
+  </script>
+  {% endif %}
   <meta name="twitter:title" content="{% if page.title %}{{ page.title | escape }}{% else %}{{ site.title | escape }}{% endif %}">
   <meta name="twitter:description" content="{% if page.summary %}{{ page.summary | escape }}{% else %}{{ site.description | escape }}{% endif %}">
 

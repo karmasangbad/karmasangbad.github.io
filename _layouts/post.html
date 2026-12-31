@@ -113,7 +113,13 @@ layout: default
       <i class="fas fa-share-alt text-emerald-600 text-base"></i>
       <span>Share this job vacancy with friends &amp; aspirants:</span>
     </div>
-    <div class="flex items-center gap-2">
+    <div class="flex items-center flex-wrap gap-2">
+      <button type="button" onclick="toggleSaveJob('{{ site.baseurl }}{{ page.url }}', this)" data-url="{{ site.baseurl }}{{ page.url }}" class="save-job-btn bg-white/70 hover:bg-amber-50 text-slate-600 border border-slate-200 px-3 py-1.5 rounded-lg font-bold flex items-center gap-1.5 transition shadow-sm">
+        <i class="far fa-bookmark"></i> Save
+      </button>
+      <button type="button" onclick="navigator.clipboard.writeText(window.location.href); this.innerHTML='<i class=\'fas fa-check\'></i> Copied!'; setTimeout(()=>this.innerHTML='<i class=\'fas fa-link\'></i> Copy Link', 1800);" class="bg-white hover:bg-slate-200 text-slate-700 border border-slate-300 px-3 py-1.5 rounded-lg font-bold flex items-center gap-1.5 transition shadow-sm">
+        <i class="fas fa-link"></i> Copy Link
+      </button>
       <a href="https://api.whatsapp.com/send?text={{ page.title | url_encode }}%20{{ site.url }}{{ site.baseurl }}{{ page.url }}" target="_blank" rel="noopener" class="bg-emerald-600 hover:bg-emerald-700 text-white px-3.5 py-1.5 rounded-lg font-bold flex items-center gap-1.5 transition shadow-sm">
         <i class="fab fa-whatsapp"></i> WhatsApp
       </a>
@@ -165,14 +171,44 @@ layout: default
     </ul>
   </div>
 
+  <!-- Recommended Exam Prep & Study Material (Non-AdSense Monetization) -->
+  {% if site.data.monetization.enabled %}
+  <div class="mt-8 glass-card rounded-3xl p-6">
+    <div class="flex items-center justify-between gap-2 mb-4 flex-wrap">
+      <h3 class="font-bold text-base text-slate-900 flex items-center gap-2 font-display">
+        <i class="fas fa-graduation-cap text-amber-500"></i> Recommended Exam Prep &amp; Books
+      </h3>
+      <span class="text-[10px] font-semibold uppercase tracking-wider text-slate-400">Partner Offers</span>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+      {% for partner in site.data.monetization.prep_partners %}
+      <a href="{{ partner.url }}" target="_blank" rel="noopener sponsored" class="p-4 rounded-2xl glass-subcard hover:border-emerald-300 transition flex flex-col justify-between group">
+        <div>
+          <span class="inline-block text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 mb-2">{{ partner.badge }}</span>
+          <h4 class="text-xs font-bold text-slate-800 group-hover:text-emerald-700 mb-1">{{ partner.name }}</h4>
+          <p class="text-[11px] text-slate-500 leading-snug mb-2">{{ partner.description }}</p>
+        </div>
+        <span class="text-xs font-bold text-emerald-600 inline-flex items-center gap-1">{{ partner.cta }} <i class="fas fa-external-link-alt text-[10px]"></i></span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+  {% endif %}
+
+  {% if site.data.monetization.ad_slots.in_post_ad_html and site.data.monetization.ad_slots.in_post_ad_html != "" %}
+  <div class="mt-6 glass-card rounded-3xl p-4 text-center">
+    {{ site.data.monetization.ad_slots.in_post_ad_html }}
+  </div>
+  {% endif %}
+
   <!-- Related / Latest Govt Jobs Internal Links (SEO Crawlability) -->
   <div class="mt-8 glass-card rounded-3xl p-6">
     <div class="flex items-center justify-between gap-2 mb-4 flex-wrap">
       <h3 class="font-bold text-base text-slate-900 flex items-center gap-2 font-display">
         <i class="fas fa-bolt text-emerald-600"></i> Latest Recruitment Updates &amp; Daily Quiz
       </h3>
-      <a href="{{ site.baseurl }}/#daily-quiz" class="text-xs font-bold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 px-3 py-1.5 rounded-lg transition">
-        Practice Today's 50-MCQ Quiz →
+      <a href="{{ site.baseurl }}/#daily-quiz" class="text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 px-3.5 py-1.5 rounded-lg shadow-sm transition">
+        Practice Today's 75-MCQ Mock Test →
       </a>
     </div>
     <ul class="space-y-2 text-xs md:text-sm">
@@ -196,3 +232,4 @@ layout: default
     <strong>Disclaimer:</strong> KarmaSangbad is an informational platform intended to provide recruitment information to job aspirants across India. We are not a government agency and do not conduct recruitments directly. Candidates must thoroughly read the official notification on the relevant commission/board's website before applying.
   </div>
 </article>
+{% include schema.html %}

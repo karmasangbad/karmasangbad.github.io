@@ -20,6 +20,56 @@ const HASH_MAP = {
 let currentCategoryFilter = 'all';
 let currentStateFilter = 'all';
 let currentSearchTerm = '';
+let visibleLimit = 12;
+
+function getSavedJobs() {
+  try {
+    return JSON.parse(localStorage.getItem('ks_saved_jobs') || '[]');
+  } catch (e) {
+    return [];
+  }
+}
+
+function toggleSaveJob(url, btn) {
+  if (!url) return;
+  let saved = getSavedJobs();
+  const idx = saved.indexOf(url);
+  if (idx === -1) {
+    saved.push(url);
+  } else {
+    saved.splice(idx, 1);
+  }
+  localStorage.setItem('ks_saved_jobs', JSON.stringify(saved));
+  syncSavedButtons();
+  if (currentCategoryFilter === 'saved') {
+    applyAllFilters();
+  }
+}
+
+function syncSavedButtons() {
+  const saved = getSavedJobs();
+  document.querySelectorAll('.save-job-btn').forEach(btn => {
+    const url = btn.getAttribute('data-url');
+    const isSaved = saved.includes(url);
+    const icon = btn.querySelector('i');
+    if (isSaved) {
+      btn.classList.add('text-amber-600', 'bg-amber-50', 'border-amber-200');
+      btn.classList.remove('text-slate-400', 'bg-white/70', 'border-slate-200');
+      if (icon) { icon.classList.remove('far'); icon.classList.add('fas'); }
+    } else {
+      btn.classList.remove('text-amber-600', 'bg-amber-50', 'border-amber-200');
+      btn.classList.add('text-slate-400', 'bg-white/70', 'border-slate-200');
+      if (icon) { icon.classList.remove('fas'); icon.classList.add('far'); }
+    }
+  });
+  const countBadge = document.getElementById('savedJobsCount');
+  if (countBadge) countBadge.textContent = saved.length;
+}
+
+function loadMoreJobs() {
+  visibleLimit += 12;
+  applyAllFilters();
+}
 
 function applyAllFilters() {
   const cards = document.querySelectorAll('.job-card');
@@ -69,6 +119,16 @@ function applyAllFilters() {
     } else if (currentCategoryFilter === 'employment') {
       matchesCategory = category.includes('employment') || category.includes('কর্মসংস্থান') || category.includes('karmakshetra') ||
                         title.includes('employment news') || title.includes('karmasangsthan');
+    } else if (currentCategoryFilter === 'results') {
+      matchesCategory = title.includes('result') || title.includes('merit') || title.includes('allotment') ||
+                        title.includes('cutoff') || title.includes('recommended') || title.includes('selected');
+    } else if (currentCategoryFilter === 'admit') {
+      matchesCategory = title.includes('admit') || title.includes('call letter') || title.includes('hall ticket') ||
+                        title.includes('interview') || title.includes('verification') || title.includes('schedule');
+    } else if (currentCategoryFilter === 'saved') {
+      const saved = getSavedJobs();
+      const postUrl = card.getAttribute('data-url') || '';
+      matchesCategory = saved.includes(postUrl);
     } else {
       matchesCategory = category.includes(currentCategoryFilter) || title.includes(currentCategoryFilter);
     }
@@ -94,14 +154,29 @@ function applyAllFilters() {
     }
 
     if (matchesCategory && matchesState && matchesSearch) {
-      card.style.display = 'block';
+      const isDefaultView = currentCategoryFilter === 'all' && currentStateFilter === 'all' && !currentSearchTerm;
+      if (!isDefaultView || visibleCount < visibleLimit) {
+        card.style.display = 'block';
+      } else {
+        card.style.display = 'none';
+      }
       visibleCount++;
     } else {
       card.style.display = 'none';
     }
   });
 
-  updateJobCount(visibleCount);
+  const isDefaultView = currentCategoryFilter === 'all' && currentStateFilter === 'all' && !currentSearchTerm;
+  const loadMoreWrap = document.getElementById('loadMoreContainer');
+  if (loadMoreWrap) {
+    if (isDefaultView && visibleCount > visibleLimit) {
+      loadMoreWrap.classList.remove('hidden');
+    } else {
+      loadMoreWrap.classList.add('hidden');
+    }
+  }
+
+  updateJobCount(isDefaultView ? Math.min(visibleCount, visibleLimit) : visibleCount, visibleCount);
   checkEmptyState(visibleCount);
 }
 
@@ -158,10 +233,14 @@ function handleSearch(query) {
   applyAllFilters();
 }
 
-function updateJobCount(count) {
+function updateJobCount(shown, total) {
   const display = document.getElementById('jobCountDisplay');
   if (display) {
-    display.textContent = `Showing ${count} Active Recruitment Notice${count === 1 ? '' : 's'}`;
+    if (total !== undefined && total > shown) {
+      display.textContent = `Showing ${shown} of ${total} Active Recruitment Notices`;
+    } else {
+      display.textContent = `Showing ${shown} Active Recruitment Notice${shown === 1 ? '' : 's'}`;
+    }
   }
 }
 
@@ -207,6 +286,16 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  const params = new URLSearchParams(window.location.search);
+  const qParam = params.get('q');
+  if (qParam) {
+    if (liveSearch) liveSearch.value = qParam;
+    if (headerSearch) headerSearch.value = qParam;
+    currentSearchTerm = qParam.toLowerCase().trim();
+  }
+
+  syncSavedButtons();
   handleHashNavigation();
+  applyAllFilters();
   window.addEventListener('hashchange', handleHashNavigation);
 });

@@ -51,7 +51,10 @@ layout: default
       <button onclick="filterCategory('defence', this)" data-filter="defence-jobs" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-slate-200 text-slate-700 hover:bg-emerald-100 hover:text-emerald-800 transition">🎖️ Defence &amp; Police</button>
       <button onclick="filterCategory('state', this)" data-filter="state-jobs" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-slate-200 text-slate-700 hover:bg-emerald-100 hover:text-emerald-800 transition">🗺️ State Govt Jobs</button>
       <button onclick="filterCategory('10th', this)" data-filter="tenth-pass" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-slate-200 text-slate-700 hover:bg-emerald-100 hover:text-emerald-800 transition">🎓 10th / 12th Pass</button>
+      <button onclick="filterCategory('results', this)" data-filter="results" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-slate-200 text-slate-700 hover:bg-emerald-100 hover:text-emerald-800 transition">🏆 Results</button>
+      <button onclick="filterCategory('admit', this)" data-filter="admit" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-slate-200 text-slate-700 hover:bg-emerald-100 hover:text-emerald-800 transition">🪪 Admit Cards</button>
       <button onclick="filterCategory('employment', this)" data-filter="employment-news" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-slate-200 text-slate-700 hover:bg-emerald-100 hover:text-emerald-800 transition">📰 Employment News</button>
+      <button onclick="filterCategory('saved', this)" data-filter="saved" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-800 hover:bg-amber-200 transition">🔖 Saved (<span id="savedJobsCount">0</span>)</button>
     </div>
   </div>
 
@@ -73,6 +76,7 @@ layout: default
     <div class="lg:col-span-2 space-y-4" id="jobListingsContainer">
       {% for post in site.posts %}
       <article class="job-card glass-card glass-card-hover rounded-3xl p-5 sm:p-6 group" 
+               data-url="{{ site.baseurl }}{{ post.url }}"
                data-title="{{ post.title | downcase }}" 
                data-category="{{ post.category | downcase }} {{ post.tags | join: ' ' | downcase }}"
                data-department="{{ post.department | downcase }}"
@@ -94,9 +98,14 @@ layout: default
               <i class="fas fa-map-marker-alt text-slate-400 mr-1"></i>{{ post.state | default: post.location | default: 'All India' }}
             </span>
           </div>
-          <span class="text-[12px] text-slate-400">
-            <i class="far fa-clock mr-1"></i>{{ post.date | date: "%d %b %Y" }}
-          </span>
+          <div class="flex items-center gap-2">
+            <span class="text-[12px] text-slate-400">
+              <i class="far fa-clock mr-1"></i>{{ post.date | date: "%d %b %Y" }}
+            </span>
+            <button type="button" onclick="toggleSaveJob('{{ site.baseurl }}{{ post.url }}', this)" data-url="{{ site.baseurl }}{{ post.url }}" title="Save Job" class="save-job-btn w-7 h-7 rounded-full border border-slate-200 bg-white/70 text-slate-400 hover:text-amber-600 flex items-center justify-center text-xs transition">
+              <i class="far fa-bookmark"></i>
+            </button>
+          </div>
         </div>
 
         <h2 class="text-base sm:text-lg font-bold text-slate-900 group-hover:text-emerald-600 transition leading-snug mb-2 font-display">
@@ -129,6 +138,13 @@ layout: default
         </div>
       </article>
       {% endfor %}
+
+      <!-- Load More Button -->
+      <div id="loadMoreContainer" class="text-center pt-4">
+        <button type="button" onclick="loadMoreJobs()" class="px-6 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-lg shadow-emerald-600/20 transition inline-flex items-center gap-2">
+          <i class="fas fa-plus-circle"></i> Load More Recruitment Notices
+        </button>
+      </div>
 
       <!-- No Results Found Box (Hidden by default) -->
       <div id="noResults" class="hidden text-center py-12 bg-white rounded-2xl border border-dashed border-slate-300">
@@ -204,6 +220,36 @@ layout: default
           </a>
         </div>
       </div>
+
+      <!-- Recommended Exam Prep & Study Material (Affiliate / Monetization) -->
+      {% if site.data.monetization.enabled %}
+      <div class="glass-card rounded-3xl p-5">
+        <div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100">
+          <h3 class="font-bold text-slate-800 text-sm flex items-center gap-1.5 font-display">
+            <i class="fas fa-book-open text-amber-500 text-xs"></i> Recommended Exam Prep
+          </h3>
+          <span class="text-[10px] font-semibold uppercase tracking-wider text-slate-400">Partner</span>
+        </div>
+        <div class="space-y-2.5">
+          {% for partner in site.data.monetization.prep_partners %}
+          <a href="{{ partner.url }}" target="_blank" rel="noopener sponsored" class="block p-3 rounded-2xl glass-subcard hover:border-emerald-300 transition group">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="text-xs font-bold text-slate-800 group-hover:text-emerald-700">{{ partner.name }}</span>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 shrink-0">{{ partner.badge }}</span>
+            </div>
+            <p class="text-[11px] text-slate-500 leading-snug mb-1.5">{{ partner.description }}</p>
+            <span class="text-[11px] font-bold text-emerald-600 inline-flex items-center gap-1">{{ partner.cta }} <i class="fas fa-external-link-alt text-[9px]"></i></span>
+          </a>
+          {% endfor %}
+        </div>
+      </div>
+      {% endif %}
+
+      {% if site.data.monetization.ad_slots.sidebar_ad_html and site.data.monetization.ad_slots.sidebar_ad_html != "" %}
+      <div class="glass-card rounded-3xl p-4 text-center">
+        {{ site.data.monetization.ad_slots.sidebar_ad_html }}
+      </div>
+      {% endif %}
 
     </aside>
   </div>

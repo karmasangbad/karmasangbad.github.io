@@ -1,0 +1,31 @@
+# Non-AdSense Monetization Configuration for KarmaSangbad
+# Replace `url` values with your CueLinks / EarnKaro / Admitad / Amazon Associates affiliate links.
+# Paste any alternative ad network script (Monetag, Adsterra, Ezoic, Taboola) in the ad_slots below.
+
+enabled: true
+
+prep_partners:
+  - name: "Testbook Pass Pro (All Govt Exams)"
+    badge: "Mock Tests"
+    description: "70,000+ SSC, Railway, Banking & State PSC mock tests + previous year papers."
+    cta: "Check Offer"
+    url: "https://testbook.com/pass"
+    color: "emerald"
+  - name: "Best Books for SSC, Rail & Police (Amazon)"
+    badge: "Study Guide"
+    description: "Top-rated GK, Reasoning & Quantitative Aptitude books for 2026-27 exams."
+    cta: "View Books"
+    url: "https://www.amazon.in/s?k=ssc+railway+police+exam+books"
+    color: "amber"
+  - name: "Adda247 Live Batches & E-Books"
+    badge: "Live Prep"
+    description: "Complete preparation kits for IBPS, SBI, SSC CGL/CHSL & RRB NTPC."
+    cta: "Explore"
+    url: "https://www.adda247.com"
+    color: "sky"
+
+# Optional HTML/JS snippets for alternative ad networks (Monetag, Adsterra, Ezoic, Direct Sponsors)
+ad_slots:
+  sidebar_ad_html: ""
+  in_post_ad_html: ""
+  footer_ad_html: ""

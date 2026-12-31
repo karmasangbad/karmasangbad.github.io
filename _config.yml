@@ -8,8 +8,8 @@ baseurl: "" # Leave empty if using custom domain or username.github.io
 author:
   name: "KarmaSangbad Team"
   email: "contact@karmasangbad.com"
-  telegram: "https://t.me/your_telegram_channel"
-  whatsapp: "https://whatsapp.com/channel/your_channel"
+  telegram: "" # Add your real Telegram channel URL when ready
+  whatsapp: "" # Add your real WhatsApp channel URL when ready
   facebook: "https://www.facebook.com/profile.php?id=61596771963967"
 
 # Build Settings
