@@ -3,7 +3,7 @@ import re
 import json
 import requests
 from datetime import datetime
-from date_extractor import resolve_last_date
+from date_extractor import enrich_notice_details
 
 def clean_slug(text):
     text = re.sub(r'[^a-zA-Z0-9\s-]', '', text).strip().lower()
@@ -54,8 +54,7 @@ def format_job_to_markdown(notice):
     pdf_link = notice.get("pdf_link", "")
     direct_apply_link = notice.get("apply_link", "")
     datetime_str = datetime.now().strftime("%Y-%m-%d %H:%M:%S +0530")
-    resolved_last_date = resolve_last_date(notice)
-    notice["last_date"] = resolved_last_date
+    resolved_vacancies, resolved_qual, resolved_last_date, fetched_text = enrich_notice_details(notice)
 
     # Smart button action detection based on title
     custom_btn = notice.get("apply_btn_text")
@@ -99,6 +98,10 @@ Category: {category}
 State / Region: {state}
 Official Portal Link: {official_link}
 PDF Notification Link: {pdf_link}
+Extracted Vacancies Hint: {resolved_vacancies}
+Extracted Eligibility Hint: {resolved_qual}
+Extracted Last Date / Status Hint: {resolved_last_date}
+Notification Excerpt: {fetched_text[:2500] if fetched_text else 'N/A'}
 
 Generate a JSON object strictly in this JSON format:
 {{
@@ -130,6 +133,20 @@ Generate a JSON object strictly in this JSON format:
                 if not slug:
                     slug = clean_slug(title)
 
+                final_vac = data.get("vacancies") or resolved_vacancies
+                final_qual = data.get("qualification") or resolved_qual
+                final_last_date = data.get("last_date") or resolved_last_date
+                if str(final_vac).strip().lower() in {"refer official notice", "refer official notification", ""}:
+                    final_vac = resolved_vacancies
+                if str(final_qual).strip().lower() in {"check notification", "check official notification", ""}:
+                    final_qual = resolved_qual
+                if str(final_last_date).strip().lower() in {"closing soon", "refer official notification", ""}:
+                    final_last_date = resolved_last_date
+
+                notice["vacancies"] = final_vac
+                notice["qualification"] = final_qual
+                notice["last_date"] = final_last_date
+
                 markdown = f"""---
 layout: post
 title: "{data.get('title', title)}"
@@ -138,10 +155,10 @@ date: {datetime_str}
 department: "{department}"
 category: "{category}"
 state: "{state}"
-vacancies: "{data.get('vacancies', 'Refer Official Notice')}"
-qualification: "{data.get('qualification', 'Check Notification')}"
+vacancies: "{final_vac}"
+qualification: "{final_qual}"
 age_limit: "{data.get('age_limit', 'As per rules')}"
-last_date: "{data.get('last_date', 'Closing Soon')}"
+last_date: "{final_last_date}"
 apply_mode: "Online"
 official_link: "{official_link}"
 pdf_link: "{pdf_link}"
@@ -162,18 +179,8 @@ summary: "{data.get('summary', title)}"
     if not slug:
         slug = f"job-notice-{datetime.now().strftime('%H%M%S')}"
 
-    # Extract qualification hints
-    t_low = title.lower()
-    if any(k in t_low for k in ["10th", "matric", "secondary"]):
-        qual = "10th Pass (Matriculation)"
-    elif any(k in t_low for k in ["12th", "inter", "higher secondary"]):
-        qual = "12th Pass (Intermediate)"
-    elif any(k in t_low for k in ["iti", "diploma", "apprentice"]):
-        qual = "ITI / Diploma / Matric"
-    elif any(k in t_low for k in ["cgl", "officer", "graduate", "degree"]):
-        qual = "Bachelor's Degree (Graduation)"
-    else:
-        qual = "Check Official Notification"
+    vacancies = resolved_vacancies
+    qual = resolved_qual
 
     markdown = f"""---
 layout: post
@@ -183,7 +190,7 @@ date: {datetime_str}
 department: "{department}"
 category: "{category}"
 state: "{state}"
-vacancies: "Refer Official Notification"
+vacancies: "{vacancies}"
 qualification: "{qual}"
 age_limit: "As per Govt Norms"
 last_date: "{resolved_last_date}"
@@ -208,7 +215,9 @@ summary: "{title} - Check detailed eligibility criteria, important dates, offici
 | **Notification Title** | {title} |
 | **Category** | {category} |
 | **Job Location** | {state} |
+| **Total Vacancies** | {vacancies} |
 | **Eligibility / Qualification** | {qual} |
+| **Last Date / Status** | {resolved_last_date} |
 | **Application Mode** | Online Portal |
 | **Official Website** | [{official_link}]({official_link}) |
 
