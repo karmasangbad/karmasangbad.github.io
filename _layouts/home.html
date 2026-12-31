@@ -2,29 +2,99 @@
 layout: default
 ---
 
-<!-- Hero Section with Modern Glassmorphism & Live Search -->
-<section class="relative overflow-hidden bg-gradient-to-br from-slate-950 via-emerald-950 to-slate-900 text-white py-14 px-4 shadow-xl border-b border-emerald-500/20">
-  <div class="absolute -top-24 -left-24 w-96 h-96 bg-emerald-500/20 rounded-full blur-3xl pointer-events-none"></div>
-  <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-cyan-500/15 rounded-full blur-3xl pointer-events-none"></div>
-  <div class="max-w-5xl mx-auto text-center relative z-10">
-    <div class="inline-flex items-center gap-2 bg-white/10 text-emerald-200 border border-white/20 rounded-full px-4 py-1.5 text-xs font-semibold mb-5 backdrop-blur-md shadow-lg">
-      <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-      <span>Daily All India Govt Job Alerts • Official-Pattern Mock Tests</span>
-    </div>
-    
-    <h1 class="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight mb-4 font-display leading-tight">
-      All India Government Job Updates &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-cyan-300">Sarkari Recruitment</span>
-    </h1>
-    
-    <p class="text-slate-300/90 text-sm sm:text-base max-w-3xl mx-auto mb-8 leading-relaxed">
-      Daily notifications for Central Govt (UPSC, SSC), Indian Railways (RRB), Banking (IBPS/SBI), Defence &amp; Armed Forces, and State Govt recruitments with official PDF downloads &amp; direct apply portals.
-    </p>
+<!-- 2026 Bento Grid Hero + Liquid Glass Search -->
+<section class="relative overflow-hidden bg-[#040814] text-white py-10 md:py-14 px-4 shadow-2xl border-b border-emerald-500/20">
+  <div class="absolute -top-28 -left-24 w-96 h-96 bg-emerald-500/20 rounded-full blur-3xl pointer-events-none"></div>
+  <div class="absolute -bottom-28 -right-24 w-96 h-96 bg-cyan-500/15 rounded-full blur-3xl pointer-events-none"></div>
+  <div class="max-w-7xl mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
 
-    <!-- Frosted Glass Search Input -->
-    <div class="max-w-2xl mx-auto relative">
-      <input type="text" id="liveSearchInput" placeholder="Search by Job Role, Department, State, or Qualification (e.g. SSC, Railway, UPSC, 10th Pass)..." class="w-full pl-12 pr-4 py-4 rounded-2xl text-slate-900 text-sm font-medium shadow-2xl border border-white/60 focus:outline-none focus:ring-4 focus:ring-emerald-400/40 bg-white/90 backdrop-blur-xl">
-      <i class="fas fa-search absolute left-4.5 top-4.5 text-emerald-600 text-base"></i>
+    <!-- Main Bento Tile: Search + Live Stats -->
+    <div class="lg:col-span-7 rounded-3xl p-6 md:p-8 bg-white/[0.06] backdrop-blur-xl border border-white/15 shadow-2xl flex flex-col justify-between">
+      <div>
+        <div class="inline-flex items-center gap-2 bg-emerald-500/15 text-emerald-200 border border-emerald-400/30 rounded-full px-3.5 py-1 text-[11px] font-semibold mb-4">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>Live 2026 Portal • All India Govt Jobs &amp; Mock Tests</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight mb-3 font-display leading-tight">
+          All India Govt Jobs &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-cyan-300">Sarkari Recruitment</span>
+        </h1>
+        <p class="text-slate-300/90 text-xs sm:text-sm max-w-2xl mb-6 leading-relaxed">
+          Verified Central (UPSC, SSC), Railway (RRB), Banking (IBPS/SBI), Defence &amp; State PSC notifications with direct PDFs and official-pattern mock tests.
+        </p>
+      </div>
+
+      <div>
+        <!-- Frosted Glass Search Input -->
+        <div class="relative mb-5">
+          <input type="text" id="liveSearchInput" placeholder="Search role, department, state, or qualification (e.g. SSC, RRB, WBPSC, 10th)..." class="w-full pl-11 pr-4 py-3.5 rounded-2xl text-slate-900 text-sm font-medium shadow-2xl border border-white/70 focus:outline-none focus:ring-4 focus:ring-emerald-400/40 bg-white/95 backdrop-blur-xl">
+          <i class="fas fa-search absolute left-4 top-4 text-emerald-600 text-sm"></i>
+        </div>
+
+        <!-- Tabular Numerals KPI Strip -->
+        <div class="grid grid-cols-3 gap-3 pt-2 border-t border-white/10 text-left">
+          <div>
+            <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-semibold">Active Notices</span>
+            <span class="text-lg sm:text-xl font-extrabold text-white tabular-nums font-display">{{ site.posts.size }}</span>
+          </div>
+          <div>
+            <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-semibold">Daily Quiz</span>
+            <span class="text-lg sm:text-xl font-extrabold text-emerald-300 tabular-nums font-display">75–85 MCQs</span>
+          </div>
+          <div>
+            <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-semibold">Govt Schemes</span>
+            <span class="text-lg sm:text-xl font-extrabold text-amber-300 tabular-nums font-display">Live Portal</span>
+          </div>
+        </div>
+      </div>
     </div>
+
+    <!-- Right Bento Micro-Tiles (2x2 Grid) -->
+    <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+      <a href="#daily-quiz" class="rounded-3xl p-5 bg-gradient-to-br from-emerald-500/20 to-teal-500/10 backdrop-blur-xl border border-emerald-400/30 hover:border-emerald-300/60 hover:-translate-y-0.5 transition flex flex-col justify-between group">
+        <div class="w-10 h-10 rounded-2xl bg-emerald-500/25 text-emerald-300 flex items-center justify-center text-lg mb-3">
+          <i class="fas fa-stopwatch"></i>
+        </div>
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-300">Daily Practice</span>
+          <h2 class="text-sm sm:text-base font-bold text-white group-hover:text-emerald-200 font-display mt-0.5">75-MCQ Mock Test</h2>
+          <p class="text-[11px] text-slate-300/80 mt-1">WBPSC, SSC, Rail &amp; Police patterns</p>
+        </div>
+      </a>
+
+      <button type="button" onclick="filterCategory('results'); document.getElementById('jobs-section').scrollIntoView({behavior:'smooth'});" class="text-left rounded-3xl p-5 bg-white/[0.06] backdrop-blur-xl border border-white/15 hover:border-amber-300/50 hover:-translate-y-0.5 transition flex flex-col justify-between group">
+        <div class="w-10 h-10 rounded-2xl bg-amber-500/20 text-amber-300 flex items-center justify-center text-lg mb-3">
+          <i class="fas fa-trophy"></i>
+        </div>
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-amber-300">Merit &amp; Cutoff</span>
+          <h2 class="text-sm sm:text-base font-bold text-white group-hover:text-amber-200 font-display mt-0.5">Latest Results</h2>
+          <p class="text-[11px] text-slate-300/80 mt-1">Allotment &amp; selection lists</p>
+        </div>
+      </button>
+
+      <a href="{{ site.baseurl }}/schemes.html" class="rounded-3xl p-5 bg-white/[0.06] backdrop-blur-xl border border-white/15 hover:border-cyan-300/50 hover:-translate-y-0.5 transition flex flex-col justify-between group">
+        <div class="w-10 h-10 rounded-2xl bg-cyan-500/20 text-cyan-300 flex items-center justify-center text-lg mb-3">
+          <i class="fas fa-landmark"></i>
+        </div>
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-cyan-300">Welfare Hub</span>
+          <h2 class="text-sm sm:text-base font-bold text-white group-hover:text-cyan-200 font-display mt-0.5">Govt Schemes</h2>
+          <p class="text-[11px] text-slate-300/80 mt-1">Bharosa, Yuba Shakti, PM Kisan</p>
+        </div>
+      </a>
+
+      <button type="button" onclick="filterCategory('saved'); document.getElementById('jobs-section').scrollIntoView({behavior:'smooth'});" class="text-left rounded-3xl p-5 bg-white/[0.06] backdrop-blur-xl border border-white/15 hover:border-rose-300/50 hover:-translate-y-0.5 transition flex flex-col justify-between group">
+        <div class="w-10 h-10 rounded-2xl bg-rose-500/20 text-rose-300 flex items-center justify-center text-lg mb-3">
+          <i class="fas fa-bookmark"></i>
+        </div>
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-rose-300">Your Shortlist</span>
+          <h2 class="text-sm sm:text-base font-bold text-white group-hover:text-rose-200 font-display mt-0.5">Saved Jobs</h2>
+          <p class="text-[11px] text-slate-300/80 mt-1">Quick access before deadlines</p>
+        </div>
+      </button>
+    </div>
+
   </div>
 </section>
 
@@ -128,13 +198,29 @@ layout: default
           </div>
         </div>
 
-        <div class="flex items-center justify-between pt-2">
-          <span class="text-xs text-slate-500 font-medium truncate max-w-[200px] sm:max-w-none">
+        <div class="flex items-center justify-between gap-2 pt-2 flex-wrap">
+          <span class="text-xs text-slate-500 font-medium truncate max-w-[180px] sm:max-w-xs">
             <i class="fas fa-building mr-1 text-slate-400"></i>{{ post.department | default: 'Govt Department' }}
           </span>
-          <a href="{{ site.baseurl }}{{ post.url }}" class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-600 hover:text-white bg-emerald-50 hover:bg-emerald-600 px-3.5 py-1.5 rounded-lg transition shadow-sm">
-            Details &amp; Apply <i class="fas fa-arrow-right text-[10px]"></i>
-          </a>
+          <div class="flex items-center gap-2">
+            <button type="button"
+              onclick="openQuickPreview(this)"
+              data-title="{{ post.title | escape }}"
+              data-dept="{{ post.department | default: 'Government Department' | escape }}"
+              data-state="{{ post.state | default: 'All India' | escape }}"
+              data-vacancies="{{ post.vacancies | default: 'Refer Official Notification' | escape }}"
+              data-qual="{{ post.qualification | default: 'Check Official Notification' | escape }}"
+              data-lastdate="{{ post.last_date | default: 'Refer Official Notification' | escape }}"
+              data-pdf="{{ post.pdf_link | default: post.official_link | escape }}"
+              data-apply="{{ post.apply_link | default: post.official_link | escape }}"
+              data-url="{{ site.baseurl }}{{ post.url }}"
+              class="inline-flex items-center gap-1 text-xs font-semibold text-slate-700 hover:text-emerald-700 bg-white/80 hover:bg-emerald-50 border border-slate-200 px-3 py-1.5 rounded-lg transition">
+              <i class="far fa-eye text-[11px]"></i> Quick View
+            </button>
+            <a href="{{ site.baseurl }}{{ post.url }}" class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-600 hover:text-white bg-emerald-50 hover:bg-emerald-600 px-3.5 py-1.5 rounded-lg transition shadow-sm">
+              Details &amp; Apply <i class="fas fa-arrow-right text-[10px]"></i>
+            </a>
+          </div>
         </div>
       </article>
       {% endfor %}
@@ -257,3 +343,71 @@ layout: default
 
 <!-- Dedicated Government Schemes & Welfare Benefits Section -->
 {% include schemes_section.html %}
+
+<!-- Liquid Glass Job Quick-Preview Modal -->
+<div id="quickPreviewModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/60 backdrop-blur-md" onclick="if(event.target===this) closeQuickPreview()">
+  <div class="max-w-xl w-full rounded-3xl p-6 md:p-7 bg-white/90 backdrop-blur-2xl border border-white shadow-2xl relative animate-fade-in">
+    <button type="button" onclick="closeQuickPreview()" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center text-sm transition">
+      <i class="fas fa-times"></i>
+    </button>
+    <div class="flex items-center gap-2 text-xs font-bold text-emerald-700 mb-2">
+      <span class="px-2.5 py-0.5 rounded-full bg-emerald-100 border border-emerald-200" id="qpState">All India</span>
+      <span class="text-slate-500 truncate" id="qpDept">Organization</span>
+    </div>
+    <h3 id="qpTitle" class="text-lg md:text-xl font-extrabold text-slate-900 font-display leading-snug mb-4 pr-6">Job Title</h3>
+
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs mb-5">
+      <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200/80">
+        <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-bold mb-0.5">Total Vacancies</span>
+        <span id="qpVacancies" class="font-bold text-emerald-700">-</span>
+      </div>
+      <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200/80">
+        <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-bold mb-0.5">Eligibility</span>
+        <span id="qpQual" class="font-semibold text-slate-800">-</span>
+      </div>
+      <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200/80">
+        <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-bold mb-0.5">Last Date / Status</span>
+        <span id="qpLastDate" class="font-bold text-red-600">-</span>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-2.5 pt-3 border-t border-slate-200/80">
+      <a id="qpApplyLink" href="#" target="_blank" rel="noopener nofollow" class="flex-1 text-center px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow transition">
+        <i class="fas fa-external-link-alt mr-1"></i> Official Apply / Portal
+      </a>
+      <a id="qpPdfLink" href="#" target="_blank" rel="noopener nofollow" class="px-4 py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold shadow transition">
+        <i class="fas fa-file-pdf mr-1"></i> PDF
+      </a>
+      <a id="qpFullLink" href="#" class="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold shadow transition">
+        Full Details →
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+function openQuickPreview(btn) {
+  const modal = document.getElementById('quickPreviewModal');
+  if (!modal) return;
+  document.getElementById('qpTitle').textContent = btn.dataset.title || '';
+  document.getElementById('qpDept').textContent = btn.dataset.dept || '';
+  document.getElementById('qpState').textContent = btn.dataset.state || 'All India';
+  document.getElementById('qpVacancies').textContent = btn.dataset.vacancies || 'Refer Official Notification';
+  document.getElementById('qpQual').textContent = btn.dataset.qual || 'Check Official Notification';
+  document.getElementById('qpLastDate').textContent = btn.dataset.lastdate || 'Refer Official Notification';
+  document.getElementById('qpApplyLink').href = btn.dataset.apply || '#';
+  document.getElementById('qpPdfLink').href = btn.dataset.pdf || '#';
+  document.getElementById('qpFullLink').href = btn.dataset.url || '#';
+  modal.classList.remove('hidden');
+  modal.classList.add('flex');
+}
+function closeQuickPreview() {
+  const modal = document.getElementById('quickPreviewModal');
+  if (!modal) return;
+  modal.classList.add('hidden');
+  modal.classList.remove('flex');
+}
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeQuickPreview();
+});
+</script>
